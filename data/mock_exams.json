@@ -1,0 +1,2368 @@
+{
+  "exams": [
+    {
+      "code": "NGH 1",
+      "title": "Đề thi thử số 1 — Mã đề NGH 1",
+      "description": "60 câu trắc nghiệm (30 Vừa, 30 Khó) phủ trọn 7 chương • 60 phút",
+      "duration_minutes": 60,
+      "questions": [
+        {
+          "num": 1,
+          "meta": "Chương 4 – Vừa",
+          "question": "Trong cấu thành Vi phạm pháp luật, yếu tố 'Lỗi' thuộc bộ phận nào?",
+          "options": {
+            "A": "Mặt khách quan của vi phạm pháp luật.",
+            "B": "Mặt chủ quan của vi phạm pháp luật.",
+            "C": "Khách thể của vi phạm pháp luật.",
+            "D": "Chủ thể của vi phạm pháp luật."
+          },
+          "answer": "B",
+          "explanation": "Mặt chủ quan phản ánh trạng thái tâm lý bên trong của người vi phạm, bao gồm: Lỗi (yếu tố bắt buộc), Động cơ và Mục đích."
+        },
+        {
+          "num": 2,
+          "meta": "Chương 4 – Khó",
+          "question": "Anh V (20 tuổi) điều khiển xe máy lạng lách đánh võng trên đường phố, đâm vào một người đi bộ làm người này bị thương tích với tỷ lệ tổn thương cơ thể là 65%. Hành vi của anh V thuộc loại vi phạm pháp luật nào?",
+          "options": {
+            "A": "Chỉ là Vi phạm dân sự.",
+            "B": "Vi phạm hình sự (Tội vi phạm quy định về tham gia giao thông đường bộ) – đồng thời làm phát sinh nghĩa vụ bồi thường thiệt hại dân sự.",
+            "C": "Vi phạm kỷ luật.",
+            "D": "Chỉ là Vi phạm hành chính vì liên quan đến giao thông."
+          },
+          "answer": "B",
+          "explanation": "Khi vi phạm giao thông gây hậu quả nghiêm trọng (chết người hoặc gây thương tích từ 61% trở lên theo Điều 260 BLHS 2015), hành vi đó vượt khỏi mức vi phạm hành chính và trở thành Vi phạm hình sự (Tội phạm)."
+        },
+        {
+          "num": 3,
+          "meta": "Chương 1 – Khó",
+          "question": "Xét về mặt kinh tế, vì sao pháp luật KHÔNG thể quy định mức lương tối thiểu vùng cao hơn quá xa so với năng lực chi trả của nền kinh tế và doanh nghiệp?",
+          "options": {
+            "A": "Vì Nhà nước không có quyền can thiệp vào tiền lương.",
+            "B": "Vì pháp luật hoàn toàn do doanh nghiệp tự viết ra.",
+            "C": "Vì Hiến pháp cấm quy định mức lương tối thiểu.",
+            "D": "Vì pháp luật thuộc kiến trúc thượng tầng, chịu sự quy định khách quan của cơ sở hạ tầng (trình độ phát triển kinh tế); nếu pháp luật thoát ly thực tế kinh tế sẽ không thể thi hành trong đời sống."
+          },
+          "answer": "D",
+          "explanation": "Trong mối quan hệ giữa Pháp luật và Kinh tế, kinh tế giữ vai trò quyết định đối với pháp luật (pháp luật không thể cao hơn trình độ phát triển kinh tế). Ngược lại, pháp luật phù hợp sẽ tác động tích cực thúc đẩy kinh tế phát triển."
+        },
+        {
+          "num": 4,
+          "meta": "Chương 1 – Khó",
+          "question": "Nếu một địa phương (ví dụ một tỉnh tại Việt Nam) tự ý ký kết điều ước quốc tế về quốc phòng với một quốc gia nước ngoài mà không có sự đồng ý hay ủy quyền của Nhà nước trung ương, hành vi đó vi phạm nguyên tắc nào gắn với đặc trưng của Nhà nước?",
+          "options": {
+            "A": "Vi phạm thuyết bạo lực.",
+            "B": "Vi phạm tính thống nhất của chủ quyền quốc gia (chỉ Nhà nước trung ương mới có tư cách chủ thể chủ quyền quốc gia trong quan hệ đối ngoại).",
+            "C": "Vi phạm đặc trưng thu thuế bắt buộc.",
+            "D": "Vi phạm quyền tự do kinh doanh của công dân."
+          },
+          "answer": "B",
+          "explanation": "Chủ quyền quốc gia thuộc về toàn thể Nhà nước (đặc biệt trong Nhà nước đơn nhất như Việt Nam). Các đơn vị hành chính địa phương không có chủ quyền quốc gia độc lập và không được tự ý ký kết điều ước quốc tế về quốc phòng, an ninh."
+        },
+        {
+          "num": 5,
+          "meta": "Chương 5 – Khó",
+          "question": "Đối với mỗi tội phạm, Tòa án được tuyên tối đa bao nhiêu Hình phạt CHÍNH và bao nhiêu Hình phạt BỔ SUNG cho người phạm tội?",
+          "options": {
+            "A": "Mỗi tội phạm bắt buộc phải tuyên ít nhất 03 hình phạt bổ sung.",
+            "B": "Có thể tuyên đồng thời 02 hình phạt chính (VD vừa phạt tù có thời hạn vừa phạt tử hình).",
+            "C": "Chỉ được tuyên DUY NHẤT 01 hình phạt chính và có thể tuyên kèm một hoặc nhiều hình phạt bổ sung.",
+            "D": "Chỉ được tuyên hình phạt bổ sung mà không cần hình phạt chính."
+          },
+          "answer": "C",
+          "explanation": "Điều 32 khoản 3 BLHS 2015: Đối với mỗi tội phạm, người phạm tội chỉ bị áp dụng MỘT hình phạt chính và có thể bị áp dụng MỘT HOẶC MỘT SỐ hình phạt bổ sung."
+        },
+        {
+          "num": 6,
+          "meta": "Chương 3 – Vừa",
+          "question": "Văn bản quy phạm pháp luật của Chính phủ ban hành có tên gọi là gì?",
+          "options": {
+            "A": "Nghị định (và Nghị quyết liên tịch với Đoàn Chủ tịch UBTƯ MTTQVN).",
+            "B": "Quyết định và Chỉ thị.",
+            "C": "Bộ luật và Luật.",
+            "D": "Thông tư và Pháp lệnh."
+          },
+          "answer": "A",
+          "explanation": "Chính phủ ban hành Nghị định (còn Quyết định là của Thủ tướng Chính phủ, Chủ tịch nước, Tổng Kiểm toán NN, UBND)."
+        },
+        {
+          "num": 7,
+          "meta": "Chương 1 – Khó",
+          "question": "Nhận định nào sau đây là SAI khi bàn về mối quan hệ giữa Tính giai cấp và Tính xã hội của Nhà nước trong thực tiễn?",
+          "options": {
+            "A": "Trong Nhà nước tư sản hiện đại, khi phúc lợi xã hội tăng cao thì Nhà nước đã hoàn toàn mất đi tính giai cấp.",
+            "B": "Trong Nhà nước xã hội chủ nghĩa hiện đại, tính xã hội ngày càng mở rộng và trở thành yếu tố quan trọng nhưng tính giai cấp vẫn tồn tại (bản chất giai cấp công nhân).",
+            "C": "Mọi nhà nước trong lịch sử đều mang đồng thời tính giai cấp và tính xã hội.",
+            "D": "Tỷ trọng giữa tính giai cấp và tính xã hội thay đổi tùy thuộc vào từng kiểu nhà nước và từng giai đoạn lịch sử cụ thể."
+          },
+          "answer": "A",
+          "explanation": "Chừng nào Nhà nước còn tồn tại thì nó vẫn mang bản chất giai cấp. Nhà nước tư sản hiện đại dù tăng cường phúc lợi (tính xã hội) để xoa dịu mâu thuẫn nhưng vẫn bảo vệ nền tảng chế độ tư hữu tư bản chủ nghĩa (tính giai cấp)."
+        },
+        {
+          "num": 8,
+          "meta": "Chương 5 – Vừa",
+          "question": "Để phân định Hệ thống pháp luật thành các ngành luật độc lập (như Luật Hành chính, Luật Dân sự, Luật Hình sự...), khoa học pháp lý căn cứ vào 02 tiêu chí cơ bản nào?",
+          "options": {
+            "A": "Đối tượng điều chỉnh và Phương pháp điều chỉnh.",
+            "B": "Tên gọi của văn bản luật và Cơ quan ban hành.",
+            "C": "Độ tuổi của chủ thể và Giá trị tài sản tranh chấp.",
+            "D": "Số lượng điều luật và Thời điểm có hiệu lực."
+          },
+          "answer": "A",
+          "explanation": "Hai căn cứ kinh điển để phân định ngành luật là: (1) Đối tượng điều chỉnh (nhóm quan hệ xã hội cùng loại) và (2) Phương pháp điều chỉnh (cách thức Nhà nước tác động lên cách xử sự của chủ thể)."
+        },
+        {
+          "num": 9,
+          "meta": "Chương 7 – Vừa",
+          "question": "Chính quyền tổ chức các buổi tuyên truyền pháp luật lưu động, xây dựng tủ sách pháp luật ở xã và đưa môn Pháp luật đại cương vào giảng dạy tại các trường đại học nhằm nâng cao nhận thức của người dân về quyền và nghĩa vụ của mình. Hoạt động này thuộc phương diện bảo đảm nào?",
+          "options": {
+            "A": "Bảo đảm về Kinh tế.",
+            "B": "Bảo đảm về Quốc phòng.",
+            "C": "Bảo đảm về Tư tưởng – văn hóa.",
+            "D": "Bảo đảm về Tài chính công."
+          },
+          "answer": "C",
+          "explanation": "Nâng cao dân trí, giáo dục pháp luật, xây dựng văn hóa tôn trọng quyền con người thuộc phương diện Bảo đảm về tư tưởng – văn hóa."
+        },
+        {
+          "num": 10,
+          "meta": "Chương 6 – Khó",
+          "question": "Ông A là Trưởng phòng Tài chính – Kế toán của một cơ quan nhà nước, do sơ suất tính toán nhầm lẫn về chuyên môn (hoàn toàn không có mục đích tư lợi hay nhận lợi ích gì) nên đã ký duyệt chi sai quy định gây thất thoát 200 triệu đồng ngân sách. Hành vi của ông A có phải là hành vi THAM NHŨNG không?",
+          "options": {
+            "A": "Có, vì ông A là người có chức vụ, quyền hạn.",
+            "B": "Có, đây là tội tham ô tài sản.",
+            "C": "Không, vì thiếu yếu tố 'vụ lợi' (động cơ, mục đích nhằm đạt được lợi ích vật chất hoặc phi vật chất không chính đáng); ông A có thể bị xử lý về hành vi thiếu trách nhiệm gây hậu quả nghiêm trọng hoặc kỷ luật công vụ.",
+            "D": "Có, vì cứ gây thất thoát tiền ngân sách là mặc nhiên cấu thành hành vi tham nhũng."
+          },
+          "answer": "C",
+          "explanation": "Động cơ VỤ LỢI là một trong 3 đặc trưng bắt buộc của tham nhũng. Sai phạm do thiếu năng lực, sơ suất, thiếu trách nhiệm mà không nhằm vụ lợi thì không phải hành vi tham nhũng."
+        },
+        {
+          "num": 11,
+          "meta": "Chương 4 – Khó",
+          "question": "Tình huống xác định Lỗi: Tài xế Q lái xe tải chạy với tốc độ 90 km/h qua khu vực đông dân cư (biển báo giới hạn 50 km/h). Tài xế Q thấy trước chạy nhanh như vậy có thể gây tai nạn, nhưng tin tưởng tuyệt đối vào tay lái 'lụa' 15 năm kinh nghiệm của mình rằng sẽ xử lý kịp không đâm vào ai. Hậu quả là xe mất lái đâm chết người đi đường. Lỗi của tài xế Q là:",
+          "options": {
+            "A": "Lỗi Vô ý vì quá tự tin (thấy trước hậu quả có thể xảy ra nhưng tin rằng sẽ không xảy ra hoặc có thể ngăn ngừa được).",
+            "B": "Lỗi Vô ý do cẩu thả.",
+            "C": "Lỗi Cố ý trực tiếp.",
+            "D": "Lỗi Cố ý gián tiếp."
+          },
+          "answer": "A",
+          "explanation": "Từ khóa nhận diện Vô ý vì quá tự tin: 'THẤY TRƯỚC hậu quả có thể xảy ra, nhưng TIN RẰNG mình sẽ ngăn ngừa được / hậu quả sẽ không xảy ra'."
+        },
+        {
+          "num": 12,
+          "meta": "Chương 6 – Vừa",
+          "question": "Theo Luật Phòng, chống tham nhũng 2018, đối tượng nào sau đây KHÔNG được coi là 'người có chức vụ, quyền hạn'?",
+          "options": {
+            "A": "Người đại diện phần vốn nhà nước tại doanh nghiệp và người giữ chức danh, chức vụ quản lý trong doanh nghiệp, tổ chức.",
+            "B": "Sĩ quan, quân nhân chuyên nghiệp, công nhân, viên chức quốc phòng; sĩ quan, hạ sĩ quan nghiệp vụ Công an nhân dân.",
+            "C": "Cán bộ, công chức, viên chức.",
+            "D": "Một sinh viên đại học đang đi làm thêm phục vụ bàn tại quán cà phê."
+          },
+          "answer": "D",
+          "explanation": "Khoản 2 Điều 3 Luật PCTN 2018 quy định cụ thể các nhóm người có chức vụ, quyền hạn (gồm cả khu vực nhà nước và người giữ chức danh quản lý ở khu vực ngoài nhà nước). Sinh viên đi làm phục vụ bàn không phải người có chức vụ, quyền hạn."
+        },
+        {
+          "num": 13,
+          "meta": "Chương 2 – Khó",
+          "question": "Quốc hội quyết định thành lập, giải thể, nhập, chia, điều chỉnh địa giới hành chính cấp nào sau đây?",
+          "options": {
+            "A": "Tất cả các cấp từ tỉnh đến thôn, tổ dân phố.",
+            "B": "Chỉ cấp xã, phường, thị trấn.",
+            "C": "Cấp tỉnh, thành phố trực thuộc Trung ương (và đơn vị hành chính – kinh tế đặc biệt); còn cấp huyện và cấp xã thuộc thẩm quyền của Ủy ban Thường vụ Quốc hội.",
+            "D": "Chỉ cấp huyện, quận, thị xã."
+          },
+          "answer": "C",
+          "explanation": "Phân biệt thẩm quyền địa giới hành chính (Điều 70 & Điều 74 Hiến pháp 2013): Quốc hội quyết định đối với cấp TỈNH và đơn vị hành chính – kinh tế đặc biệt; Ủy ban Thường vụ Quốc hội quyết định đối với các đơn vị hành chính DƯỚI cấp tỉnh (huyện, xã)."
+        },
+        {
+          "num": 14,
+          "meta": "Chương 4 – Vừa",
+          "question": "Trong lĩnh vực Xử phạt vi phạm hành chính, cơ quan hoặc người nào sau đây KHÔNG có thẩm quyền áp dụng trách nhiệm hành chính?",
+          "options": {
+            "A": "Chủ tịch Ủy ban nhân dân các cấp.",
+            "B": "Quản lý thị trường, Thanh tra chuyên ngành, Hải quan, Kiểm lâm.",
+            "C": "Giám đốc một công ty trách nhiệm hữu hạn tư nhân.",
+            "D": "Chiến sĩ, Trưởng Công an nhân dân các cấp."
+          },
+          "answer": "C",
+          "explanation": "Trách nhiệm hành chính do các cơ quan/người có thẩm quyền quản lý hành chính nhà nước (UBND, Công an, Thanh tra, Hải quan, Thuế, Quản lý thị trường...) áp dụng; doanh nghiệp tư nhân không có thẩm quyền xử phạt hành chính."
+        },
+        {
+          "num": 15,
+          "meta": "Chương 3 – Khó",
+          "question": "Điểm khác biệt CƠ BẢN giữa Quy phạm pháp luật với Quy phạm đạo đức, Quy phạm tôn giáo và Điều lệ của tổ chức xã hội là gì?",
+          "options": {
+            "A": "QPPL do Nhà nước ban hành/thừa nhận, mang tính bắt buộc chung đối với mọi đối tượng trong phạm vi điều chỉnh và được bảo đảm thực hiện bằng cưỡng chế nhà nước.",
+            "B": "QPPL không bao giờ thay đổi, còn quy phạm đạo đức thay đổi liên tục.",
+            "C": "QPPL chỉ được viết bằng ngôn ngữ văn học.",
+            "D": "QPPL chỉ điều chỉnh các quan hệ kinh tế, không điều chỉnh quan hệ gia đình."
+          },
+          "answer": "A",
+          "explanation": "Chỉ QPPL mới hội tụ đủ các dấu hiệu: do Nhà nước ban hành/thừa nhận, tính quy phạm phổ biến (bắt buộc chung), tính xác định chặt chẽ về hình thức và được bảo đảm bằng cưỡng chế nhà nước."
+        },
+        {
+          "num": 16,
+          "meta": "Chương 2 – Khó",
+          "question": "Nếu một quân nhân tại ngũ (đang phục vụ trong Quân đội nhân dân Việt Nam) phạm tội trộm cắp tài sản của đơn vị, cơ quan nào có thẩm quyền xét xử vụ án này?",
+          "options": {
+            "A": "Tòa án nhân dân cấp huyện nơi đóng quân.",
+            "B": "Chỉ huy trưởng đơn vị tự tuyên án phạt tù.",
+            "C": "Tòa án quân sự (thuộc hệ thống Tòa án nhân dân).",
+            "D": "Tòa án nhân dân tối cao xét xử sơ thẩm."
+          },
+          "answer": "C",
+          "explanation": "Hệ thống Tòa án nhân dân Việt Nam bao gồm TAND các cấp và các Tòa án quân sự. Tòa án quân sự có thẩm quyền xét xử các vụ án hình sự mà bị cáo là quân nhân tại ngũ hoặc vụ án liên quan đến bí mật quân sự, gây thiệt hại cho Quân đội."
+        },
+        {
+          "num": 17,
+          "meta": "Chương 4 – Khó",
+          "question": "Phân biệt sự khác nhau giữa 'Tuân thủ pháp luật' và 'Thi hành pháp luật' qua cặp hành vi giao thông sau: (1) Không đi ngược chiều trên đường một chiều; (2) Đội mũ bảo hiểm cài quai đúng quy cách khi đi xe máy. Kết luận nào đúng?",
+          "options": {
+            "A": "(1) là Thi hành pháp luật; (2) là Tuân thủ pháp luật.",
+            "B": "(1) là Tuân thủ pháp luật (hành vi thụ động – không làm điều cấm); (2) là Thi hành pháp luật (hành vi tích cực – chủ động làm điều bắt buộc).",
+            "C": "Cả (1) và (2) đều là Áp dụng pháp luật.",
+            "D": "Cả (1) và (2) đều là Sử dụng pháp luật."
+          },
+          "answer": "B",
+          "explanation": "Mẹo phân biệt nhanh: Tuân thủ = KHÔNG LÀM (thụ động, kiềm chế trước quy phạm cấm đoán); Thi hành = PHẢI LÀM (chủ động hành động theo quy phạm bắt buộc)."
+        },
+        {
+          "num": 18,
+          "meta": "Chương 4 – Vừa",
+          "question": "Mục đích CƠ BẢN của việc truy cứu Trách nhiệm pháp lý trong xã hội hiện đại là gì?",
+          "options": {
+            "A": "Chỉ nhằm mục đích thu thật nhiều tiền cho ngân sách.",
+            "B": "Trừng phạt người vi phạm tương xứng với lỗi, khắc phục hậu quả thiệt hại, giáo dục cải tạo người vi phạm và phòng ngừa chung cho toàn xã hội.",
+            "C": "Loại bỏ vĩnh viễn mọi người vi phạm ra khỏi đời sống xã hội.",
+            "D": "Chỉ nhằm mục đích trả thù người vi phạm một cách hà khắc nhất."
+          },
+          "answer": "B",
+          "explanation": "Truy cứu TNPL kết hợp mục đích trừng phạt răn đe với giáo dục, cải tạo người vi phạm trở thành công dân có ích và phòng ngừa chung (ngăn người khác vi phạm)."
+        },
+        {
+          "num": 19,
+          "meta": "Chương 2 – Vừa",
+          "question": "Khi Quốc hội không họp (giữa hai kỳ họp Quốc hội), cơ quan nào là cơ quan thường trực của Quốc hội, có quyền ban hành Pháp lệnh và giải thích Hiến pháp, luật, pháp lệnh?",
+          "options": {
+            "A": "Ủy ban Thường vụ Quốc hội.",
+            "B": "Hội đồng Dân tộc.",
+            "C": "Chính phủ.",
+            "D": "Văn phòng Chủ tịch nước."
+          },
+          "answer": "A",
+          "explanation": "Theo Điều 73 và 74 Hiến pháp 2013, Ủy ban Thường vụ Quốc hội là cơ quan thường trực của Quốc hội, có thẩm quyền ra Pháp lệnh và giải thích Hiến pháp, luật, pháp lệnh."
+        },
+        {
+          "num": 20,
+          "meta": "Chương 7 – Khó",
+          "question": "Theo Điều 30 Hiến pháp 2013, chủ thể nào có quyền Khiếu nại, Tố cáo với cơ quan, tổ chức, cá nhân có thẩm quyền về những việc làm trái pháp luật?",
+          "options": {
+            "A": "Chỉ đại biểu Quốc hội.",
+            "B": "Chỉ cán bộ, công chức nhà nước.",
+            "C": "Chỉ công dân Việt Nam từ đủ 21 tuổi trở lên.",
+            "D": "Mọi người (bao gồm công dân Việt Nam, người nước ngoài, người không quốc tịch cư trú tại Việt Nam)."
+          },
+          "answer": "D",
+          "explanation": "Điều 30 Hiến pháp 2013 mở rộng từ 'Công dân' (Hiến pháp 1992) sang 'Mọi người' có quyền khiếu nại, tố cáo — đây là một bước tiến lớn về bảo vệ quyền con người."
+        },
+        {
+          "num": 21,
+          "meta": "Chương 5 – Khó",
+          "question": "Anh Minh cho anh Hùng thuê chiếc ô tô của mình trong thời hạn 1 tháng để chạy dịch vụ. Trong thời gian thuê xe hợp pháp, anh Hùng có những quyền năng nào đối với chiếc ô tô đó?",
+          "options": {
+            "A": "Không có quyền năng nào cả.",
+            "B": "Chỉ có quyền định đoạt, không có quyền sử dụng.",
+            "C": "Đầy đủ cả 3 quyền: chiếm hữu, sử dụng và định đoạt.",
+            "D": "Quyền chiếm hữu và Quyền sử dụng (nhưng KHÔNG có quyền định đoạt như bán, tặng cho hay mang đi cầm cố chiếc xe)."
+          },
+          "answer": "D",
+          "explanation": "Người thuê tài sản được chủ sở hữu chuyển giao quyền chiếm hữu và quyền sử dụng trong thời hạn thuê; quyền ĐỊNH ĐOẠT vẫn thuộc về chủ sở hữu (anh Minh). Nếu anh Hùng tự ý bán xe sẽ vi phạm pháp luật."
+        },
+        {
+          "num": 22,
+          "meta": "Chương 6 – Vừa",
+          "question": "Theo Luật Phòng, chống tham nhũng năm 2018, định nghĩa chính xác về 'Tham nhũng' là gì?",
+          "options": {
+            "A": "Là hành vi làm trái quy định của cơ quan do thiếu năng lực chuyên môn.",
+            "B": "Là mọi hành vi trộm cắp, cướp giật tài sản có giá trị lớn trong xã hội.",
+            "C": "Là hành vi của công dân bình thường đưa tiền cho người khác để mua hàng hóa.",
+            "D": "Là hành vi của người có chức vụ, quyền hạn đã lợi dụng chức vụ, quyền hạn đó vì vụ lợi."
+          },
+          "answer": "D",
+          "explanation": "Khoản 1 Điều 3 Luật PCTN 2018 quy định: Tham nhũng là hành vi của người có chức vụ, quyền hạn đã lợi dụng chức vụ, quyền hạn đó vì vụ lợi. Thiếu 1 trong 3 yếu tố (chủ thể có chức vụ quyền hạn, lợi dụng chức vụ quyền hạn, động cơ vụ lợi) thì không phải tham nhũng."
+        },
+        {
+          "num": 23,
+          "meta": "Chương 3 – Khó",
+          "question": "Điều 579 Bộ luật Dân sự 2015 quy định: \"Người chiếm hữu, người sử dụng tài sản của người khác mà không có căn cứ pháp luật thì phải hoàn trả cho chủ sở hữu\". Xác định đúng các bộ phận của quy phạm này:",
+          "options": {
+            "A": "Chỉ có Chế tài, không có Giả định và Quy định.",
+            "B": "Giả định: 'phải hoàn trả cho chủ sở hữu'; Chế tài: 'người chiếm hữu tài sản'.",
+            "C": "Giả định: 'Người chiếm hữu, người sử dụng tài sản của người khác mà không có căn cứ pháp luật'; Quy định: 'phải hoàn trả cho chủ sở hữu'; Chế tài: không nêu trực tiếp trong điều này.",
+            "D": "Giả định: 'chủ sở hữu'; Quy định: 'chiếm hữu tài sản'; Chế tài: 'không có căn cứ pháp luật'."
+          },
+          "answer": "C",
+          "explanation": "Chủ thể và hoàn cảnh là người chiếm hữu/sử dụng tài sản không có căn cứ pháp luật (Giả định); cách xử sự bắt buộc là phải hoàn trả cho chủ sở hữu (Quy định)."
+        },
+        {
+          "num": 24,
+          "meta": "Chương 3 – Khó",
+          "question": "Nhận định nào sau đây là ĐÚNG về mối quan hệ giữa 'Điều luật' (trong văn bản quy phạm pháp luật) và 'Quy phạm pháp luật'?",
+          "options": {
+            "A": "Điều luật và Quy phạm pháp luật là hai khái niệm đồng nhất hoàn toàn.",
+            "B": "Một điều luật có thể chứa nhiều quy phạm pháp luật, hoặc một quy phạm pháp luật có thể được trình bày rải rác ở nhiều điều luật khác nhau.",
+            "C": "Mỗi điều luật bắt buộc chỉ chứa đúng 01 quy phạm pháp luật và phải hiện đủ 3 bộ phận Giả định, Quy định, Chế tài.",
+            "D": "Trật tự trình bày trong điều luật bắt buộc lúc nào cũng phải là Giả định đứng đầu, Quy định ở giữa, Chế tài đứng cuối."
+          },
+          "answer": "B",
+          "explanation": "Do kỹ thuật lập pháp nhằm tránh trùng lặp, một điều luật có thể chứa nhiều QPPL (ví dụ một điều có nhiều khoản, điểm); ngược lại, 3 bộ phận của 1 QPPL có thể nằm ở các điều luật/văn bản khác nhau và trật tự có thể đảo ngược."
+        },
+        {
+          "num": 25,
+          "meta": "Chương 3 – Khó",
+          "question": "Tình huống tổng hợp Chương 3: Sinh viên Lan (20 tuổi, nhận thức bình thường) ký hợp đồng vay 20 triệu đồng của Ngân hàng V để đóng học phí và mua laptop học tập theo đúng quy định của Bộ luật Dân sự 2015. Hãy xác định ĐÚNG cả 4 yếu tố: (1) Chủ thể; (2) Khách thể; (3) Sự kiện pháp lý làm phát sinh; (4) Nguồn luật điều chỉnh trực tiếp.",
+          "options": {
+            "A": "(1) Sinh viên Lan và Trường Đại học; (2) Chiếc laptop; (3) Sự biến pháp lý; (4) Tập quán pháp.",
+            "B": "(1) Sinh viên Lan (chưa đủ NLHV); (2) Học phí; (3) Sự biến pháp lý; (4) Nghị quyết HĐND phường.",
+            "C": "(1) Sinh viên Lan (cá nhân có đầy đủ NLCT) và Ngân hàng V (pháp nhân); (2) Khoản tiền vay 20 triệu đồng và tiền lãi; (3) Hành vi pháp lý hợp pháp (ký hợp đồng vay); (4) Văn bản QPPL (Bộ luật Dân sự 2015).",
+            "D": "(1) Chỉ có Ngân hàng V; (2) Bản hợp đồng giấy; (3) Hành vi bất hợp pháp; (4) Án lệ."
+          },
+          "answer": "C",
+          "explanation": "Tổng hợp chuẩn Chương 3: Lan (20 tuổi, nhận thức bình thường) có đầy đủ năng lực chủ thể; Ngân hàng V là pháp nhân; Khách thể là khoản tiền vay & lãi suất mà 2 bên hướng tới; Ký hợp đồng là Hành vi pháp lý hợp pháp; Bộ luật Dân sự 2015 là VBQPPL điều chỉnh trực tiếp."
+        },
+        {
+          "num": 26,
+          "meta": "Chương 2 – Khó",
+          "question": "Cơ quan nào có quyền phê chuẩn (hoặc không phê chuẩn) Lệnh bắt bị can để tạm giam do Cơ quan Cảnh sát điều tra ban hành trong tố tụng hình sự?",
+          "options": {
+            "A": "Bộ trưởng Bộ Tư pháp.",
+            "B": "Chủ tịch UBND cùng cấp.",
+            "C": "Chủ tịch HĐND cùng cấp.",
+            "D": "Viện kiểm sát nhân dân cùng cấp (thực hiện chức năng công tố và kiểm sát hoạt động điều tra)."
+          },
+          "answer": "D",
+          "explanation": "Trong tố tụng hình sự, để tránh lạm quyền bắt oan sai, Lệnh bắt bị can để tạm giam của Cơ quan điều tra phải được Viện kiểm sát nhân dân cùng cấp phê chuẩn trước khi thi hành."
+        },
+        {
+          "num": 27,
+          "meta": "Chương 7 – Vừa",
+          "question": "Việc bảo đảm thực hiện quyền con người, quyền công dân tại Việt Nam cần được tiến hành đồng bộ trên 04 phương diện cơ bản nào?",
+          "options": {
+            "A": "Bảo đảm về Thời tiết, Địa lý, Tài nguyên và Dân số.",
+            "B": "Chỉ cần duy nhất bảo đảm về Pháp lý (ghi vào Hiến pháp là tự động thực hiện được).",
+            "C": "Bảo đảm về Quân sự, Ngoại giao, Thể thao và Du lịch.",
+            "D": "Bảo đảm về Chính trị, Kinh tế, Pháp lý và Tư tưởng – văn hóa."
+          },
+          "answer": "D",
+          "explanation": "4 điều kiện bảo đảm thực hiện quyền con người, quyền công dân: Chính trị (chế độ dân chủ, Nhà nước của dân), Kinh tế (nguồn lực vật chất), Pháp lý (hệ thống luật + cơ chế xét xử/khiếu nại), Tư tưởng – văn hóa (dân trí, ý thức pháp luật)."
+        },
+        {
+          "num": 28,
+          "meta": "Chương 7 – Khó",
+          "question": "Một công ty may mặc vì muốn tăng sản lượng mùa cao điểm đã giữ bản chính Căn cước công dân của công nhân và ép công nhân tăng ca liên tục 14 tiếng/ngày không cho nghỉ, đe dọa không trả lương nếu nghỉ việc. Hành vi của công ty này vi phạm trực tiếp quy định nào tại Điều 35 Hiến pháp 2013?",
+          "options": {
+            "A": "Không vi phạm vì công ty có trả lương tăng ca.",
+            "B": "Chỉ vi phạm quy tắc ứng xử xã hội, không vi phạm Hiến pháp.",
+            "C": "Vi phạm khoản 3 Điều 35 Hiến pháp 2013: 'Nghiêm cấm phân biệt đối xử, cưỡng bức lao động, sử dụng nhân công dưới độ tuổi lao động tối thiểu' (và vi phạm Bộ luật Lao động 2019).",
+            "D": "Chỉ vi phạm nếu công nhân là người nước ngoài."
+          },
+          "answer": "C",
+          "explanation": "Điều 35 Hiến pháp 2013 bảo vệ quyền làm việc, điều kiện làm việc công bằng, an toàn và NGHIÊM CẤM cưỡng bức lao động (giữ giấy tờ tùy thân để ép buộc làm việc là hành vi bị cấm tuyệt đối theo Bộ luật Lao động 2019)."
+        },
+        {
+          "num": 29,
+          "meta": "Chương 1 – Khó",
+          "question": "Một câu lạc bộ doanh nhân thu hội phí 10 triệu đồng/năm đối với các thành viên tự nguyện tham gia; trong khi Nhà nước thu thuế thu nhập cá nhân theo luật định. Sự khác biệt bản chất giữa 'Thuế' của Nhà nước và 'Hội phí' của câu lạc bộ là gì?",
+          "options": {
+            "A": "Thuế mang tính bắt buộc đơn phương bằng quyền lực công cộng, không hoàn trả trực tiếp và dùng cho lợi ích công; hội phí mang tính tự nguyện theo điều lệ tổ chức.",
+            "B": "Thuế chỉ thu bằng tiền mặt, còn hội phí có thể chuyển khoản.",
+            "C": "Thuế chỉ áp dụng cho người nước ngoài, hội phí áp dụng cho công dân.",
+            "D": "Không có sự khác biệt vì cả hai đều là khoản đóng góp tài chính."
+          },
+          "answer": "A",
+          "explanation": "Đặc trưng thứ 5 của Nhà nước là quy định và thu thuế dưới hình thức bắt buộc. Thuế được bảo đảm bằng cưỡng chế nhà nước, không mang tính đối giá trực tiếp (người nộp thuế không nhận lại hàng hóa tương ứng ngay lập tức) và nhằm duy trì bộ máy nhà nước cùng phúc lợi công."
+        },
+        {
+          "num": 30,
+          "meta": "Chương 5 – Vừa",
+          "question": "Theo Điều 12 Bộ luật Hình sự 2015, độ tuổi chịu trách nhiệm hình sự của cá nhân được quy định như thế nào?",
+          "options": {
+            "A": "Người từ đủ 16 tuổi trở lên phải chịu trách nhiệm hình sự về mọi tội phạm (trừ tội mà BLHS có quy định khác); người từ đủ 14 tuổi đến dưới 16 tuổi chỉ phải chịu trách nhiệm hình sự về tội rất nghiêm trọng, đặc biệt nghiêm trọng thuộc danh mục luật định.",
+            "B": "Mọi công dân từ đủ 14 tuổi trở lên đều phải chịu trách nhiệm hình sự về tất cả các tội phạm.",
+            "C": "Chỉ người từ đủ 18 tuổi trở lên mới phải chịu trách nhiệm hình sự.",
+            "D": "Người từ đủ 12 tuổi trở lên đã phải chịu trách nhiệm hình sự."
+          },
+          "answer": "A",
+          "explanation": "Mốc tuổi TNHS cực hay ra thi: Đủ 16 tuổi = mọi tội phạm; Đủ 14 đến dưới 16 tuổi = chỉ tội rất nghiêm trọng & đặc biệt nghiêm trọng thuộc danh mục Điều 12 khoản 2 BLHS (như giết người, hiếp dâm, cướp tài sản, ma túy...)."
+        },
+        {
+          "num": 31,
+          "meta": "Chương 1 – Vừa",
+          "question": "Trong xã hội Cộng sản nguyên thủy, Hội đồng thị tộc vẫn có quyền lực và đôi khi áp dụng hình phạt trục xuất khỏi thị tộc đối với người vi phạm. Tại sao quyền lực này KHÔNG được coi là quyền lực nhà nước?",
+          "options": {
+            "A": "Vì Hội đồng thị tộc không có người đứng đầu.",
+            "B": "Vì Hội đồng thị tộc chỉ xử phạt trẻ em.",
+            "C": "Vì trong xã hội nguyên thủy không có bất kỳ quy tắc xử sự nào.",
+            "D": "Vì quyền lực đó hòa nhập với toàn bộ dân cư, không tách rời xã hội và không có bộ máy cưỡng chế chuyên nghiệp đứng trên xã hội."
+          },
+          "answer": "D",
+          "explanation": "Quyền lực trong xã hội nguyên thủy là quyền lực xã hội tự quản, do chính cộng đồng thực hiện dựa trên uy tín và tập quán, chưa tách rời thành một bộ máy cưỡng chế chuyên nghiệp (quân đội, cảnh sát, nhà tù) như Nhà nước."
+        },
+        {
+          "num": 32,
+          "meta": "Chương 1 – Vừa",
+          "question": "Vì sao trong kiểu Pháp luật phong kiến, hình phạt thường rất hà khắc và có quy định 'Bát nghị' (8 hạng người thuộc hoàng tộc, công thần, quan lại được giảm nhẹ hoặc miễn hình phạt khi phạm tội)?",
+          "options": {
+            "A": "Vì Pháp luật phong kiến công khai thừa nhận và bảo vệ đặc quyền, đặc lợi của giai cấp địa chủ, quý tộc phong kiến, mang tính đẳng cấp sâu sắc.",
+            "B": "Vì Pháp luật phong kiến không phân biệt tội phạm và hành vi hợp pháp.",
+            "C": "Vì Pháp luật phong kiến áp dụng nguyên tắc bình đẳng trước pháp luật.",
+            "D": "Vì xã hội phong kiến thiếu nhà tù."
+          },
+          "answer": "A",
+          "explanation": "Tính đẳng cấp và công khai bảo vệ đặc quyền của vua quan, quý tộc là đặc trưng điển hình của kiểu Pháp luật phong kiến (trái ngược với nguyên tắc bình đẳng trước pháp luật hiện đại)."
+        },
+        {
+          "num": 33,
+          "meta": "Chương 2 – Vừa",
+          "question": "Theo Hiến pháp 2013, Chủ tịch nước CHXHCN Việt Nam có vị trí pháp lý là gì?",
+          "options": {
+            "A": "Người đứng đầu cơ quan lập pháp.",
+            "B": "Người đứng đầu Chính phủ, trực tiếp điều hành nền kinh tế.",
+            "C": "Người đứng đầu Nhà nước, thay mặt nước CHXHCN Việt Nam về đối nội và đối ngoại.",
+            "D": "Người đứng đầu ngành Tòa án."
+          },
+          "answer": "C",
+          "explanation": "Điều 86 Hiến pháp 2013: Chủ tịch nước là người đứng đầu Nhà nước, thay mặt nước CHXHCN Việt Nam về đối nội và đối ngoại."
+        },
+        {
+          "num": 34,
+          "meta": "Chương 4 – Vừa",
+          "question": "Sau khi kiểm tra hồ sơ hợp lệ của chị Lan, Phòng Tài chính – Kế hoạch thuộc UBND quận Hải Châu cấp Giấy chứng nhận đăng ký hộ kinh doanh cho chị Lan. Hoạt động của cơ quan nhà nước này thuộc hình thức thực hiện pháp luật nào?",
+          "options": {
+            "A": "Tuân thủ pháp luật.",
+            "B": "Sử dụng pháp luật.",
+            "C": "Thi hành pháp luật.",
+            "D": "Áp dụng pháp luật."
+          },
+          "answer": "D",
+          "explanation": "Áp dụng pháp luật là hoạt động mang tính tổ chức quyền lực nhà nước, CHỈ do cơ quan nhà nước hoặc người có thẩm quyền thực hiện để ban hành quyết định cá biệt (cấp giấy phép, xử phạt, tuyên án...)."
+        },
+        {
+          "num": 35,
+          "meta": "Chương 4 – Khó",
+          "question": "Ai là người có thẩm quyền áp dụng 'Trách nhiệm kỷ luật' đối với một nhân viên vi phạm nội quy lao động trong một công ty tư nhân?",
+          "options": {
+            "A": "Cảnh sát giao thông.",
+            "B": "Người sử dụng lao động (Giám đốc / Thủ trưởng doanh nghiệp) theo đúng trình tự Bộ luật Lao động quy định.",
+            "C": "Viện kiểm sát nhân dân.",
+            "D": "Tòa án nhân dân tối cao."
+          },
+          "answer": "B",
+          "explanation": "Trách nhiệm kỷ luật do Thủ trưởng cơ quan, đơn vị, trường học hoặc người sử dụng lao động trực tiếp quản lý áp dụng đối với cá nhân thuộc quyền quản lý của mình."
+        },
+        {
+          "num": 36,
+          "meta": "Chương 6 – Khó",
+          "question": "Tại sao trong công tác phòng, chống tham nhũng, 'cơ chế kiểm soát quyền lực' lỏng lẻo lại được coi là một trong những nguyên nhân gốc rễ nhất?",
+          "options": {
+            "A": "Bởi vì chỉ có doanh nghiệp tư nhân mới có quyền lực.",
+            "B": "Bởi vì quyền lực nhà nước không cần thiết cho xã hội.",
+            "C": "Bởi vì quyền lực nhà nước khi được giao cho cá nhân/tổ chức mà không có cơ chế kiểm tra, giám sát chặt chẽ và giải trình minh bạch thì luôn có xu hướng tự nhiên bị tha hóa và bị lợi dụng để phục vụ lợi ích cá nhân (lợi ích nhóm).",
+            "D": "Bởi vì pháp luật không cho phép giám sát người đứng đầu."
+          },
+          "answer": "C",
+          "explanation": "Nguyên lý nổi tiếng về quyền lực: 'Mọi quyền lực đều phải được kiểm soát chặt chẽ bằng cơ chế; quyền lực phải được ràng buộc bằng trách nhiệm'. Buông lỏng kiểm soát quyền lực là mảnh đất màu mỡ cho tham nhũng."
+        },
+        {
+          "num": 37,
+          "meta": "Chương 3 – Vừa",
+          "question": "Để một Quan hệ pháp luật cụ thể phát sinh, thay đổi hoặc chấm dứt trong thực tế cần hội tụ đủ 3 căn cứ (điều kiện) nào?",
+          "options": {
+            "A": "(1) Có quy phạm pháp luật điều chỉnh; (2) Chủ thể có năng lực chủ thể; (3) Có sự kiện pháp lý xảy ra.",
+            "B": "(1) Có hợp đồng bằng giấy; (2) Có công chứng; (3) Có người làm chứng.",
+            "C": "(1) Chỉ cần có sự kiện pháp lý xảy ra là đủ, không cần quy phạm pháp luật.",
+            "D": "(1) Có Tòa án xét xử; (2) Có luật sư; (3) Có cảnh sát."
+          },
+          "answer": "A",
+          "explanation": "Ba điều kiện cần và đủ để phát sinh/thay đổi/chấm dứt QHPL: QPPL (cơ sở pháp lý) + Năng lực chủ thể (chủ thể đủ điều kiện) + Sự kiện pháp lý (ngòi nổ thực tế)."
+        },
+        {
+          "num": 38,
+          "meta": "Chương 1 – Vừa",
+          "question": "Trong lịch sử, khi một bộ tộc mở rộng lãnh thổ, xuất hiện của cải dư thừa và phân hóa giàu nghèo nhưng chưa có mâu thuẫn đối kháng gay gắt đến mức không thể điều hòa, thì theo học thuyết Mác – Lênin, Nhà nước có xuất hiện hay không?",
+          "options": {
+            "A": "Không, vì Nhà nước chỉ ra đời khi có chiến tranh chinh phục giữa các bộ tộc.",
+            "B": "Có, vì chỉ cần có của cải dư thừa là Nhà nước tự động hình thành.",
+            "C": "Có, vì bộ tộc lúc này đã có hội đồng thị tộc thực hiện quyền lực cưỡng chế.",
+            "D": "Không, vì Nhà nước chỉ ra đời khi hội tụ đủ cả tiền đề kinh tế (tư hữu) và tiền đề xã hội (mâu thuẫn giai cấp không thể điều hòa)."
+          },
+          "answer": "D",
+          "explanation": "Theo học thuyết Mác – Lênin, Nhà nước ra đời đòi hỏi đồng thời 2 tiền đề: kinh tế (xuất hiện chế độ tư hữu) và xã hội (phân hóa giai cấp và mâu thuẫn giai cấp gay gắt đến mức không thể điều hòa). Thiếu một trong hai điều kiện thì Nhà nước chưa ra đời."
+        },
+        {
+          "num": 39,
+          "meta": "Chương 7 – Vừa",
+          "question": "Một người không quốc tịch đang cư trú hợp pháp tại Đà Nẵng có được hưởng các 'Quyền con người' như quyền sống, quyền bất khả xâm phạm về thân thể, quyền được bảo vệ sức khỏe không? Điều này thể hiện đặc trưng nào?",
+          "options": {
+            "A": "Có, vì Quyền con người mang 'Tính phổ biến' — áp dụng cho tất cả mọi người không phân biệt quốc tịch, chủng tộc, giới tính, tôn giáo hay địa vị xã hội.",
+            "B": "Không, vì người không quốc tịch không được pháp luật bảo vệ bất kỳ quyền nào.",
+            "C": "Chỉ được hưởng nếu người đó đóng đủ 10 năm thuế.",
+            "D": "Chỉ được hưởng khi xin nhập quốc tịch Việt Nam thành công."
+          },
+          "answer": "A",
+          "explanation": "Tính phổ biến khẳng định mọi cá nhân sinh ra đều có quyền con người như nhau mà không bị giới hạn bởi biên giới quốc gia hay tư cách quốc tịch."
+        },
+        {
+          "num": 40,
+          "meta": "Chương 1 – Vừa",
+          "question": "Phân biệt 'Hình thức bên trong' và 'Hình thức bên ngoài' của Pháp luật, nhận định nào sau đây là CHÍNH XÁC?",
+          "options": {
+            "A": "Hình thức bên ngoài chỉ có ở Nhà nước liên bang.",
+            "B": "Cả hai khái niệm đều chỉ chung một thứ là Hiến pháp.",
+            "C": "Hình thức bên trong là cấu trúc nội tại của hệ thống pháp luật (QPPL, chế định, ngành luật); hình thức bên ngoài là các nguồn pháp luật (Tập quán pháp, Tiền lệ pháp, Văn bản QPPL).",
+            "D": "Hình thức bên trong là các loại văn bản luật; hình thức bên ngoài là các ngành luật."
+          },
+          "answer": "C",
+          "explanation": "Cần phân biệt rõ: Hình thức bên trong = Cấu trúc bên trong (QPPL → Chế định → Ngành luật); Hình thức bên ngoài (Nguồn pháp luật) = Cách thức biểu hiện ra bên ngoài (Tập quán pháp, Tiền lệ pháp, VBQPPL)."
+        },
+        {
+          "num": 41,
+          "meta": "Chương 1 – Vừa",
+          "question": "Ý chí được thể hiện trong Pháp luật trước hết và chủ yếu là ý chí của chủ thể nào?",
+          "options": {
+            "A": "Ý chí ngẫu nhiên của từng cá nhân riêng lẻ.",
+            "B": "Ý chí của riêng ngành Tòa án.",
+            "C": "Ý chí của các tổ chức phi chính phủ nước ngoài.",
+            "D": "Ý chí của giai cấp thống trị (được nâng lên thành ý chí của Nhà nước) trong điều kiện kinh tế – xã hội cụ thể."
+          },
+          "answer": "D",
+          "explanation": "Đây là nội dung cốt lõi của tính giai cấp trong bản chất pháp luật: Pháp luật là ý chí của giai cấp thống trị được đề lên thành luật, nhưng nội dung ý chí đó bị quy định bởi điều kiện sinh hoạt vật chất của giai cấp ấy."
+        },
+        {
+          "num": 42,
+          "meta": "Chương 7 – Khó",
+          "question": "So sánh phạm vi giữa 'Quyền con người' và 'Quyền cơ bản của công dân', nhận định nào sau đây là CHÍNH XÁC?",
+          "options": {
+            "A": "Công dân Việt Nam chỉ có quyền công dân mà không có quyền con người.",
+            "B": "Quyền con người có phạm vi chủ thể rộng hơn (áp dụng cho mọi cá nhân không phân biệt quốc tịch); còn Quyền công dân chỉ áp dụng cho người có quốc tịch của quốc gia đó và thường bao gồm các quyền gắn liền với chính trị, chủ quyền quốc gia (bầu cử, ứng cử, bảo vệ Tổ quốc...).",
+            "C": "Quyền con người và Quyền công dân là hai khái niệm hoàn toàn tách rời, không có phần nào giao nhau.",
+            "D": "Quyền công dân có phạm vi chủ thể rộng hơn Quyền con người."
+          },
+          "answer": "B",
+          "explanation": "Về chủ thể: Quyền con người (mọi người) \\> Quyền công dân (chỉ người có quốc tịch). Công dân Việt Nam đương nhiên vừa được hưởng trọn vẹn Quyền con người, vừa được hưởng các Quyền công dân (gắn với chủ quyền, chính trị)."
+        },
+        {
+          "num": 43,
+          "meta": "Chương 6 – Vừa",
+          "question": "Yếu tố 'Vụ lợi' trong khái niệm tham nhũng theo Luật Phòng, chống tham nhũng 2018 được hiểu như thế nào là ĐẦY ĐỦ và CHÍNH XÁC nhất?",
+          "options": {
+            "A": "Là việc nhận tiền lương và phụ cấp hợp pháp từ ngân sách nhà nước.",
+            "B": "Là việc người có chức vụ, quyền hạn đã lợi dụng chức vụ, quyền hạn nhằm đạt được lợi ích VẬT CHẤT hoặc lợi ích PHI VẬT CHẤT không chính đáng.",
+            "C": "Chỉ bao gồm việc nhận tiền mặt hoặc vàng bạc, bất động sản.",
+            "D": "Chỉ bao gồm việc thăng chức cho bản thân người đó, không tính lợi ích cho người thân."
+          },
+          "answer": "B",
+          "explanation": "Khoản 7 Điều 3 Luật PCTN 2018: Vụ lợi bao gồm cả lợi ích vật chất (tiền, tài sản, chuyến du lịch...) và lợi ích phi vật chất (địa vị, danh tiếng, ưu ái, nâng điểm thi cho con, tình cảm...) không chính đáng."
+        },
+        {
+          "num": 44,
+          "meta": "Chương 7 – Vừa",
+          "question": "Theo khoản 1 Điều 14 Hiến pháp năm 2013, ở nước CHXHCN Việt Nam, các quyền con người, quyền công dân về chính trị, dân sự, kinh tế, văn hóa, xã hội được:",
+          "options": {
+            "A": "Chỉ công nhận đối với các quyền về kinh tế.",
+            "B": "Công nhận, tôn trọng, bảo vệ, bảo đảm theo Hiến pháp và pháp luật.",
+            "C": "Ban phát, cấp phép và thu hồi tùy theo điều kiện từng địa phương.",
+            "D": "Tạm thời ghi nhận trong thời gian hòa bình."
+          },
+          "answer": "B",
+          "explanation": "Ghi nhớ chính xác 4 động từ hiến định tại khoản 1 Điều 14 Hiến pháp 2013: CÔNG NHẬN – TÔN TRỌNG – BẢO VỆ – BẢO ĐẢM."
+        },
+        {
+          "num": 45,
+          "meta": "Chương 3 – Khó",
+          "question": "Trong một vụ việc cụ thể, quy định tại Thông tư của Bộ trưởng Bộ Tài chính có nội dung mâu thuẫn (khác nhau) với quy định tại Nghị định của Chính phủ về cùng một vấn đề. Cơ quan áp dụng pháp luật PHẢI áp dụng văn bản nào?",
+          "options": {
+            "A": "Áp dụng Thông tư của Bộ trưởng vì Thông tư quy định chi tiết hơn.",
+            "B": "Áp dụng văn bản nào ban hành sau mà không cần quan tâm thứ bậc hiệu lực.",
+            "C": "Tạm dừng giải quyết vĩnh viễn và không áp dụng văn bản nào.",
+            "D": "Áp dụng Nghị định của Chính phủ vì Nghị định có hiệu lực pháp lý cao hơn Thông tư của Bộ trưởng."
+          },
+          "answer": "D",
+          "explanation": "Theo Điều 156 Luật Ban hành VBQPPL, khi các VBQPPL có quy định khác nhau về cùng một vấn đề thì áp dụng văn bản có HIỆU LỰC PHÁP LÝ CAO HƠN (Nghị định \\> Thông tư)."
+        },
+        {
+          "num": 46,
+          "meta": "Chương 5 – Khó",
+          "question": "Ba thanh niên A, B, C bàn bạc cùng nhau đi cướp tiệm vàng: A chuẩn bị dao và trực tiếp vào khống chế chủ tiệm, B đứng ngoài cảnh giới, C lái xe máy chờ sẵn để tẩu thoát. Trong Luật Hình sự, trường hợp nhiều người cố ý cùng thực hiện một tội phạm như vậy được gọi là gì và B, C có phạm tội cướp tài sản không?",
+          "options": {
+            "A": "Gọi là 'Tái phạm nguy hiểm'.",
+            "B": "Chỉ có A phạm tội cướp tài sản; B và C không trực tiếp cầm dao nên không phạm tội.",
+            "C": "Gọi là 'Đồng phạm'; cả A (người thực hành), B và C (người giúp sức) đều phạm Tội cướp tài sản và cùng phải chịu trách nhiệm hình sự theo vai trò, mức độ tham gia của từng người.",
+            "D": "B và C chỉ bị xử phạt vi phạm hành chính."
+          },
+          "answer": "C",
+          "explanation": "Điều 17 BLHS 2015: Đồng phạm là trường hợp có hai người trở lên cố ý cùng thực hiện một tội phạm (gồm 4 vai trò: Người tổ chức, Người thực hành, Người xúi giục, Người giúp sức). Tất cả người đồng phạm đều phải chịu TNHS về cùng tội danh đó."
+        },
+        {
+          "num": 47,
+          "meta": "Chương 7 – Khó",
+          "question": "Tình huống: Ông John (quốc tịch Mỹ) kết hôn với công dân Việt Nam và đã sống ổn định tại Đà Nẵng được 10 năm (nhưng vẫn giữ quốc tịch Mỹ, chưa nhập quốc tịch Việt Nam). Trong kỳ bầu cử đại biểu Quốc hội Việt Nam, ông John có quyền đi bỏ phiếu bầu cử không? Và ông John có quyền tự do kinh doanh nhà hàng hợp pháp tại Việt Nam không?",
+          "options": {
+            "A": "Ông John không có cả quyền bầu cử lẫn quyền kinh doanh.",
+            "B": "Ông John có cả quyền bầu cử lẫn quyền tự do kinh doanh vì đã sống ở Việt Nam 10 năm.",
+            "C": "Ông John có quyền bầu cử nhưng không có quyền tự do kinh doanh.",
+            "D": "Ông John KHÔNG có quyền bầu cử (vì bầu cử tại Điều 27 là quyền chính trị dành riêng cho CÔNG DÂN Việt Nam); nhưng ông John CÓ quyền tự do kinh doanh theo pháp luật Việt Nam (vì Điều 33 ghi nhận 'Mọi người có quyền tự do kinh doanh trong những ngành nghề mà pháp luật không cấm')."
+          },
+          "answer": "D",
+          "explanation": "Vận dụng chuẩn sự phân tách chủ thể 'Mọi người' (Điều 33) vs 'Công dân' (Điều 27) trong Hiến pháp 2013."
+        },
+        {
+          "num": 48,
+          "meta": "Chương 5 – Vừa",
+          "question": "Trong mối quan hệ giữa Ý thức pháp luật và Pháp luật, vai trò của Ý thức pháp luật đối với hoạt động XÂY DỰNG pháp luật là gì?",
+          "options": {
+            "A": "Ý thức pháp luật chỉ xuất hiện sau khi đạo luật đã hết hiệu lực.",
+            "B": "Là tiền đề tư tưởng trực tiếp để nhận diện nhu cầu điều chỉnh pháp luật, hoạch định chính sách và soạn thảo các văn bản quy phạm pháp luật có chất lượng, sát thực tiễn.",
+            "C": "Ý thức pháp luật thay thế hoàn toàn văn bản pháp luật, không cần Quốc hội làm luật.",
+            "D": "Ý thức pháp luật không liên quan gì đến việc xây dựng pháp luật."
+          },
+          "answer": "B",
+          "explanation": "Không thể xây dựng được một hệ thống pháp luật tiến bộ nếu các nhà làm luật thiếu ý thức pháp luật khoa học, sâu sắc. Ý thức pháp luật là tiền đề tư tưởng trực tiếp của hoạt động lập pháp."
+        },
+        {
+          "num": 49,
+          "meta": "Chương 6 – Vừa",
+          "question": "Luật Phòng, chống tham nhũng năm 2018 quy định bao nhiêu nhóm hành vi tham nhũng trong khu vực NHÀ NƯỚC và bao nhiêu nhóm hành vi tham nhũng trong khu vực NGOÀI NHÀ NƯỚC?",
+          "options": {
+            "A": "12 hành vi trong khu vực nhà nước và 03 hành vi trong khu vực ngoài nhà nước.",
+            "B": "Chỉ quy định 12 hành vi trong khu vực nhà nước, không quy định khu vực ngoài nhà nước.",
+            "C": "10 hành vi trong khu vực nhà nước và 05 hành vi trong khu vực ngoài nhà nước.",
+            "D": "07 hành vi trong khu vực nhà nước và 07 hành vi trong khu vực ngoài nhà nước."
+          },
+          "answer": "A",
+          "explanation": "Điều 2 Luật PCTN 2018 quy định chính xác: Khoản 1 liệt kê 12 hành vi tham nhũng trong khu vực nhà nước; Khoản 2 liệt kê 03 hành vi tham nhũng trong khu vực ngoài nhà nước."
+        },
+        {
+          "num": 50,
+          "meta": "Chương 7 – Vừa",
+          "question": "Theo Hiến pháp năm 2013 (Chương II), quy định nào sau đây là 'Quyền con người' (chủ thể là 'Mọi người', áp dụng cho cả công dân Việt Nam, người nước ngoài và người không quốc tịch)?",
+          "options": {
+            "A": "Quyền sống (Điều 19); Quyền bất khả xâm phạm về thân thể (Điều 20); Quyền tự do tín ngưỡng, tôn giáo (Điều 24); Quyền tự do kinh doanh trong những ngành nghề mà pháp luật không cấm (Điều 33).",
+            "B": "Quyền tham gia quản lý nhà nước và xã hội (Điều 28).",
+            "C": "Quyền bầu cử và ứng cử vào Quốc hội, Hội đồng nhân dân (Điều 27).",
+            "D": "Quyền biểu quyết khi Nhà nước tổ chức trưng cầu ý dân (Điều 29)."
+          },
+          "answer": "A",
+          "explanation": "Mẹo chốt điểm Chương 7: Các quyền bắt đầu bằng 'Mọi người...' (Điều 19, 20, 21, 24, 30, 31, 32, 33, 38, 43...) là Quyền con người; các quyền chính trị bắt đầu bằng 'Công dân...' (Điều 22, 23, 25, 27, 28, 29...) chỉ dành cho Công dân Việt Nam."
+        },
+        {
+          "num": 51,
+          "meta": "Chương 2 – Vừa",
+          "question": "Cơ quan duy nhất trong Bộ máy Nhà nước CHXHCN Việt Nam có quyền lập hiến (làm và sửa đổi Hiến pháp) và lập pháp (làm và sửa đổi luật) là:",
+          "options": {
+            "A": "Chủ tịch nước.",
+            "B": "Chính phủ.",
+            "C": "Ủy ban Thường vụ Quốc hội.",
+            "D": "Quốc hội."
+          },
+          "answer": "D",
+          "explanation": "Theo Điều 69 Hiến pháp 2013, Quốc hội là cơ quan duy nhất thực hiện quyền lập hiến và quyền lập pháp."
+        },
+        {
+          "num": 52,
+          "meta": "Chương 2 – Khó",
+          "question": "Trong trường hợp một Bộ trưởng (ví dụ Bộ trưởng Bộ Giáo dục và Đào tạo) ban hành Thông tư có nội dung trái với Nghị định của Chính phủ, ai là người có thẩm quyền trực tiếp bãi bỏ Thông tư đó?",
+          "options": {
+            "A": "Tổng Kiểm toán nhà nước.",
+            "B": "Chánh án Tòa án nhân dân tối cao.",
+            "C": "Thủ tướng Chính phủ (có quyền đình chỉ việc thi hành hoặc bãi bỏ văn bản của Bộ trưởng trái với Hiến pháp, luật và văn bản của cơ quan nhà nước cấp trên).",
+            "D": "Chủ tịch UBND thành phố Hà Nội."
+          },
+          "answer": "C",
+          "explanation": "Theo Điều 98 Hiến pháp 2013, Thủ tướng Chính phủ có quyền đình chỉ việc thi hành hoặc bãi bỏ văn bản của Bộ trưởng, Thủ trưởng cơ quan ngang bộ, UBND, Chủ tịch UBND cấp tỉnh trái với Hiến pháp, luật và văn bản cấp trên."
+        },
+        {
+          "num": 53,
+          "meta": "Chương 3 – Vừa",
+          "question": "Xét quy định tại Điều 12 Luật Hôn nhân và Gia đình: \"Nghiêm cấm hành vi kết hôn giả tạo, tảo hôn, cưỡng ép kết hôn\". Đây là loại quy phạm pháp luật nào?",
+          "options": {
+            "A": "Quy phạm pháp luật cho phép (tùy nghi).",
+            "B": "Quy phạm pháp luật cấm đoán (quy phạm dứt khoát).",
+            "C": "Quy phạm pháp luật trao quyền.",
+            "D": "Quy phạm pháp luật định nghĩa."
+          },
+          "answer": "B",
+          "explanation": "Từ khóa 'Nghiêm cấm' thể hiện mệnh lệnh buộc chủ thể không được thực hiện hành vi nhất định — đặc trưng của quy phạm pháp luật cấm đoán."
+        },
+        {
+          "num": 54,
+          "meta": "Chương 7 – Khó",
+          "question": "Trong một vụ án hình sự, Cơ quan điều tra không thu thập đủ chứng cứ chứng minh bị can A thực hiện hành vi giết người, nhưng vẫn nghi ngờ anh A nên yêu cầu Tòa án 'tạm kết án 5 năm tù cho chắc chắn'. Yêu cầu này vi phạm nguyên tắc nào tại Điều 31 Hiến pháp 2013?",
+          "options": {
+            "A": "Vi phạm quyền tự do kinh doanh.",
+            "B": "Không vi phạm vì chỉ cần nghi ngờ là đủ kết án.",
+            "C": "Vi phạm nguyên tắc suy đoán vô tội (trách nhiệm chứng minh tội phạm thuộc về cơ quan có thẩm quyền tiến hành tố tụng; khi không đủ và không thể làm sáng tỏ căn cứ buộc tội thì phải kết luận người bị buộc tội không có tội).",
+            "D": "Vi phạm quyền tự do đi lại."
+          },
+          "answer": "C",
+          "explanation": "Theo nguyên tắc suy đoán vô tội (Điều 31 Hiến pháp 2013 & Điều 13 Bộ luật Tố tụng hình sự 2015), mọi nghi ngờ không thể chứng minh được phải được giải thích theo hướng CÓ LỢI cho người bị buộc tội (tuyên vô tội/đình chỉ)."
+        },
+        {
+          "num": 55,
+          "meta": "Chương 3 – Vừa",
+          "question": "Quy định: \"Khi giao kết hợp đồng mua bán tài sản, các bên có thể thỏa thuận thanh toán bằng tiền mặt hoặc chuyển khoản\" chứa bộ phận Quy định thuộc loại nào?",
+          "options": {
+            "A": "Chế tài dân sự.",
+            "B": "Quy định tùy nghi (cho phép các bên lựa chọn cách xử sự phù hợp).",
+            "C": "Quy định cấm đoán tuyệt đối.",
+            "D": "Quy định dứt khoát (chỉ ấn định một cách xử sự duy nhất)."
+          },
+          "answer": "B",
+          "explanation": "Quy định tùy nghi cho phép chủ thể lựa chọn một trong nhiều phương án xử sự ('có thể thỏa thuận thanh toán bằng tiền mặt hoặc chuyển khoản')."
+        },
+        {
+          "num": 56,
+          "meta": "Chương 4 – Khó",
+          "question": "Tình huống xác định Lỗi: Nhân viên bảo vệ tòa nhà P hút thuốc lá rồi tiện tay vứt tàn thuốc còn đang cháy dở vào thùng giấy carton cạnh kho xăng mà không thèm kiểm tra xem tàn thuốc đã tắt chưa, dẫn đến hỏa hoạn thiêu rụi toàn bộ kho hàng. Lỗi của nhân viên P là:",
+          "options": {
+            "A": "Lỗi Vô ý do cẩu thả (KHÔNG thấy trước hành vi của mình có thể gây ra hậu quả cháy kho, mặc dù theo trách nhiệm và điều kiện thông thường phải thấy trước và có thể thấy trước).",
+            "B": "Lỗi Cố ý gián tiếp.",
+            "C": "Lỗi Cố ý trực tiếp.",
+            "D": "Lỗi Vô ý vì quá tự tin."
+          },
+          "answer": "A",
+          "explanation": "Từ khóa nhận diện Vô ý do cẩu thả: 'KHÔNG thấy trước hậu quả nguy hại mặc dù PHẢI thấy trước và CÓ THỂ thấy trước' (do bất cẩn, tắc trách, không kiểm tra)."
+        },
+        {
+          "num": 57,
+          "meta": "Chương 5 – Vừa",
+          "question": "Khi đọc tin tức về một vụ án tham ô tài sản công hàng trăm tỷ đồng, người dân cảm thấy bức xúc, phẫn nộ và mong muốn pháp luật xử lý thật nghiêm minh. Thái độ, cảm xúc này thuộc bộ phận nào trong cấu trúc Ý thức pháp luật?",
+          "options": {
+            "A": "Tâm lý pháp luật.",
+            "B": "Ý thức pháp luật nghề nghiệp.",
+            "C": "Hệ tư tưởng pháp luật.",
+            "D": "Quy phạm pháp luật bảo vệ."
+          },
+          "answer": "A",
+          "explanation": "Tâm lý pháp luật biểu hiện qua tình cảm, tâm trạng, cảm xúc, thái độ, thói quen của con người trước các hiện tượng pháp lý (sự phẫn nộ trước tội ác, niềm tin vào công lý, thói quen chấp hành luật giao thông...)."
+        },
+        {
+          "num": 58,
+          "meta": "Chương 6 – Vừa",
+          "question": "Theo Điều 22 Luật Phòng, chống tham nhũng 2018, quy định về việc 'Tặng quà và nhận quà tặng' đối với cơ quan, tổ chức, đơn vị và người có chức vụ, quyền hạn là gì?",
+          "options": {
+            "A": "Cán bộ được phép nhận quà tặng nhân dịp lễ, Tết không giới hạn giá trị.",
+            "B": "Cán bộ, công chức được tự do nhận quà tặng từ doanh nghiệp miễn là quà tặng đó không phải tiền mặt.",
+            "C": "Chỉ cấm nhận quà tặng có giá trị trên 100 triệu đồng.",
+            "D": "Cơ quan, đơn vị không được dùng tài chính công, tài sản công làm quà tặng (trừ trường hợp từ thiện, đối ngoại theo quy định); người có chức vụ, quyền hạn KHÔNG được trực tiếp hoặc gián tiếp nhận quà tặng dưới mọi hình thức của cơ quan, tổ chức, cá nhân có liên quan đến công việc do mình giải quyết hoặc thuộc phạm vi quản lý của mình."
+          },
+          "answer": "D",
+          "explanation": "Điều 22 Luật PCTN 2018 quy định rất nghiêm: Người có chức vụ, quyền hạn tuyệt đối KHÔNG được trực tiếp hoặc gián tiếp nhận quà tặng dưới mọi hình thức từ đối tượng có liên quan đến công việc mình đang giải quyết hoặc thuộc phạm vi quản lý."
+        },
+        {
+          "num": 59,
+          "meta": "Chương 5 – Khó",
+          "question": "Phân biệt 'Hệ thống pháp luật' (cấu trúc bên trong) với 'Hệ thống văn bản quy phạm pháp luật' (hình thức bên ngoài), nhận định nào sau đây là CHÍNH XÁC?",
+          "options": {
+            "A": "Mỗi ngành luật bắt buộc chỉ được thể hiện duy nhất trong 01 đạo luật tương ứng.",
+            "B": "Một ngành luật (như Luật Hành chính) có thể được thể hiện trong rất nhiều văn bản quy phạm pháp luật khác nhau; ngược lại một văn bản luật có thể chứa quy phạm của nhiều ngành luật.",
+            "C": "Hệ thống pháp luật và Hệ thống văn bản quy phạm pháp luật là hai khái niệm hoàn toàn đồng nhất.",
+            "D": "Văn bản quy phạm pháp luật thuộc cấu trúc bên trong, còn ngành luật thuộc hình thức bên ngoài."
+          },
+          "answer": "B",
+          "explanation": "Không có sự trùng khớp 1–1 giữa ngành luật và văn bản luật. Ví dụ, Ngành Luật Hành chính không có một 'Bộ luật Hành chính' duy nhất mà nằm rải rác trong hàng trăm luật, nghị định, thông tư khác nhau."
+        },
+        {
+          "num": 60,
+          "meta": "Chương 6 – Khó",
+          "question": "Phân biệt 'Tội tham ô tài sản' (Điều 353 BLHS) và 'Tội nhận hối lộ' (Điều 354 BLHS) trong tình huống thực tế sau: (1) Thủ quỹ UBND xã lấy 50 triệu đồng tiền ngân sách do mình trực tiếp quản lý để tiêu xài; (2) Cán bộ địa chính nhận 50 triệu đồng của người dân để làm nhanh sổ đỏ trái quy định. Kết luận nào CHÍNH XÁC?",
+          "options": {
+            "A": "(1) là Tội nhận hối lộ; (2) là Tội tham ô tài sản.",
+            "B": "(1) là Tội tham ô tài sản (chiếm đoạt tài sản mà mình có trách nhiệm quản lý); (2) là Tội nhận hối lộ (nhận lợi ích từ bên ngoài để làm hoặc không làm một việc vì lợi ích của người đưa hối lộ).",
+            "C": "Cả (1) và (2) đều là Tội giả mạo trong công tác.",
+            "D": "Cả (1) và (2) đều là Tội tham ô tài sản."
+          },
+          "answer": "B",
+          "explanation": "Điểm phân biệt cốt lõi: Tham ô = chiếm đoạt tài sản MÀ MÌNH ĐƯỢC GIAO TRÁCH NHIỆM QUẢN LÝ; Nhận hối lộ = nhận tiền/tài sản/lợi ích phi vật chất TỪ NGƯỜI KHÁC để làm hoặc không làm một việc theo yêu cầu của họ. | | | :-: | |"
+        }
+      ]
+    },
+    {
+      "code": "NGH 2",
+      "title": "Đề thi thử số 2 — Mã đề NGH 2",
+      "description": "60 câu trắc nghiệm (30 Vừa, 30 Khó) phủ trọn 7 chương • 60 phút",
+      "duration_minutes": 60,
+      "questions": [
+        {
+          "num": 1,
+          "meta": "Chương 7 – Khó",
+          "question": "Điều 33 Hiến pháp 2013 quy định: \"Mọi người có quyền tự do kinh doanh trong những ngành nghề mà pháp luật không cấm\". So với tư duy cũ ('chỉ được làm những gì pháp luật cho phép'), quy định này mang lại ý nghĩa thực tiễn đột phá gì cho người dân và doanh nghiệp?",
+          "options": {
+            "A": "Cho phép doanh nghiệp kinh doanh cả ma túy và vũ khí.",
+            "B": "Mở rộng tối đa không gian sáng tạo, khởi nghiệp: người dân và doanh nghiệp được tự do kinh doanh mọi mô hình, ngành nghề mới (như công nghệ mới, dịch vụ số) miễn là ngành nghề đó không nằm trong danh mục bị Luật cấm (và đáp ứng điều kiện nếu là ngành nghề kinh doanh có điều kiện).",
+            "C": "Chỉ cho phép doanh nghiệp nhà nước được tự do kinh doanh.",
+            "D": "Bãi bỏ hoàn toàn nghĩa vụ đăng ký kinh doanh và nộp thuế."
+          },
+          "answer": "B",
+          "explanation": "Nguyên tắc 'công dân được làm tất cả những gì pháp luật không cấm' (trái ngược với cơ quan nhà nước 'chỉ được làm những gì pháp luật cho phép') tại Điều 33 đã tạo cú hích cực lớn cho khởi nghiệp và kinh tế tư nhân."
+        },
+        {
+          "num": 2,
+          "meta": "Chương 1 – Khó",
+          "question": "Tại sao ở phương Đông cổ đại (như Ai Cập, Lưỡng Hà, Trung Quốc, Việt Nam cổ đại), Nhà nước thường hình thành sớm hơn ngay cả khi chế độ tư hữu về ruộng đất chưa phát triển triệt để như ở phương Tây cổ đại?",
+          "options": {
+            "A": "Do nhu cầu cấp thiết phải tổ chức trị thủy (đắp đê, làm thủy lợi phục vụ nông nghiệp) và chống ngoại xâm đòi hỏi một quyền lực công cộng tập trung mạnh mẽ.",
+            "B": "Do ở phương Đông thương nghiệp phát triển mạnh hơn nông nghiệp.",
+            "C": "Do người phương Đông sớm ký kết khế ước xã hội hơn phương Tây.",
+            "D": "Do ở phương Đông không trải qua chế độ Cộng sản nguyên thủy."
+          },
+          "answer": "A",
+          "explanation": "Bên cạnh sự phân hóa giai cấp, ở phương Đông cổ đại, yếu tố trị thủy (phát triển nông nghiệp lúa nước ven các con sông lớn) và chống chiến tranh xâm lược là chất xúc tác cực mạnh thúc đẩy sự ra đời sớm của Nhà nước tập quyền."
+        },
+        {
+          "num": 3,
+          "meta": "Chương 6 – Vừa",
+          "question": "Theo đề cương học phần, công tác phòng, chống tham nhũng có 04 ý nghĩa/tầm quan trọng cơ bản nào?",
+          "options": {
+            "A": "Chỉ nhằm mục đích cắt giảm toàn bộ biên chế nhà nước.",
+            "B": "Chỉ có ý nghĩa về mặt đối ngoại để ký hiệp định thương mại.",
+            "C": "(1) Góp phần bảo vệ chế độ, xây dựng nhà nước pháp quyền; (2) Góp phần tăng trưởng kinh tế, nâng cao đời sống nhân dân; (3) Duy trì giá trị đạo đức truyền thống, làm lành mạnh quan hệ xã hội; (4) Củng cố niềm tin của nhân dân vào chế độ và pháp luật.",
+            "D": "Chỉ nhằm mục đích duy nhất là tăng thu ngân sách từ tiền phạt."
+          },
+          "answer": "C",
+          "explanation": "Bám sát mục 6.3.1 – 6.3.4 của Đề cương: PCTN mang lại 4 giá trị cốt lõi về Chính trị – Pháp quyền, Kinh tế – Đời sống, Đạo đức – Xã hội và Niềm tin của nhân dân."
+        },
+        {
+          "num": 4,
+          "meta": "Chương 2 – Vừa",
+          "question": "Nhiệm vụ chính của Hội đồng bầu cử quốc gia theo Điều 117 Hiến pháp 2013 là gì?",
+          "options": {
+            "A": "Bầu trực tiếp Chủ tịch nước và Thủ tướng Chính phủ thay cho Quốc hội.",
+            "B": "Tổ chức bầu cử đại biểu Quốc hội; chỉ đạo và hướng dẫn công tác bầu cử đại biểu Hội đồng nhân dân các cấp.",
+            "C": "Ban hành Luật Bầu cử thay cho Quốc hội.",
+            "D": "Giải quyết các vụ án tranh chấp đất đai trong kỳ bầu cử."
+          },
+          "answer": "B",
+          "explanation": "Điều 117 Hiến pháp 2013 quy định rõ 2 nhiệm vụ của Hội đồng bầu cử quốc gia: (1) Tổ chức bầu cử đại biểu Quốc hội; (2) Chỉ đạo và hướng dẫn công tác bầu cử đại biểu HĐND các cấp."
+        },
+        {
+          "num": 5,
+          "meta": "Chương 1 – Vừa",
+          "question": "Trong lịch sử, có thời kỳ tồn tại Nhà nước nhưng chưa có Pháp luật, hoặc có Pháp luật trước khi có Nhà nước. Theo học thuyết Mác – Lênin, nhận định này là:",
+          "options": {
+            "A": "Đúng, vì Pháp luật xuất hiện từ thời Cộng sản nguyên thủy.",
+            "B": "Sai, vì Pháp luật ra đời từ thời kỳ công nghiệp hóa.",
+            "C": "Sai, vì Nhà nước và Pháp luật là hai hiện tượng cùng chung nguồn gốc kinh tế – xã hội, ra đời đồng thời và tồn tại song hành cùng nhau.",
+            "D": "Đúng, vì Nhà nước ra đời trước Pháp luật hàng nghìn năm."
+          },
+          "answer": "C",
+          "explanation": "Theo học thuyết Mác – Lênin, những nguyên nhân làm xuất hiện Nhà nước cũng chính là nguyên nhân làm xuất hiện Pháp luật. Nhà nước không thể quản lý xã hội thiếu pháp luật, và pháp luật không thể được bảo đảm thực hiện nếu thiếu Nhà nước."
+        },
+        {
+          "num": 6,
+          "meta": "Chương 7 – Khó",
+          "question": "Một người dân thuộc hộ nghèo bị xâm phạm nghiêm trọng quyền lợi đất đai nhưng không có tiền thuê luật sư để bảo vệ mình tại Tòa án. Để bảo đảm người nghèo vẫn thực hiện được quyền tiếp cận công lý trên thực tế, Nhà nước Việt Nam đã thiết lập cơ chế pháp lý nào?",
+          "options": {
+            "A": "Tự động xử thắng kiện cho người nghèo mà không cần xét xử.",
+            "B": "Bãi bỏ quyền khởi kiện của người thuộc hộ nghèo.",
+            "C": "Chế định Trợ giúp pháp lý miễn phí (Luật Trợ giúp pháp lý) do các Trung tâm Trợ giúp pháp lý nhà nước và luật sư thực hiện hoàn toàn miễn phí cho người nghèo, người có công, trẻ em, người dân tộc thiểu số vùng đặc biệt khó khăn...",
+            "D": "Yêu cầu người nghèo phải tự đi vay nặng lãi để thuê luật sư."
+          },
+          "answer": "C",
+          "explanation": "Trợ giúp pháp lý miễn phí là công cụ kết hợp giữa bảo đảm pháp lý và bảo đảm kinh tế – xã hội, giúp nhóm yếu thế thực sự tiếp cận được công lý bình đẳng như mọi công dân khác."
+        },
+        {
+          "num": 7,
+          "meta": "Chương 5 – Khó",
+          "question": "Theo Bộ luật Hình sự 2015 (sửa đổi 2017), ngoài cá nhân, chủ thể nào sau đây lần đầu tiên được bổ sung là chủ thể phải chịu Trách nhiệm hình sự tại Việt Nam?",
+          "options": {
+            "A": "Các tổ chức từ thiện phi lợi nhuận.",
+            "B": "Hộ gia đình nông dân.",
+            "C": "Mọi cơ quan nhà nước như UBND tỉnh, các Bộ.",
+            "D": "Pháp nhân thương mại (ví dụ: Công ty cổ phần, Công ty TNHH phạm một số tội thuộc lĩnh vực kinh tế, môi trường, trốn thuế, buôn lậu, tài trợ khủng bố quy định tại Điều 76 BLHS)."
+          },
+          "answer": "D",
+          "explanation": "Điểm mới mang tính lịch sử của BLHS 2015: bổ sung trách nhiệm hình sự của PHÁP NHÂN THƯƠNG MẠI (không áp dụng cho cơ quan nhà nước hay pháp nhân phi thương mại)."
+        },
+        {
+          "num": 8,
+          "meta": "Chương 4 – Vừa",
+          "question": "Tình huống xác định Lỗi: Do ghen tuông, anh D mua dao nhọn rồi đợi sẵn ở cổng công ty, khi thấy anh E đi ra thì đâm nhiều nhát vào vùng ngực anh E với quyết tâm tước đoạt mạng sống của anh E. Lỗi của anh D là:",
+          "options": {
+            "A": "Lỗi Vô ý do cẩu thả.",
+            "B": "Lỗi Vô ý vì quá tự tin.",
+            "C": "Lỗi Cố ý gián tiếp.",
+            "D": "Lỗi Cố ý trực tiếp (nhận thức rõ hành vi nguy hiểm, thấy trước hậu quả tất yếu xảy ra và MONG MUỐN hậu quả đó xảy ra)."
+          },
+          "answer": "D",
+          "explanation": "Từ khóa nhận diện Cố ý trực tiếp: nhận thức rõ tính nguy hiểm, thấy trước hậu quả và MONG MUỐN hậu quả xảy ra."
+        },
+        {
+          "num": 9,
+          "meta": "Chương 4 – Khó",
+          "question": "Anh M bị một tên cướp cầm dao lao vào chém liên tiếp vào đầu. Để tự vệ, anh M nhặt thanh sắt gần đó gạt dao và đánh lại làm tên cướp bị gãy tay (tương xứng với mức độ tấn công nguy hiểm). Hành vi gây thương tích cho tên cướp của anh M có phải là Vi phạm pháp luật không?",
+          "options": {
+            "A": "Không, vì đây là trường hợp 'Phòng vệ chính đáng' – hành vi hợp pháp được pháp luật cho phép nhằm bảo vệ tính mạng của mình, không có tính trái pháp luật và không có lỗi.",
+            "B": "Có, đây là vi phạm hành chính về gây rối trật tự.",
+            "C": "Có, vì anh M đã gây ra hậu quả thương tích cho người khác.",
+            "D": "Có, anh M phạm tội cố ý gây thương tích nhưng được giảm nhẹ hình phạt."
+          },
+          "answer": "A",
+          "explanation": "Phòng vệ chính đáng, Tình thế cấp thiết và Sự kiện bất ngờ/Bất khả kháng là các trường hợp loại trừ tính trái pháp luật hoặc yếu tố lỗi → KHÔNG phải là Vi phạm pháp luật."
+        },
+        {
+          "num": 10,
+          "meta": "Chương 3 – Vừa",
+          "question": "Quy phạm: \"Mọi người có nghĩa vụ nộp thuế theo luật định\" (Điều 47 Hiến pháp 2013) thuộc loại quy phạm pháp luật nào căn cứ vào cách thức tác động (mệnh lệnh)?",
+          "options": {
+            "A": "Quy phạm pháp luật khuyến khích.",
+            "B": "Quy phạm pháp luật bắt buộc (nghĩa vụ tích cực phải làm).",
+            "C": "Quy phạm pháp luật cho phép (tùy nghi).",
+            "D": "Quy phạm pháp luật cấm đoán."
+          },
+          "answer": "B",
+          "explanation": "Cụm từ 'có nghĩa vụ nộp thuế' yêu cầu chủ thể phải thực hiện hành vi tích cực theo luật định, thuộc loại quy phạm bắt buộc."
+        },
+        {
+          "num": 11,
+          "meta": "Chương 1 – Khó",
+          "question": "Một đạo luật quy định: \"Cấm mọi hành vi xả thải chưa qua xử lý ra sông ngòi\". Quy định này không chỉ áp dụng cho Nhà máy A hôm nay mà còn áp dụng cho mọi nhà máy, cá nhân khác từ thời điểm luật có hiệu lực trở về sau. Điều này thể hiện đặc trưng nào của Pháp luật?",
+          "options": {
+            "A": "Tính thỏa thuận cá nhân.",
+            "B": "Tính áp dụng một lần duy nhất.",
+            "C": "Tính hồi tố bắt buộc.",
+            "D": "Tính quy phạm phổ biến (bắt buộc chung và áp dụng lặp đi lặp lại nhiều lần)."
+          },
+          "answer": "D",
+          "explanation": "Tính quy phạm phổ biến thể hiện ở việc quy tắc xử sự của pháp luật là khuôn mẫu chung cho mọi chủ thể rơi vào hoàn cảnh luật dự liệu, không phải mệnh lệnh cá biệt cho 1 người và được áp dụng lặp đi lặp lại nhiều lần."
+        },
+        {
+          "num": 12,
+          "meta": "Chương 2 – Khó",
+          "question": "Viện kiểm sát nhân dân (VKSND) được tổ chức và hoạt động theo nguyên tắc đặc thù nào khác với UBND?",
+          "options": {
+            "A": "VKSND trực thuộc Bộ Công an.",
+            "B": "VKSND tổ chức theo nguyên tắc tập trung thống nhất lãnh đạo trong ngành (VKS cấp dưới chịu sự lãnh đạo của Viện trưởng VKS cấp trên; tất cả chịu sự lãnh đạo thống nhất của Viện trưởng VKSND tối cao, độc lập với cơ quan hành chính địa phương).",
+            "C": "Viện trưởng VKSND cấp tỉnh do HĐND cấp tỉnh bầu ra.",
+            "D": "VKSND chịu sự chỉ đạo song trùng trực thuộc của cả UBND cùng cấp và VKSND cấp trên."
+          },
+          "answer": "B",
+          "explanation": "Để bảo đảm tính khách quan khi kiểm sát và công tố, VKSND tổ chức tập trung thống nhất theo ngành dọc từ Trung ương đến địa phương (Viện trưởng VKSND tối cao bổ nhiệm Viện trưởng VKS cấp dưới), KHÔNG phụ thuộc vào UBND hay HĐND địa phương."
+        },
+        {
+          "num": 13,
+          "meta": "Chương 5 – Vừa",
+          "question": "Trong Luật Dân sự, việc bồi thường thiệt hại ngoài hợp đồng được áp dụng trong tình huống thực tế nào sau đây?",
+          "options": {
+            "A": "Anh P chạy xe máy bất cẩn đâm làm gãy cổng sắt và làm bị thương ông Q (hai người trước đó không có bất kỳ hợp đồng nào với nhau).",
+            "B": "Ngân hàng phạt lãi quá hạn theo hợp đồng tín dụng.",
+            "C": "Anh C không trả tiền thuê nhà đúng hạn theo hợp đồng thuê nhà.",
+            "D": "Công ty A giao hàng chậm theo hợp đồng mua bán đã ký với Công ty B."
+          },
+          "answer": "A",
+          "explanation": "Bồi thường thiệt hại ngoài hợp đồng phát sinh khi một chủ thể có hành vi xâm phạm tính mạng, sức khỏe, danh dự, tài sản... của người khác mà giữa hai bên không xuất phát từ việc vi phạm nghĩa vụ hợp đồng."
+        },
+        {
+          "num": 14,
+          "meta": "Chương 4 – Khó",
+          "question": "Điểm khác biệt CỐT LÕI giữa 'Sử dụng pháp luật' với 'Tuân thủ pháp luật' và 'Thi hành pháp luật' nằm ở yếu tố nào?",
+          "options": {
+            "A": "Sử dụng pháp luật chỉ dành cho cơ quan nhà nước, còn Tuân thủ và Thi hành dành cho công dân.",
+            "B": "Tuân thủ pháp luật không cần tuân theo quy phạm pháp luật.",
+            "C": "Sử dụng pháp luật chỉ áp dụng cho người dưới 18 tuổi.",
+            "D": "Trong Sử dụng pháp luật, chủ thể có quyền tự do lựa chọn thực hiện hoặc không thực hiện quyền của mình mà không bị coi là vi phạm; còn trong Tuân thủ và Thi hành pháp luật, chủ thể BẮT BUỘC phải thực hiện theo mệnh lệnh luật định."
+          },
+          "answer": "D",
+          "explanation": "Tuân thủ (ứng với quy phạm cấm đoán) và Thi hành (ứng với quy phạm bắt buộc) đều mang tính nghĩa vụ bắt buộc; còn Sử dụng pháp luật (ứng với quy phạm trao quyền) cho phép chủ thể lựa chọn thực hiện hoặc không thực hiện quyền."
+        },
+        {
+          "num": 15,
+          "meta": "Chương 4 – Khó",
+          "question": "Điểm đặc thù của 'Trách nhiệm dân sự' so với Trách nhiệm hình sự và Trách nhiệm hành chính là gì?",
+          "options": {
+            "A": "Các bên tuyệt đối không được hòa giải, thỏa thuận với nhau.",
+            "B": "Chủ yếu mang tính chất bồi hoàn tài sản cho bên bị thiệt hại; các bên có thể thỏa thuận về mức bồi thường và trong một số trường hợp người không trực tiếp có lỗi vẫn phải bồi thường (VD: cha mẹ bồi thường thay con dưới 15 tuổi, chủ sở hữu nguồn nguy hiểm cao độ).",
+            "C": "Tiền bồi thường dân sự luôn phải nộp vào ngân sách nhà nước.",
+            "D": "Luôn luôn phải áp dụng hình phạt tù giam."
+          },
+          "answer": "B",
+          "explanation": "Khác với tiền phạt hành chính/hình sự (nộp vào ngân sách nhà nước), tiền bồi thường dân sự trả trực tiếp cho bên bị hại nhằm khắc phục thiệt hại, và pháp luật khuyến khích các bên tự thỏa thuận."
+        },
+        {
+          "num": 16,
+          "meta": "Chương 6 – Khó",
+          "question": "Vì sao công tác phòng, chống tham nhũng quyết liệt theo tinh thần 'không có vùng cấm, không có ngoại lệ, bất kể người đó là ai' lại góp phần trực tiếp CỦNG CỐ NIỀM TIN của nhân dân vào pháp luật (thay vì làm mất uy tín chế độ như một số người lo ngại)?",
+          "options": {
+            "A": "Vì việc xử lý cán bộ giúp giảm thuế thu nhập cá nhân ngay lập tức.",
+            "B": "Vì người dân thích xem các tin tức giật gân trên mạng xã hội.",
+            "C": "Vì nếu che giấu sai phạm thì tham nhũng sẽ tự biến mất.",
+            "D": "Vì việc công khai xử lý nghiêm cả cán bộ cấp cao vi phạm chứng minh bản chất trong sạch, quyết tâm tự chỉnh đốn của Nhà nước và khẳng định nguyên tắc mọi công dân đều bình đẳng trước pháp luật."
+          },
+          "answer": "D",
+          "explanation": "Che giấu tham nhũng mới làm mất uy tín lâu dài; ngược lại, công khai đấu tranh, xử lý nghiêm minh không có vùng cấm khẳng định sức mạnh của Nhà nước pháp quyền và củng cố niềm tin vững chắc của nhân dân."
+        },
+        {
+          "num": 17,
+          "meta": "Chương 6 – Khó",
+          "question": "Anh T là bảo vệ hợp đồng (không có chức vụ, quyền hạn quản lý tài sản) tại một cơ quan nhà nước. Lợi dụng đêm khuya không có ai, anh T cạy cửa phòng kế toán lấy trộm 100 triệu đồng trong két sắt. Hành vi của anh T có phải là hành vi THAM NHŨNG (Tham ô tài sản) không?",
+          "options": {
+            "A": "Không. Đây là Tội trộm cắp tài sản thông thường, không phải tham nhũng vì anh T không phải người có chức vụ, quyền hạn được giao trực tiếp quản lý số tiền đó và không lợi dụng chức vụ, quyền hạn để chiếm đoạt.",
+            "B": "Có, vì anh T làm việc trong trụ sở cơ quan nhà nước và có động cơ vụ lợi.",
+            "C": "Có, đây là hành vi lạm dụng chức vụ, quyền hạn chiếm đoạt tài sản.",
+            "D": "Có, vì số tiền bị mất là tài sản của cơ quan nhà nước."
+          },
+          "answer": "A",
+          "explanation": "Bẫy kinh điển của Chương 6: Chủ thể tham nhũng bắt buộc phải là người có chức vụ, quyền hạn VÀ lợi dụng chính chức vụ, quyền hạn được giao (như thủ quỹ, kế toán trưởng quản lý két sắt). Bảo vệ cạy cửa lấy tiền chỉ phạm Tội trộm cắp tài sản."
+        },
+        {
+          "num": 18,
+          "meta": "Chương 5 – Khó",
+          "question": "Trong Luật Hành chính, sự khác biệt cơ bản giữa 'Cán bộ', 'Công chức' và 'Viên chức' theo pháp luật Việt Nam hiện hành là gì?",
+          "options": {
+            "A": "Viên chức làm việc tại UBND xã, còn Công chức làm việc tại công ty tư nhân.",
+            "B": "Cán bộ, công chức và viên chức đều là một, chỉ khác tên gọi theo vùng miền.",
+            "C": "Cán bộ chỉ làm việc tại doanh nghiệp nhà nước.",
+            "D": "Cán bộ được bầu cử/phê chuẩn giữ chức vụ theo nhiệm kỳ; Công chức được tuyển dụng vào biên chế làm việc tại cơ quan Đảng, Nhà nước; Viên chức được tuyển dụng theo hợp đồng làm việc tại đơn vị sự nghiệp công lập (trường học công, bệnh viện công...)."
+          },
+          "answer": "D",
+          "explanation": "Phân biệt chuẩn theo Luật Cán bộ, công chức và Luật Viên chức: Cán bộ (bầu cử, nhiệm kỳ) – Công chức (biên chế trong cơ quan quyền lực/hành chính nhà nước) – Viên chức (hợp đồng làm việc trong đơn vị sự nghiệp công lập như giảng viên trường ĐH công lập, bác sĩ bệnh viện công)."
+        },
+        {
+          "num": 19,
+          "meta": "Chương 6 – Vừa",
+          "question": "Nhóm nguyên nhân nào sau đây thuộc 'Nguyên nhân KHÁCH QUAN' dẫn đến tình trạng tham nhũng ở Việt Nam hiện nay?",
+          "options": {
+            "A": "Thiếu công khai, minh bạch trong hoạt động của một số cơ quan, đơn vị.",
+            "B": "Sự suy thoái về tư tưởng chính trị, đạo đức, lối sống của một bộ phận cán bộ, công chức.",
+            "C": "Công tác thanh tra, kiểm tra và xử lý vi phạm ở một số nơi còn lỏng lẻo, nể nang.",
+            "D": "Quá trình chuyển đổi sang nền kinh tế thị trường còn nhiều biến động, cơ chế cũ chưa xóa bỏ triệt để và mặt trái của quá trình toàn cầu hóa, hội nhập kinh tế quốc tế."
+          },
+          "answer": "D",
+          "explanation": "Cần phân biệt 2 nhóm nguyên nhân: Nguyên nhân KHÁCH QUAN (tác động của nền kinh tế thị trường, quá trình chuyển đổi cơ chế, mặt trái toàn cầu hóa, tàn dư tâm lý xin–cho cũ) và Nguyên nhân CHỦ QUAN (chính sách pháp luật sơ hở, quản lý lỏng lẻo, thiếu minh bạch, cán bộ suy thoái đạo đức, đãi ngộ bất cập)."
+        },
+        {
+          "num": 20,
+          "meta": "Chương 7 – Vừa",
+          "question": "Theo Điều 31 Hiến pháp 2013, người bị buộc tội trong vụ án hình sự có những quyền tư pháp cơ bản nào sau đây?",
+          "options": {
+            "A": "Chỉ được thuê luật sư sau khi Tòa án đã tuyên án xong.",
+            "B": "Phải tự mình chứng minh mình vô tội, nếu không chứng minh được thì mặc nhiên có tội.",
+            "C": "Được coi là không có tội cho đến khi có bản án kết tội đã có hiệu lực của Tòa án; được xét xử kịp thời, công bằng, công khai; không bị kết án hai lần vì một tội phạm; có quyền tự bào chữa hoặc nhờ luật sư bào chữa.",
+            "D": "Có thể bị xét xử và kết án nhiều lần cho cùng một hành vi phạm tội."
+          },
+          "answer": "C",
+          "explanation": "Điều 31 Hiến pháp 2013 tập hợp các nguyên tắc vàng về quyền con người trong tố tụng hình sự: Suy đoán vô tội; Xét xử công bằng, kịp thời; Không kết án 2 lần cho 1 tội; Quyền bào chữa và Quyền bồi thường oan sai."
+        },
+        {
+          "num": 21,
+          "meta": "Chương 2 – Vừa",
+          "question": "Theo quy định hiện hành, cơ quan nào trong Bộ máy Nhà nước giữ vai trò trung tâm thể hiện sự thống nhất quyền lực nhà nước ở cấp Trung ương?",
+          "options": {
+            "A": "Tòa án nhân dân tối cao.",
+            "B": "Chủ tịch nước.",
+            "C": "Chính phủ.",
+            "D": "Quốc hội."
+          },
+          "answer": "D",
+          "explanation": "Quốc hội là cơ quan đại biểu cao nhất của Nhân dân, cơ quan quyền lực nhà nước cao nhất, nắm quyền lập hiến, lập pháp và bầu/phê chuẩn các chức danh đứng đầu các hệ thống cơ quan còn lại."
+        },
+        {
+          "num": 22,
+          "meta": "Chương 3 – Khó",
+          "question": "Một bé trai 10 tuổi tự ý dùng tiền lì xì 15 triệu đồng đi mua một chiếc điện thoại iPhone tại cửa hàng mà không có sự đồng ý của cha mẹ. Theo Bộ luật Dân sự 2015 về Năng lực hành vi dân sự, giao dịch này có giá trị pháp lý như thế nào?",
+          "options": {
+            "A": "Bé trai phải chịu trách nhiệm hình sự về hành vi này.",
+            "B": "Giao dịch hoàn toàn hợp pháp vì bé trai dùng tiền của chính mình.",
+            "C": "Giao dịch có thể bị Tòa án tuyên bố vô hiệu theo yêu cầu của người đại diện (cha, mẹ), vì người từ đủ 6 tuổi đến chưa đủ 15 tuổi khi xác lập giao dịch dân sự phải được người đại diện đồng ý (trừ giao dịch nhỏ phục vụ nhu cầu sinh hoạt hàng ngày phù hợp lứa tuổi).",
+            "D": "Giao dịch hợp pháp vì từ đủ 6 tuổi là có đầy đủ năng lực hành vi dân sự."
+          },
+          "answer": "C",
+          "explanation": "Điều 21 Bộ luật Dân sự 2015: Người từ đủ 6 tuổi đến chưa đủ 15 tuổi chỉ được tự mình thực hiện giao dịch phục vụ nhu cầu sinh hoạt hàng ngày phù hợp lứa tuổi (mua bánh kẹo, đồ dùng học tập nhỏ); mua điện thoại 15 triệu bắt buộc phải có sự đồng ý của cha mẹ."
+        },
+        {
+          "num": 23,
+          "meta": "Chương 2 – Vừa",
+          "question": "Chế độ 'xét xử sơ thẩm, phúc thẩm được bảo đảm' (nguyên tắc hai cấp xét xử) có ý nghĩa thực tế nào đối với người dân khi tham gia kiện tụng tại Tòa án?",
+          "options": {
+            "A": "Người dân có quyền tự chọn Tòa án ở bất kỳ tỉnh nào để xét xử.",
+            "B": "Mỗi vụ án bắt buộc phải xét xử đi xét xử lại ít nhất 3 lần.",
+            "C": "Nếu không đồng ý với bản án sơ thẩm (chưa có hiệu lực), đương sự/bị cáo có quyền kháng cáo lên Tòa án cấp trên trực tiếp để xét xử lại theo trình tự phúc thẩm.",
+            "D": "Bản án sơ thẩm có hiệu lực thi hành ngay lập tức và không bao giờ được kháng cáo."
+          },
+          "answer": "C",
+          "explanation": "Chế độ hai cấp xét xử (Sơ thẩm và Phúc thẩm) bảo đảm quyền kháng cáo của bị cáo/đương sự và quyền kháng nghị của VKS, giúp hạn chế tối đa oan sai. (Còn Giám đốc thẩm, Tái thẩm là thủ tục đặc biệt xem xét lại bản án ĐÃ có hiệu lực, không phải cấp xét xử thứ 3)."
+        },
+        {
+          "num": 24,
+          "meta": "Chương 1 – Vừa",
+          "question": "Khi mới ra đời, Nhà nước đã tạo ra Pháp luật bằng hai con đường nào?",
+          "options": {
+            "A": "(1) Thừa nhận các quy tắc xử sự có sẵn trong xã hội (tập quán, đạo đức) nâng lên thành pháp luật; và (2) Ban hành các quy phạm pháp luật mới.",
+            "B": "Đi vay mượn hoàn toàn luật của nước ngoài và xóa bỏ mọi tập quán.",
+            "C": "Do nhân dân tự bỏ phiếu trực tiếp cho từng điều luật hàng ngày.",
+            "D": "Do các doanh nghiệp tự soạn thảo rồi nộp cho Nhà nước."
+          },
+          "answer": "A",
+          "explanation": "Nhà nước hình thành pháp luật bằng 2 con đường song song: thừa nhận các quy tắc có sẵn phù hợp với ý chí giai cấp thống trị (tập quán pháp) và đặt ra các quy định mới (văn bản QPPL)."
+        },
+        {
+          "num": 25,
+          "meta": "Chương 4 – Khó",
+          "question": "Tình huống tổng hợp Chương 4: Anh T (26 tuổi, nhân viên giao hàng, nhận thức bình thường) đang chạy xe máy giao hàng thì vượt đèn đỏ để kịp giờ giao đơn; anh T thấy trước có thể đâm vào người đi đường nhưng chủ quan tin mình lách qua được. Hậu quả anh T tông vào chị M làm chị M bị thương tật 15% và hỏng xe đạp trị giá 3 triệu đồng. Hãy chọn phân tích ĐÚNG NHẤT về tình huống này:",
+          "options": {
+            "A": "(1) Lỗi của anh T là Vô ý vì quá tự tin; (2) Khách thể bị xâm hại là trật tự an toàn giao thông, sức khỏe và tài sản của chị M; (3) Anh T chịu Trách nhiệm hành chính (do thương tật dưới 61%, chưa đủ định lượng truy cứu TNHS về tội giao thông) đồng thời chịu Trách nhiệm dân sự (bồi thường viện phí, sửa xe cho chị M).",
+            "B": "(1) Lỗi của anh T là Cố ý trực tiếp; (2) Anh T chỉ chịu Trách nhiệm kỷ luật của công ty giao hàng.",
+            "C": "(1) Hành vi của anh T là Sử dụng pháp luật; (2) Anh T bị phạt tù chung thân.",
+            "D": "(1) Lỗi của anh T là Vô ý do cẩu thả; (2) Đây là sự kiện bất ngờ nên anh T không phải bồi thường gì."
+          },
+          "answer": "A",
+          "explanation": "Tổng hợp trọn vẹn Chương 4: Thấy trước nguy hiểm nhưng tin mình lách được → Vô ý vì quá tự tin; Thương tật 15% (chưa đạt ngưỡng 61% của Điều 260 BLHS) → Xử phạt Vi phạm hành chính + Bồi thường thiệt hại dân sự."
+        },
+        {
+          "num": 26,
+          "meta": "Chương 5 – Vừa",
+          "question": "Đối tượng điều chỉnh của Ngành Luật Hành chính là nhóm quan hệ xã hội nào?",
+          "options": {
+            "A": "Các quan hệ về kết hôn, ly hôn, nuôi con nuôi.",
+            "B": "Các quan hệ tài sản và nhân thân giữa các cá nhân bình đẳng.",
+            "C": "Các quan hệ xã hội mang tính chất chấp hành và điều hành phát sinh trong quá trình tổ chức và thực hiện hoạt động quản lý hành chính nhà nước.",
+            "D": "Các quan hệ giữa Nhà nước và người phạm tội hình sự."
+          },
+          "answer": "C",
+          "explanation": "Luật Hành chính điều chỉnh các quan hệ quản lý hành chính nhà nước (chấp hành – điều hành), trong đó ít nhất một bên chủ thể luôn là cơ quan hành chính nhà nước hoặc chủ thể được trao quyền quản lý hành chính."
+        },
+        {
+          "num": 27,
+          "meta": "Chương 6 – Khó",
+          "question": "Tình huống 'Xung đột lợi ích' (Điều 23 Luật PCTN 2018): Ông H là Phó Giám đốc Sở Xây dựng, được phân công làm Chủ tịch Hội đồng chấm thầu một dự án lớn của tỉnh. Khi mở hồ sơ, ông H phát hiện có một công ty tham gia dự thầu do chính vợ mình làm Giám đốc. Theo Luật PCTN 2018, ông H PHẢI làm gì?",
+          "options": {
+            "A": "Ông H phải kịp thời BÁO CÁO ngay với người có thẩm quyền quản lý trực tiếp (Giám đốc Sở/UBND tỉnh) về tình huống xung đột lợi ích này để được xem xét tạm đình chỉ, thay đổi người chấm thầu hoặc áp dụng biện pháp kiểm soát phù hợp; tuyệt đối không được tự ý tiếp tục chấm thầu.",
+            "B": "Ông H hủy luôn dự án xây dựng của tỉnh.",
+            "C": "Ông H cứ tiếp tục chấm thầu bình thường miễn là tự hứa trong lòng sẽ chấm công tâm.",
+            "D": "Ông H bí mật giúp công ty của vợ sửa lại hồ sơ cho đạt điểm cao nhất."
+          },
+          "answer": "A",
+          "explanation": "Điều 23 Luật PCTN 2018 quy định về kiểm soát xung đột lợi ích: khi biết hoặc buộc phải biết công việc mình được giao có xung đột lợi ích (liên quan lợi ích của bản thân, vợ/chồng, cha mẹ, con cái...), cán bộ phải báo cáo ngay người có thẩm quyền để xử lý."
+        },
+        {
+          "num": 28,
+          "meta": "Chương 4 – Vừa",
+          "question": "Trong mối quan hệ giữa Vi phạm pháp luật và Trách nhiệm pháp lý, nhận định nào sau đây là CHÍNH XÁC?",
+          "options": {
+            "A": "Vi phạm pháp luật là cơ sở thực tế làm phát sinh Trách nhiệm pháp lý; không có hành vi vi phạm pháp luật thì không truy cứu trách nhiệm pháp lý (trừ một số ngoại lệ bồi thường thiệt hại dân sự theo luật định).",
+            "B": "Người vi phạm đạo đức cũng phải chịu trách nhiệm hình sự.",
+            "C": "Trách nhiệm pháp lý có trước rồi mới phát sinh vi phạm pháp luật.",
+            "D": "Mọi hành vi vi phạm pháp luật đều chắc chắn bị truy cứu trách nhiệm hình sự."
+          },
+          "answer": "A",
+          "explanation": "VPPL là nguyên nhân (cơ sở thực tế), TNPL là hậu quả pháp lý. (Lưu ý: không phải mọi VPPL đều bị xử lý hình sự mà tùy loại VPPL sẽ chịu TNPL tương ứng)."
+        },
+        {
+          "num": 29,
+          "meta": "Chương 4 – Vừa",
+          "question": "Yếu tố nào dưới đây KHÔNG thuộc Mặt khách quan của vi phạm pháp luật?",
+          "options": {
+            "A": "Động cơ và mục đích của người vi phạm.",
+            "B": "Công cụ, phương tiện, thời gian, địa điểm thực hiện hành vi.",
+            "C": "Mối quan hệ nhân quả giữa hành vi trái pháp luật và hậu quả thiệt hại.",
+            "D": "Hành vi trái pháp luật."
+          },
+          "answer": "A",
+          "explanation": "Động cơ và mục đích nằm trong tâm lý bên trong → thuộc Mặt CHỦ QUAN, không thuộc Mặt khách quan."
+        },
+        {
+          "num": 30,
+          "meta": "Chương 5 – Vừa",
+          "question": "Trong cấu trúc bên trong của Hệ thống pháp luật Việt Nam, 3 cấp độ cấu thành được sắp xếp theo thứ tự từ NHỎ đến LỚN là:",
+          "options": {
+            "A": "Văn bản luật → Nghị định → Thông tư.",
+            "B": "Ngành luật → Chế định pháp luật → Quy phạm pháp luật.",
+            "C": "Chế định pháp luật → Quy phạm pháp luật → Ngành luật.",
+            "D": "Quy phạm pháp luật → Chế định pháp luật → Ngành luật."
+          },
+          "answer": "D",
+          "explanation": "Cấu trúc nội tại (hình thức bên trong) của hệ thống pháp luật gồm 3 cấp độ từ nhỏ đến lớn: Quy phạm pháp luật ('tế bào') → Chế định pháp luật (nhóm QPPL cùng loại) → Ngành luật (tổng thể QPPL điều chỉnh một lĩnh vực rộng lớn)."
+        },
+        {
+          "num": 31,
+          "meta": "Chương 3 – Vừa",
+          "question": "Sự kiện nào dưới đây là 'SỰ BIẾN PHÁP LÝ' (xảy ra khách quan không phụ thuộc ý chí con người)?",
+          "options": {
+            "A": "Công ty A và Công ty B ký kết hợp đồng mua bán vật liệu xây dựng.",
+            "B": "Anh K lập di chúc để lại tài sản cho con trai.",
+            "C": "Một trận bão lớn làm chìm tàu chở hàng, dẫn đến phát sinh quan hệ bồi thường bảo hiểm hàng hóa.",
+            "D": "Anh M thực hiện hành vi vượt đèn đỏ và bị CSGT lập biên bản xử phạt."
+          },
+          "answer": "C",
+          "explanation": "Sự biến pháp lý là những hiện tượng xảy ra ngoài ý chí con người (thiên tai, bão lũ, chết tự nhiên, hết thời hiệu...) nhưng pháp luật gắn nó với hệ quả phát sinh/thay đổi/chấm dứt QHPL. Ký hợp đồng, lập di chúc, vượt đèn đỏ đều là Hành vi pháp lý."
+        },
+        {
+          "num": 32,
+          "meta": "Chương 1 – Vừa",
+          "question": "Hai thương nhân tại Việt Nam ký hợp đồng mua bán nông sản nhưng quên không thỏa thuận rõ về phương thức đóng gói bao bì. Khi xảy ra tranh chấp và pháp luật không có quy định cụ thể về loại bao bì này, Tòa án có thể áp dụng hình thức pháp luật nào theo Bộ luật Dân sự 2015?",
+          "options": {
+            "A": "Hủy bỏ hoàn toàn hợp đồng và tịch thu tài sản.",
+            "B": "Áp dụng luật của nước ngoài một cách ngẫu nhiên.",
+            "C": "Áp dụng luật hình sự để bỏ tù cả hai bên.",
+            "D": "Áp dụng Tập quán pháp (thói quen thương mại được thừa nhận rộng rãi trong vùng/lĩnh vực đó, không trái nguyên tắc cơ bản của pháp luật)."
+          },
+          "answer": "D",
+          "explanation": "Điều 5 Bộ luật Dân sự 2015 cho phép áp dụng tập quán (tập quán pháp) trong trường hợp các bên không có thỏa thuận và pháp luật không quy định, với điều kiện tập quán đó không trái với các nguyên tắc cơ bản của pháp luật dân sự."
+        },
+        {
+          "num": 33,
+          "meta": "Chương 6 – Vừa",
+          "question": "Trong 3 đặc trưng cốt lõi của hành vi tham nhũng, đặc trưng nào giúp phân biệt rõ nhất hành vi tham nhũng với các hành vi vi phạm tài sản thông thường như trộm cắp, cướp giật, lừa đảo?",
+          "options": {
+            "A": "Chủ thể phải là người có chức vụ, quyền hạn và đã LỢI DỤNG CHỨC VỤ, QUYỀN HẠN đó làm phương tiện thực hiện hành vi.",
+            "B": "Hành vi đều xảy ra vào ban ngày.",
+            "C": "Hành vi đều gây thiệt hại về tiền bạc.",
+            "D": "Hành vi đều do lỗi cố ý."
+          },
+          "answer": "A",
+          "explanation": "Trộm cắp, lừa đảo cũng có động cơ vụ lợi và lỗi cố ý; điểm khác biệt bản chất nhất của tham nhũng chính là yếu tố 'chủ thể có chức vụ, quyền hạn' và 'lợi dụng chức vụ, quyền hạn'."
+        },
+        {
+          "num": 34,
+          "meta": "Chương 7 – Khó",
+          "question": "Tình huống tổng hợp Chương 7: Anh Minh (22 tuổi, quốc tịch Việt Nam) vừa khởi nghiệp mở công ty phần mềm hợp pháp tại Đà Nẵng, vừa đăng ký tham gia ứng cử đại biểu HĐND phường và thực hiện đầy đủ nghĩa vụ kê khai, nộp thuế cho Nhà nước. Trong năm, một tờ báo đăng tin sai sự thật vu khống công ty anh lừa đảo. Hãy chọn phân tích HIẾN PHÁP 2013 ĐÚNG NHẤT về trường hợp của anh Minh:",
+          "options": {
+            "A": "(1) Mở công ty phần mềm là thực hiện Quyền con người về tự do kinh doanh (Đ.33); (2) Ứng cử HĐND phường ở tuổi 22 là hợp pháp theo Quyền công dân (Đ.27 – đủ 21 tuổi trở lên); (3) Nộp thuế là thực hiện nghĩa vụ của mọi người (Đ.47); (4) Trước bài báo sai sự thật, anh Minh có quyền yêu cầu cải chính, xin lỗi và khởi kiện đòi bồi thường để bảo vệ danh dự, uy tín (Đ.20, Đ.30 & BLDS).",
+            "B": "(1) Quyền ứng cử là Quyền con người áp dụng cho cả người nước ngoài; (2) Anh Minh không được khởi kiện tờ báo.",
+            "C": "(1) Anh Minh không cần nộp thuế vì là công ty khởi nghiệp; (2) Tờ báo có quyền đăng tin sai sự thật theo quyền tự do báo chí.",
+            "D": "(1) Anh Minh chưa đủ tuổi ứng cử HĐND vì phải đủ 25 tuổi; (2) Tự do kinh doanh chỉ là quyền của công dân Việt Nam."
+          },
+          "answer": "A",
+          "explanation": "Tổng hợp hoàn chỉnh toàn bộ Chương 7: Phân tách chuẩn Quyền con người (Đ.33 tự do kinh doanh, Đ.20 danh dự nhân phẩm, Đ.30 khiếu nại/tố cáo) vs Quyền công dân (Đ.27 ứng cử từ đủ 21 tuổi) + Nghĩa vụ nộp thuế (Đ.47) + Cơ chế bảo đảm pháp lý khi quyền bị xâm phạm."
+        },
+        {
+          "num": 35,
+          "meta": "Chương 1 – Vừa",
+          "question": "Hình thức Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam hiện nay được xác định chính xác nhất qua 3 yếu tố nào sau đây?",
+          "options": {
+            "A": "Chính thể Cộng hòa đại nghị – Cấu trúc liên bang – Chế độ dân chủ.",
+            "B": "Chính thể Cộng hòa quý tộc – Cấu trúc đơn nhất – Chế độ dân chủ.",
+            "C": "Chính thể Cộng hòa dân chủ nhân dân – Cấu trúc nhà nước đơn nhất – Chế độ chính trị dân chủ XHCN.",
+            "D": "Chính thể Cộng hòa tổng thống – Cấu trúc đơn nhất – Chế độ dân chủ."
+          },
+          "answer": "C",
+          "explanation": "Việt Nam có 1 chủ quyền duy nhất, 1 Hiến pháp, 1 hệ thống pháp luật thống nhất (Nhà nước đơn nhất); cơ quan quyền lực cao nhất là Quốc hội do toàn dân bầu cử theo nhiệm kỳ (Cộng hòa dân chủ nhân dân); thực hiện dân chủ XHCN."
+        },
+        {
+          "num": 36,
+          "meta": "Chương 5 – Khó",
+          "question": "Dù Luật Hôn nhân và Gia đình đã nghiêm cấm hành vi tảo hôn và trọng nam khinh nữ từ hàng chục năm nay, nhưng ở một vài vùng sâu vùng xa vẫn còn tồn tại tâm lý lạc hậu này. Hiện tượng thực tế đó minh họa đặc điểm nào của Ý thức pháp luật?",
+          "options": {
+            "A": "Ý thức pháp luật luôn luôn thay đổi ngay lập tức khi có đạo luật mới.",
+            "B": "Tính độc lập tương đối của Ý thức pháp luật so với tồn tại xã hội (ý thức pháp luật thường có xu hướng lạc hậu hơn, chậm thay đổi hơn so với sự phát triển của đời sống và pháp luật mới).",
+            "C": "Tâm lý pháp luật không bao giờ tồn tại ở nông thôn.",
+            "D": "Pháp luật không có bất kỳ tác động nào đến ý thức con người."
+          },
+          "answer": "B",
+          "explanation": "Tính độc lập tương đối của Ý thức pháp luật có 2 chiều: (1) Thường LẠC HẬU hơn so với tồn tại xã hội (tàn dư phong kiến, thói quen cũ khó bỏ); (2) Trong một số trường hợp (tư tưởng khoa học tiên tiến) có thể VƯỢT TRƯỚC tồn tại xã hội."
+        },
+        {
+          "num": 37,
+          "meta": "Chương 7 – Vừa",
+          "question": "Yếu tố pháp lý CỐT LÕI nhất xác định một cá nhân là 'Công dân' của nước Cộng hòa xã hội chủ nghĩa Việt Nam là gì?",
+          "options": {
+            "A": "Người đó đang sinh sống hoặc đi du lịch tại Việt Nam trên 3 tháng.",
+            "B": "Người đó biết nói tiếng Việt thành thạo.",
+            "C": "Người đó có Quốc tịch Việt Nam (theo quy định của Luật Quốc tịch Việt Nam).",
+            "D": "Người đó có sở hữu bất động sản tại Việt Nam."
+          },
+          "answer": "C",
+          "explanation": "Điều 17 Hiến pháp 2013: 'Công dân nước Cộng hòa xã hội chủ nghĩa Việt Nam là người có quốc tịch Việt Nam.' Quốc tịch là sợi dây pháp lý bền vững gắn kết cá nhân với Nhà nước."
+        },
+        {
+          "num": 38,
+          "meta": "Chương 7 – Vừa",
+          "question": "Nguyên tắc 'Quyền công dân không tách rời nghĩa vụ công dân' đòi hỏi mỗi sinh viên đại học khi thụ hưởng quyền học tập, quyền sử dụng cơ sở vật chất giáo dục cần đồng thời thực hiện nghĩa vụ nào?",
+          "options": {
+            "A": "Được tự do gian lận thi cử để đạt điểm cao.",
+            "B": "Chỉ cần thực hiện nghĩa vụ sau khi tốt nghiệp ra trường.",
+            "C": "Tuân thủ Hiến pháp, pháp luật, nội quy nhà trường; tôn trọng quyền của bạn học, thầy cô và rèn luyện đóng góp cho gia đình, xã hội.",
+            "D": "Không cần tuân thủ nội quy vì sinh viên đã đóng học phí."
+          },
+          "answer": "C",
+          "explanation": "Thụ hưởng quyền học tập luôn song hành với nghĩa vụ chấp hành pháp luật, nội quy đào tạo và tôn trọng quyền hợp pháp của người khác."
+        },
+        {
+          "num": 39,
+          "meta": "Chương 6 – Vừa",
+          "question": "Bộ tiêu chí '4 KHÔNG' trong chiến lược phòng, chống tham nhũng ở Việt Nam hiện nay bao gồm những mục tiêu nào?",
+          "options": {
+            "A": "Không thể tham nhũng, Không dám tham nhũng, Không muốn tham nhũng và Không cần tham nhũng.",
+            "B": "Không thu thuế, Không chi ngân sách, Không đấu thầu và Không kiểm toán.",
+            "C": "Không nói, Không nghe, Không thấy và Không tố cáo.",
+            "D": "Không bầu cử, Không bổ nhiệm, Không luân chuyển và Không khen thưởng."
+          },
+          "answer": "A",
+          "explanation": "4 trụ cột chiến lược PCTN: Xây dựng thể chế chặt chẽ để 'Không thể'; Xử lý nghiêm minh để 'Không dám'; Giáo dục đạo đức liêm chính để 'Không muốn'; Cải cách đãi ngộ hợp lý để 'Không cần' tham nhũng."
+        },
+        {
+          "num": 40,
+          "meta": "Chương 1 – Khó",
+          "question": "Tình huống tổng hợp: Quốc gia Z có Vua đứng đầu theo chế độ thế tập nhưng quyền lập pháp do Quốc hội bầu cử nắm giữ; cả nước có 1 Hiến pháp chung và 1 hệ thống tòa án thống nhất; nguồn pháp luật chủ yếu là Án lệ kết hợp Đạo luật. Nhận định nào mô tả ĐÚNG NHẤT về Quốc gia Z?",
+          "options": {
+            "A": "Quốc gia Z có chính thể Cộng hòa đại nghị, cấu trúc liên bang, chỉ dùng tập quán pháp.",
+            "B": "Quốc gia Z có chính thể Cộng hòa hỗn hợp, cấu trúc liên bang.",
+            "C": "Quốc gia Z có chính thể Quân chủ tuyệt đối, cấu trúc đơn nhất.",
+            "D": "Quốc gia Z có chính thể Quân chủ hạn chế (lập hiến), cấu trúc Nhà nước đơn nhất, áp dụng song song Tiền lệ pháp và Văn bản QPPL."
+          },
+          "answer": "D",
+          "explanation": "Phân tích từng dữ kiện: (1) Có Vua thế tập nhưng quyền lập pháp thuộc Quốc hội → Quân chủ hạn chế (lập hiến); (2) 1 Hiến pháp chung và 1 hệ thống tòa án thống nhất → Nhà nước đơn nhất; (3) Nguồn gồm Án lệ và Đạo luật → Tiền lệ pháp kết hợp VBQPPL. (Đây chính là mô hình thực tế của Vương quốc Anh)."
+        },
+        {
+          "num": 41,
+          "meta": "Chương 7 – Khó",
+          "question": "Anh Q là chủ sở hữu hợp pháp một ngôi nhà nằm trong diện giải phóng mặt bằng để xây dựng tuyến đường cao tốc trọng điểm quốc gia. Theo Điều 32 Hiến pháp 2013 về Quyền sở hữu tư nhân, Nhà nước có được thu hồi (trưng mua) ngôi nhà của anh Q không và phải đáp ứng điều kiện gì?",
+          "options": {
+            "A": "Nhà nước có quyền tịch thu trắng không cần bồi thường vì đất đai thuộc sở hữu toàn dân.",
+            "B": "Được phép, nhưng CHỈ trong trường hợp thật cần thiết do luật định vì lý do quốc phòng, an ninh hoặc vì lợi ích quốc gia, tình trạng khẩn cấp, phòng chống thiên tai; và Nhà nước PHẢI trưng mua hoặc trưng dụng có BỒI THƯỜNG theo giá thị trường.",
+            "C": "Nhà nước bồi thường bao nhiêu tùy ý, không cần căn cứ theo luật định và giá thị trường.",
+            "D": "Nhà nước tuyệt đối không bao giờ được thu hồi nhà của dân để làm đường cao tốc."
+          },
+          "answer": "B",
+          "explanation": "Khoản 3 Điều 32 Hiến pháp 2013 bảo vệ chặt chẽ tài sản hợp pháp của tổ chức, cá nhân: tài sản hợp pháp không bị quốc hữu hóa; trường hợp thật cần thiết vì lý do quốc phòng, an ninh, lợi ích quốc gia... Nhà nước trưng mua/trưng dụng phải có BỒI THƯỜNG theo giá thị trường."
+        },
+        {
+          "num": 42,
+          "meta": "Chương 5 – Khó",
+          "question": "Ngược lại, việc các nhà khoa học pháp lý sớm nghiên cứu, đề xuất khung pháp lý về Trí tuệ nhân tạo (AI), tài sản số và bảo vệ dữ liệu cá nhân ngay cả khi Việt Nam chưa ban hành đủ luật chuyên ngành thể hiện khía cạnh nào của đặc điểm Ý thức pháp luật?",
+          "options": {
+            "A": "Đây là biểu hiện của Tâm lý pháp luật tự phát.",
+            "B": "Ý thức pháp luật luôn lạc hậu hơn thực tiễn.",
+            "C": "Ý thức pháp luật hoàn toàn tách rời khỏi sự phát triển công nghệ.",
+            "D": "Ý thức pháp luật (đặc biệt là Hệ tư tưởng pháp luật khoa học) có khả năng VƯỢT TRƯỚC thực tại pháp luật hiện hành để dự báo và định hướng cho hoạt động xây dựng pháp luật tương lai."
+          },
+          "answer": "D",
+          "explanation": "Ý thức pháp luật khoa học có khả năng dự báo, đi trước một bước để làm cơ sở tư tưởng xây dựng các đạo luật mới đáp ứng sự biến đổi của xã hội (như AI, kinh tế số)."
+        },
+        {
+          "num": 43,
+          "meta": "Chương 7 – Vừa",
+          "question": "Nguyên tắc 'Mọi người đều bình đẳng trước pháp luật; không ai bị phân biệt đối xử trong đời sống chính trị, dân sự, kinh tế, văn hóa, xã hội' được ghi nhận tại Điều nào của Hiến pháp 2013?",
+          "options": {
+            "A": "Điều 1 Hiến pháp năm 2013.",
+            "B": "Điều 16 Hiến pháp năm 2013.",
+            "C": "Điều 119 Hiến pháp năm 2013.",
+            "D": "Điều 50 Hiến pháp năm 2013."
+          },
+          "answer": "B",
+          "explanation": "Điều 16 Hiến pháp 2013 quy định trực tiếp nguyên tắc bình đẳng trước pháp luật và không phân biệt đối xử."
+        },
+        {
+          "num": 44,
+          "meta": "Chương 2 – Khó",
+          "question": "Tại kỳ họp Quốc hội, đại biểu Quốc hội chất vấn Bộ trưởng Bộ Tài chính về giải pháp kiểm soát lạm phát và thu ngân sách; sau đó Quốc hội ra nghị quyết yêu cầu Chính phủ khắc phục hạn chế. Hoạt động thực tế này thể hiện trực tiếp yếu tố nào trong nguyên tắc tổ chức quyền lực nhà nước ở Việt Nam?",
+          "options": {
+            "A": "Tòa án kiểm soát hoạt động lập pháp.",
+            "B": "Sự phân công, phối hợp và kiểm soát giữa các cơ quan nhà nước trong việc thực hiện các quyền lập pháp, hành pháp, tư pháp.",
+            "C": "Chính phủ đứng trên Quốc hội.",
+            "D": "Thuyết Tam quyền phân lập cứng nhắc kiểu Hoa Kỳ."
+          },
+          "answer": "B",
+          "explanation": "Chất vấn và giám sát tối cao của Quốc hội (Lập pháp) đối với Chính phủ và các Bộ trưởng (Hành pháp) là biểu hiện sinh động của cơ chế phân công, phối hợp và kiểm soát quyền lực nhà nước."
+        },
+        {
+          "num": 45,
+          "meta": "Chương 3 – Khó",
+          "question": "Quy phạm: \"Người nào trộm cắp tài sản của người khác trị giá từ 2.000.000 đồng đến dưới 50.000.000 đồng thì bị phạt cải tạo không giam giữ đến 03 năm hoặc phạt tù từ 06 tháng đến 03 năm\" có bộ phận Chế tài thuộc loại nào?",
+          "options": {
+            "A": "Chế tài kỷ luật.",
+            "B": "Chế tài hành chính cố định.",
+            "C": "Chế tài cố định (chỉ ấn định một mức phạt duy nhất không thay đổi).",
+            "D": "Chế tài không cố định (có khung hình phạt từ mức tối thiểu đến tối đa và có thể lựa chọn loại hình phạt) và là chế tài hình sự."
+          },
+          "answer": "D",
+          "explanation": "Chế tài không cố định nêu khung xử phạt ('từ 06 tháng đến 03 năm') hoặc nhiều lựa chọn ('cải tạo không giam giữ hoặc phạt tù') để Tòa án cân nhắc mức độ vi phạm cụ thể khi áp dụng."
+        },
+        {
+          "num": 46,
+          "meta": "Chương 3 – Vừa",
+          "question": "So sánh thời điểm phát sinh Năng lực pháp luật (NLPL) và Năng lực hành vi (NLHV) giữa Cá nhân và Pháp nhân (tổ chức như công ty cổ phần), nhận định nào sau đây là CHÍNH XÁC?",
+          "options": {
+            "A": "Pháp nhân chỉ có NLPL chứ không có NLHV.",
+            "B": "Ở Cá nhân: NLPL có từ khi sinh ra, NLHV xuất hiện muộn hơn (theo độ tuổi và nhận thức). Ở Pháp nhân: NLPL và NLHV phát sinh ĐỒNG THỜI (từ khi được thành lập/đăng ký hợp pháp) và chấm dứt ĐỒNG THỜI (khi giải thể/phá sản).",
+            "C": "Ở cả Cá nhân và Pháp nhân, NLPL và NLHV đều phát sinh từ lúc mới sinh ra.",
+            "D": "Ở Cá nhân, NLHV xuất hiện trước NLPL."
+          },
+          "answer": "B",
+          "explanation": "Đây là câu hỏi so sánh kinh điển của Chương 3: Cá nhân có NLPL trước, NLHV sau; còn Pháp nhân có NLPL và NLHV phát sinh và chấm dứt cùng một thời điểm."
+        },
+        {
+          "num": 47,
+          "meta": "Chương 7 – Vừa",
+          "question": "Theo nguyên tắc hiến định tại Điều 14 Hiến pháp 2013, việc đổi từ cụm từ 'Nhà nước quy định' (trong Hiến pháp cũ) sang 'được CÔNG NHẬN, tôn trọng, bảo vệ, bảo đảm' mang ý nghĩa tư tưởng sâu sắc nào?",
+          "options": {
+            "A": "Chỉ là thay đổi từ ngữ cho hay hơn, không có ý nghĩa pháp lý.",
+            "B": "Khẳng định chỉ công dân Việt Nam mới được công nhận quyền.",
+            "C": "Khẳng định quyền con người là quyền tự nhiên vốn có của con người mà Nhà nước có trách nhiệm thừa nhận và bảo vệ, chứ không phải 'đặc ân' do Nhà nước tùy ý ban phát.",
+            "D": "Khẳng định Nhà nước không cần ban hành pháp luật nữa."
+          },
+          "answer": "C",
+          "explanation": "Thuật ngữ 'công nhận' thể hiện bước tiến lớn trong tư duy Nhà nước pháp quyền: quyền con người tồn tại khách quan, Nhà nước thừa nhận và có nghĩa vụ bảo vệ chúng."
+        },
+        {
+          "num": 48,
+          "meta": "Chương 3 – Khó",
+          "question": "Một 'Công văn hướng dẫn nghiệp vụ' do Cục Thuế ban hành gửi các doanh nghiệp trên địa bàn để nhắc nhở thời hạn kê khai thuế có phải là Văn bản quy phạm pháp luật không?",
+          "options": {
+            "A": "Có, nếu trên công văn có đóng dấu đỏ của Cục Thuế.",
+            "B": "Không, vì Công văn không thuộc hệ thống tên loại VBQPPL luật định và Cục Thuế không phải chủ thể có thẩm quyền ban hành VBQPPL.",
+            "C": "Có, vì Công văn này gửi cho nhiều doanh nghiệp cùng lúc.",
+            "D": "Có, vì Cục Thuế là cơ quan nhà nước."
+          },
+          "answer": "B",
+          "explanation": "Lưu ý thực tế rất quan trọng: Công văn, Chỉ thị, Thông báo, Hướng dẫn... KHÔNG phải là VBQPPL (và không được phép chứa đựng quy phạm pháp luật đặt ra nghĩa vụ, thủ tục hành chính mới)."
+        },
+        {
+          "num": 49,
+          "meta": "Chương 5 – Vừa",
+          "question": "Trong các giải pháp sau đây, nhóm giải pháp nào trực tiếp và hiệu quả nhất để nâng cao Ý thức pháp luật cho sinh viên và người dân hiện nay?",
+          "options": {
+            "A": "Đẩy mạnh tuyên truyền, phổ biến giáo dục pháp luật gắn với thực tiễn; hoàn thiện hệ thống pháp luật rõ ràng, dễ hiểu; và đặc biệt là tổ chức thực thi, xử lý vi phạm công bằng, nghiêm minh, công khai.",
+            "B": "Hạn chế công khai các văn bản luật để tránh người dân tranh cãi.",
+            "C": "Chỉ cần tăng mức phạt tù cho mọi hành vi vi phạm nhỏ nhất.",
+            "D": "Bỏ môn Pháp luật đại cương ở các trường đại học."
+          },
+          "answer": "A",
+          "explanation": "Nâng cao ý thức pháp luật đòi hỏi kết hợp: Giáo dục/phổ biến PL + Xây dựng PL chất lượng, minh bạch + Thực thi PL công bằng, nghiêm minh (tạo niềm tin vào công lý)."
+        },
+        {
+          "num": 50,
+          "meta": "Chương 4 – Khó",
+          "question": "Thời hiệu truy cứu trách nhiệm pháp lý (ví dụ thời hiệu xử phạt vi phạm hành chính thông thường là 1 năm) có ý nghĩa thực tế như thế nào?",
+          "options": {
+            "A": "Thời hiệu là khoảng thời gian người vi phạm phải ngồi tù.",
+            "B": "Sau khi hết thời hiệu thì mức phạt sẽ tăng gấp đôi.",
+            "C": "Pháp luật Việt Nam không quy định thời hiệu đối với bất kỳ vi phạm nào.",
+            "D": "Nếu đã quá thời hạn luật định mà cơ quan có thẩm quyền không ra quyết định xử phạt (và người vi phạm không cố tình trốn tránh, cản trở) thì KHÔNG còn quyền ra quyết định xử phạt nữa."
+          },
+          "answer": "D",
+          "explanation": "Hết thời hiệu truy cứu TNPL là một trong các căn cứ không truy cứu/miễn trách nhiệm xử phạt (tuy nhiên vẫn có thể áp dụng biện pháp khắc phục hậu quả như buộc tháo dỡ công trình trái phép hoặc nộp lại số lợi bất hợp pháp)."
+        },
+        {
+          "num": 51,
+          "meta": "Chương 1 – Khó",
+          "question": "Câu nói nổi tiếng của Vua Louis XIV (Pháp): \"Nhà nước chính là Trẫm\" (L'État, c'est moi) và quan niệm \"Vua là Thiên tử (con trời), thay trời hành đạo\" ở phương Đông phong kiến chịu ảnh hưởng trực tiếp của học thuyết nào về nguồn gốc Nhà nước?",
+          "options": {
+            "A": "Thuyết tâm lý.",
+            "B": "Thuyết bạo lực.",
+            "C": "Thuyết thần quyền.",
+            "D": "Thuyết khế ước xã hội."
+          },
+          "answer": "C",
+          "explanation": "Thuyết thần quyền cho rằng Thượng đế sáng tạo ra Nhà nước để bảo vệ trật tự chung; nhà vua là người đại diện của Thượng đế trên trần gian (Thiên tử), do đó quyền lực của vua là tuyệt đối và bất khả xâm phạm."
+        },
+        {
+          "num": 52,
+          "meta": "Chương 1 – Vừa",
+          "question": "Nhà nước Cộng hòa Athens cổ đại (Hy Lạp) cho phép công dân tự do tham gia hội nghị nhân dân nhưng tước bỏ hoàn toàn quyền công dân của nô lệ (chiếm đa số dân cư). Đây là ví dụ điển hình của hình thức chính thể nào?",
+          "options": {
+            "A": "Cộng hòa tổng thống.",
+            "B": "Quân chủ lập hiến.",
+            "C": "Cộng hòa dân chủ chủ nô (dân chủ chỉ dành cho giai cấp chủ nô và người tự do).",
+            "D": "Cộng hòa dân chủ xã hội chủ nghĩa."
+          },
+          "answer": "C",
+          "explanation": "Ở nhà nước chủ nô, 'cộng hòa dân chủ' thực chất chỉ là dân chủ cho thiểu số (chủ nô và công dân tự do), còn nô lệ bị coi là 'công cụ biết nói', không có quyền công dân."
+        },
+        {
+          "num": 53,
+          "meta": "Chương 6 – Vừa",
+          "question": "Trong các nguyên nhân CHỦ QUAN gây ra tham nhũng, nguyên nhân nào trực tiếp tạo ra 'kẽ hở' để người có chức vụ dễ dàng trục lợi trong giải quyết thủ tục hành chính và đấu thầu dự án?",
+          "options": {
+            "A": "Dân số trẻ tăng nhanh.",
+            "B": "Hệ thống cơ chế, chính sách, pháp luật còn sơ hở, chồng chéo; thủ tục rườm rà, thiếu công khai minh bạch và cơ chế 'xin – cho' vẫn tồn tại.",
+            "C": "Thời tiết khí hậu khắc nghiệt.",
+            "D": "Sự phát triển của thanh toán không dùng tiền mặt."
+          },
+          "answer": "B",
+          "explanation": "Cơ chế 'xin – cho', thiếu công khai minh bạch và quy định pháp luật còn kẽ hở, chồng chéo chính là môi trường trực tiếp làm phát sinh nhũng nhiễu, hối lộ và tham nhũng."
+        },
+        {
+          "num": 54,
+          "meta": "Chương 7 – Khó",
+          "question": "Trong 04 phương diện bảo đảm thực hiện quyền con người, quyền công dân, vì sao 'Bảo đảm về Pháp lý' (đặc biệt là cơ chế Tòa án độc lập, quyền khiếu nại, tố cáo và Luật Trách nhiệm bồi thường của Nhà nước) giữ vai trò là công cụ bảo vệ TRỰC TIẾP và HIỆU QUẢ NHẤT khi quyền bị xâm phạm?",
+          "options": {
+            "A": "Vì bảo đảm pháp lý giúp miễn đóng thuế cho người dân.",
+            "B": "Vì khi quyền của người dân bị cá nhân khác hoặc chính cơ quan công quyền xâm phạm, chỉ có cơ chế pháp lý (Tòa án xét xử độc lập, hủy quyết định trái luật, buộc bồi thường oan sai và xử lý người vi phạm) mới có sức mạnh cưỡng chế để khôi phục lại quyền lợi hợp pháp cho người dân.",
+            "C": "Vì chỉ cần ban hành Hiến pháp là không bao giờ có ai vi phạm quyền nữa.",
+            "D": "Vì Tòa án có thể tự in tiền để phát cho người dân."
+          },
+          "answer": "B",
+          "explanation": "Ghi nhận quyền trên giấy chưa đủ; cơ chế pháp lý (luật chuyên ngành rõ ràng + hệ thống Tòa án độc lập + bồi thường nhà nước) mới là 'lá chắn' thực tế bảo vệ và khôi phục quyền khi bị xâm hại."
+        },
+        {
+          "num": 55,
+          "meta": "Chương 3 – Vừa",
+          "question": "Một công dân nước ngoài (quốc tịch Hàn Quốc) đang đi du lịch tại Đà Nẵng và có hành vi gây rối trật tự công cộng. Pháp luật Việt Nam có hiệu lực đối với người này không?",
+          "options": {
+            "A": "Không, vì người này không có quốc tịch Việt Nam nên chỉ chịu sự điều chỉnh của luật Hàn Quốc.",
+            "B": "Có, vì VBQPPL của cơ quan Trung ương Việt Nam có hiệu lực trên toàn lãnh thổ Việt Nam và áp dụng đối với mọi cá nhân, tổ chức đang sinh sống, hoạt động trên lãnh thổ Việt Nam (trừ trường hợp được hưởng quyền miễn trừ ngoại giao theo điều ước quốc tế).",
+            "C": "Chỉ áp dụng nếu người này đã ở Việt Nam trên 1 năm.",
+            "D": "Không, pháp luật Việt Nam chỉ áp dụng cho công dân Việt Nam."
+          },
+          "answer": "B",
+          "explanation": "Về hiệu lực theo đối tượng và không gian, pháp luật Việt Nam áp dụng đối với cả người nước ngoài, người không quốc tịch trên lãnh thổ Việt Nam (trừ trường hợp điều ước quốc tế có quy định khác như miễn trừ ngoại giao)."
+        },
+        {
+          "num": 56,
+          "meta": "Chương 3 – Khó",
+          "question": "Biện pháp nào dưới đây thuộc loại 'Chế tài dân sự' chứ KHÔNG phải 'Chế tài hành chính'?",
+          "options": {
+            "A": "Buộc bên vi phạm hợp đồng bồi thường thiệt hại thực tế và chịu phạt vi phạm theo thỏa thuận cho bên bị vi phạm.",
+            "B": "Tịch thu tang vật, phương tiện vi phạm hành chính.",
+            "C": "Tước quyền sử dụng giấy phép lái xe có thời hạn 12 tháng.",
+            "D": "Phạt tiền 5 triệu đồng sung công quỹ nhà nước do kinh doanh không có giấy phép."
+          },
+          "answer": "A",
+          "explanation": "Chế tài dân sự chủ yếu mang tính chất tài sản, nhằm bù đắp thiệt hại cho bên bị vi phạm (bồi thường thiệt hại, phạt vi phạm hợp đồng, buộc thực hiện đúng nghĩa vụ); còn phạt tiền sung công quỹ, tước giấy phép, tịch thu tang vật là chế tài hành chính."
+        },
+        {
+          "num": 57,
+          "meta": "Chương 3 – Khó",
+          "question": "Một em bé mới sinh ra được 1 tháng tuổi có được thừa kế một căn nhà trị giá 5 tỷ đồng từ ông nội để lại theo di chúc hay không? Dựa vào kiến thức về Năng lực chủ thể, câu trả lời đúng là:",
+          "options": {
+            "A": "Có, vì Năng lực pháp luật của cá nhân có từ khi người đó sinh ra (thậm chí thai nhi đã thành thai trước khi người để lại di sản chết và sinh ra còn sống cũng được hưởng thừa kế); việc quản lý tài sản sẽ do người đại diện theo pháp luật (cha, mẹ) thực hiện.",
+            "B": "Không, vì em bé chưa đủ 18 tuổi nên chưa có Năng lực pháp luật.",
+            "C": "Không, vì em bé chưa biết ký tên nhận nhà.",
+            "D": "Chỉ được thừa kế nếu em bé đã đủ 6 tuổi trở lên."
+          },
+          "answer": "A",
+          "explanation": "Phân biệt cực kỳ quan trọng: Năng lực PHÁP LUẬT (khả năng có quyền, nghĩa vụ) của cá nhân có từ khi sinh ra; em bé chưa có Năng lực HÀNH VI để tự ký giấy tờ, nhưng vẫn có quyền sở hữu tài sản thừa kế thông qua người đại diện."
+        },
+        {
+          "num": 58,
+          "meta": "Chương 4 – Vừa",
+          "question": "Hình thức 'Cảnh cáo' và 'Phạt tiền' có thể cùng xuất hiện trong những loại trách nhiệm pháp lý nào?",
+          "options": {
+            "A": "Chỉ xuất hiện duy nhất trong Trách nhiệm dân sự.",
+            "B": "Chỉ xuất hiện duy nhất trong Trách nhiệm hành chính.",
+            "C": "Cả Trách nhiệm hành chính và Trách nhiệm hình sự (riêng 'Cảnh cáo' còn xuất hiện trong cả Trách nhiệm kỷ luật).",
+            "D": "Chỉ xuất hiện trong Trách nhiệm kỷ luật."
+          },
+          "answer": "C",
+          "explanation": "Cảnh cáo có mặt ở Hình sự, Hành chính và Kỷ luật; Phạt tiền là hình phạt chính/bổ sung trong Hình sự và là hình thức xử phạt phổ biến nhất trong Hành chính."
+        },
+        {
+          "num": 59,
+          "meta": "Chương 2 – Khó",
+          "question": "Điểm khác biệt CỐT LÕI giữa nguyên tắc tổ chức quyền lực nhà nước ở Việt Nam với học thuyết 'Tam quyền phân lập' của Nhà nước tư sản (như Hoa Kỳ) là gì?",
+          "options": {
+            "A": "Ở Việt Nam không có cơ chế kiểm soát quyền lực giữa các cơ quan.",
+            "B": "Ở Việt Nam, Tòa án là cơ quan quyền lực nhà nước cao nhất.",
+            "C": "Ở Việt Nam không có sự phân chia 3 quyền lập pháp, hành pháp, tư pháp.",
+            "D": "Ở Việt Nam, quyền lực nhà nước là THỐNG NHẤT (không phân chia thành 3 nhánh độc lập đối trọng ngang hàng), nhưng có sự phân công, phối hợp và kiểm soát giữa các cơ quan khi thực hiện 3 quyền."
+          },
+          "answer": "D",
+          "explanation": "Cần nhớ chính xác cụm từ Hiến pháp 2013 (Điều 2): 'Quyền lực nhà nước là thống nhất, có sự phân công, phối hợp, kiểm soát giữa các cơ quan nhà nước trong việc thực hiện các quyền lập pháp, hành pháp, tư pháp'."
+        },
+        {
+          "num": 60,
+          "meta": "Chương 2 – Khó",
+          "question": "Một bị cáo bị TAND cấp huyện tuyên án sơ thẩm 3 năm tù; bị cáo kháng cáo và TAND cấp tỉnh xét xử phúc thẩm giữ nguyên mức án 3 năm tù (bản án đã có hiệu lực pháp luật). Sau 6 tháng, phát hiện có tình tiết mới chứng minh bị cáo thực sự bị oan. Vụ án này sẽ được xem xét lại theo thủ tục nào?",
+          "options": {
+            "A": "Không thể xem xét lại được nữa vì đã qua 2 cấp xét xử.",
+            "B": "Thủ tục Tái thẩm (xem xét lại bản án đã có hiệu lực pháp luật khi phát hiện tình tiết mới làm thay đổi cơ bản nội dung vụ án).",
+            "C": "Xét xử phúc thẩm lần thứ hai.",
+            "D": "Xét xử sơ thẩm lại từ đầu ở TAND cấp huyện."
+          },
+          "answer": "B",
+          "explanation": "Phân biệt: Giám đốc thẩm = xem xét lại bản án đã có hiệu lực khi phát hiện VI PHẠM PHÁP LUẬT nghiêm trọng trong quá trình giải quyết; Tái thẩm = xem xét lại bản án đã có hiệu lực khi phát hiện TÌNH TIẾT MỚI quan trọng mà Tòa án chưa biết khi ra bản án. | | | :-: | |"
+        }
+      ]
+    },
+    {
+      "code": "NGH 3",
+      "title": "Đề thi thử số 3 — Mã đề NGH 3",
+      "description": "60 câu trắc nghiệm (30 Vừa, 30 Khó) phủ trọn 7 chương • 60 phút",
+      "duration_minutes": 60,
+      "questions": [
+        {
+          "num": 1,
+          "meta": "Chương 2 – Khó",
+          "question": "Sau khi Quốc hội biểu quyết thông qua một đạo luật mới, Chủ tịch nước có quyền hạn gì đối với đạo luật đó?",
+          "options": {
+            "A": "Có quyền phủ quyết tuyệt đối và hủy bỏ đạo luật mà Quốc hội đã thông qua.",
+            "B": "Không có vai trò gì vì Quốc hội tự công bố luật.",
+            "C": "Công bố Hiến pháp, luật, pháp lệnh; đối với pháp lệnh của Ủy ban Thường vụ Quốc hội, Chủ tịch nước có quyền đề nghị UBTVQH xem xét lại trong thời hạn 10 ngày kể từ ngày pháp lệnh được thông qua.",
+            "D": "Tự ý sửa đổi các điều khoản trong đạo luật rồi mới công bố."
+          },
+          "answer": "C",
+          "explanation": "Điều 88 Hiến pháp 2013: Chủ tịch nước công bố Hiến pháp, luật, pháp lệnh; đặc biệt có quyền đề nghị UBTVQH xem xét lại PHÁP LỆNH (nếu UBTVQH vẫn biểu quyết tán thành mà Chủ tịch nước vẫn không nhất trí thì Chủ tịch nước trình Quốc hội quyết định tại kỳ họp gần nhất)."
+        },
+        {
+          "num": 2,
+          "meta": "Chương 7 – Khó",
+          "question": "Theo Điều 47 Hiến pháp 2013: \"Mọi người có nghĩa vụ nộp thuế theo luật định\". Tại sao điều luật này lại dùng chủ thể là 'Mọi người' thay vì chỉ dùng 'Công dân'?",
+          "options": {
+            "A": "Vì không chỉ công dân Việt Nam, mà cả người nước ngoài, người không quốc tịch cư trú hoặc có phát sinh thu nhập, hoạt động kinh doanh chịu thuế trên lãnh thổ Việt Nam đều bình đẳng và có nghĩa vụ nộp thuế cho Nhà nước Việt Nam theo luật định.",
+            "B": "Vì trẻ em 5 tuổi cũng phải tự đi nộp thuế thu nhập cá nhân.",
+            "C": "Vì chỉ người nước ngoài mới phải nộp thuế, công dân Việt Nam được miễn.",
+            "D": "Vì nhà làm luật viết nhầm từ 'Công dân' thành 'Mọi người'."
+          },
+          "answer": "A",
+          "explanation": "Chi tiết cực tinh tế của Hiến pháp 2013: Điều 44, 45, 46 (trung thành, bảo vệ Tổ quốc, tuân theo Hiến pháp) gắn với 'Công dân', riêng Điều 47 (nộp thuế) dùng chủ thể 'Mọi người' để bảo đảm công bằng thuế đối với cả cá nhân, nhà đầu tư nước ngoài có thu nhập tại Việt Nam."
+        },
+        {
+          "num": 3,
+          "meta": "Chương 3 – Khó",
+          "question": "Anh T (28 tuổi) bị tai nạn giao thông chấn thương sọ não dẫn đến mất hoàn toàn khả năng nhận thức và làm chủ hành vi, đã bị Tòa án tuyên bố mất năng lực hành vi dân sự. Trong tình huống này, Năng lực chủ thể của anh T thay đổi như thế nào?",
+          "options": {
+            "A": "Anh T mất cả Năng lực pháp luật lẫn Năng lực hành vi nên tài sản của anh bị tịch thu.",
+            "B": "Anh T không còn là chủ thể của bất kỳ quan hệ pháp luật nào nữa.",
+            "C": "Anh T mất Năng lực hành vi dân sự, nhưng VẪN CÒN Năng lực pháp luật (vẫn là chủ sở hữu tài sản, vẫn có quyền sống, quyền được chăm sóc...); mọi giao dịch dân sự của anh T do người giám hộ xác lập, thực hiện.",
+            "D": "Anh T vẫn giữ nguyên cả Năng lực pháp luật và Năng lực hành vi đầy đủ."
+          },
+          "answer": "C",
+          "explanation": "Năng lực pháp luật của cá nhân chỉ chấm dứt khi người đó chết (hoặc bị Tòa án tuyên bố chết). Mất năng lực hành vi dân sự KHÔNG làm mất năng lực pháp luật."
+        },
+        {
+          "num": 4,
+          "meta": "Chương 6 – Vừa",
+          "question": "Theo quy tắc ứng xử của người có chức vụ, quyền hạn trong Luật PCTN 2018, cán bộ, công chức KHÔNG được thực hiện hành vi nào sau đây trong thời gian đang công tác?",
+          "options": {
+            "A": "Gửi tiền tiết kiệm hợp pháp tại ngân hàng.",
+            "B": "Mua cổ phiếu trên sàn chứng khoán với tư cách nhà đầu tư nhỏ không tham gia quản lý doanh nghiệp.",
+            "C": "Thành lập, tham gia quản lý, điều hành doanh nghiệp tư nhân, công ty TNHH, công ty cổ phần, hợp tác xã (trừ trường hợp luật có quy định khác như làm người đại diện phần vốn nhà nước).",
+            "D": "Tham gia nghiên cứu khoa học và giảng dạy ngoài giờ theo quy định."
+          },
+          "answer": "C",
+          "explanation": "Khoản 2 Điều 20 Luật PCTN 2018 nghiêm cấm cán bộ, công chức thành lập, tham gia quản lý, điều hành doanh nghiệp để tránh tình trạng 'vừa đá bóng vừa thổi còi', lợi dụng quyền lực công phục vụ công ty riêng."
+        },
+        {
+          "num": 5,
+          "meta": "Chương 4 – Vừa",
+          "question": "Công ty A ký hợp đồng cung cấp 500 tấn xi măng cho Công ty B nhưng giao hàng chậm 15 ngày so với thỏa thuận, gây thiệt hại cho tiến độ thi công của Công ty B. Đây là loại vi phạm pháp luật nào?",
+          "options": {
+            "A": "Vi phạm kỷ luật.",
+            "B": "Vi phạm hình sự.",
+            "C": "Vi phạm dân sự.",
+            "D": "Vi phạm hành chính."
+          },
+          "answer": "C",
+          "explanation": "Vi phạm nghĩa vụ thỏa thuận trong hợp đồng mua bán hàng hóa giữa các chủ thể bình đẳng xâm phạm quan hệ tài sản → Vi phạm dân sự."
+        },
+        {
+          "num": 6,
+          "meta": "Chương 7 – Khó",
+          "question": "Phân biệt chính xác giữa 'Quyền khiếu nại' và 'Quyền tố cáo' tại Điều 30 Hiến pháp 2013 qua tình huống sau: (1) Anh A gửi đơn đề nghị xem xét lại quyết định thu hồi đất của UBND quận vì cho rằng quyết định đó xâm phạm trực tiếp quyền lợi của gia đình anh; (2) Chị B gửi đơn báo cho cơ quan chức năng biết ông C (cán bộ địa chính) đang nhận hối lộ của người dân dù chị B không liên quan trực tiếp. Xác định đúng hai quyền:",
+          "options": {
+            "A": "(1) là Quyền KHIẾU NẠI (bảo vệ quyền, lợi ích hợp pháp trực tiếp của chính mình trước quyết định/hành vi hành chính trái luật); (2) là Quyền TỐ CÁO (báo cho cơ quan có thẩm quyền biết về hành vi vi phạm pháp luật của bất kỳ cơ quan, tổ chức, cá nhân nào gây thiệt hại cho lợi ích Nhà nước hoặc người khác).",
+            "B": "(1) là Quyền tố cáo; (2) là Quyền khiếu nại.",
+            "C": "Cả (1) và (2) đều là Quyền tố cáo.",
+            "D": "Cả (1) và (2) đều là Quyền khiếu nại."
+          },
+          "answer": "A",
+          "explanation": "Mẹo phân biệt không bao giờ nhầm: KHIẾU NẠI = đòi lại quyền lợi trực tiếp của CHÍNH MÌNH (chủ thể có thể là cá nhân hoặc tổ chức); TỐ CÁO = vạch trần hành vi vi phạm pháp luật nói chung (chủ thể chỉ là CÁ NHÂN/công dân)."
+        },
+        {
+          "num": 7,
+          "meta": "Chương 4 – Vừa",
+          "question": "Ông C là công chức UBND xã đã tự ý bỏ việc không lý do 4 ngày liên tiếp và sử dụng thời gian làm việc để uống rượu bia tại trụ sở. Ông C đã thực hiện loại vi phạm pháp luật nào?",
+          "options": {
+            "A": "Vi phạm dân sự.",
+            "B": "Vi phạm hình sự.",
+            "C": "Vi phạm kỷ luật (vi phạm kỷ luật công vụ của cán bộ, công chức).",
+            "D": "Không vi phạm pháp luật vì chỉ nghỉ 4 ngày."
+          },
+          "answer": "C",
+          "explanation": "Cán bộ, công chức vi phạm nội quy cơ quan, kỷ luật lao động, quy tắc ứng xử công vụ sẽ bị xử lý về Vi phạm kỷ luật (khiển trách, cảnh cáo, hạ bậc lương, buộc thôi việc...)."
+        },
+        {
+          "num": 8,
+          "meta": "Chương 4 – Khó",
+          "question": "Anh P (17 tuổi) bị bệnh tâm thần phân liệt nặng và đang trong cơn phát bệnh hoàn toàn mất khả năng nhận thức, đã cầm gạch đập vỡ kính ô tô của người đi đường gây thiệt hại 10 triệu đồng. Theo lý luận về VPPL, khẳng định nào sau đây là CHÍNH XÁC?",
+          "options": {
+            "A": "Anh P phạm tội hủy hoại tài sản và phải chịu trách nhiệm hình sự.",
+            "B": "Hành vi của anh P là hành vi trái pháp luật nhưng KHÔNG phải là Vi phạm pháp luật vì anh P không có năng lực trách nhiệm pháp lý tại thời điểm thực hiện hành vi.",
+            "C": "Anh P phạm vi phạm hành chính và bị phạt tiền.",
+            "D": "Hành vi của anh P là hành vi hợp pháp được pháp luật khuyến khích."
+          },
+          "answer": "B",
+          "explanation": "Cần phân biệt 'Hành vi trái pháp luật' với 'Vi phạm pháp luật': mọi VPPL đều là hành vi trái pháp luật, nhưng không phải mọi hành vi trái pháp luật đều là VPPL (nếu thiếu lỗi hoặc thiếu năng lực TNPL thì không phải VPPL)."
+        },
+        {
+          "num": 9,
+          "meta": "Chương 1 – Vừa",
+          "question": "Việt Nam đã chuyển từ chế độ phong kiến – thuộc địa sang xây dựng Nhà nước Cộng hòa xã hội chủ nghĩa mà không trải qua kiểu Nhà nước tư sản. Điều này chứng minh nhận định nào sau đây là đúng?",
+          "options": {
+            "A": "Trên phạm vi toàn nhân loại, các kiểu nhà nước thay thế nhau tuần tự, nhưng đối với từng quốc gia cụ thể, do điều kiện lịch sử đặc thù, có thể bỏ qua một hoặc một số kiểu nhà nước.",
+            "B": "Việt Nam hiện nay vẫn thuộc kiểu nhà nước phong kiến.",
+            "C": "Kiểu nhà nước tư sản không tồn tại trong lịch sử.",
+            "D": "Quy luật thay thế các kiểu nhà nước là hoàn toàn sai."
+          },
+          "answer": "A",
+          "explanation": "Quy luật thay thế tuần tự 4 kiểu nhà nước đúng với tiến trình chung của lịch sử nhân loại, nhưng từng quốc gia cụ thể có thể bỏ qua một giai đoạn (ví dụ Mỹ không qua chế độ phong kiến; Việt Nam bỏ qua chế độ tư bản chủ nghĩa)."
+        },
+        {
+          "num": 10,
+          "meta": "Chương 3 – Vừa",
+          "question": "Trong cấu trúc của quy phạm pháp luật, bộ phận nào được xem là phần CỐT LÕI (trọng tâm), thể hiện trực tiếp ý chí của Nhà nước hướng dẫn cách xử sự cho các chủ thể?",
+          "options": {
+            "A": "Bộ phận Giả định.",
+            "B": "Bộ phận Quy định.",
+            "C": "Bộ phận Chế tài.",
+            "D": "Phần tiêu đề của điều luật."
+          },
+          "answer": "B",
+          "explanation": "Quy định là bộ phận trung tâm của QPPL vì nó trực tiếp nêu mệnh lệnh, cách xử sự mà chủ thể được phép làm, buộc phải làm hoặc bị cấm làm."
+        },
+        {
+          "num": 11,
+          "meta": "Chương 1 – Khó",
+          "question": "Ở Việt Nam hiện nay, một thẩm phán Tòa án nhân dân cấp huyện tự mình tuyên một bản án rất thuyết phục về tranh chấp thương mại điện tử. Bản án này có TỰ ĐỘNG trở thành Án lệ (Tiền lệ pháp) bắt buộc các Tòa án khác phải làm theo hay không?",
+          "options": {
+            "A": "Không, tại Việt Nam một bản án chỉ trở thành Án lệ sau khi trải qua quy trình rà soát, lựa chọn, được Hội đồng Thẩm phán TAND tối cao thông qua và Chánh án TAND tối cao chính thức công bố.",
+            "B": "Có, nếu bản án đó được đăng trên báo chí.",
+            "C": "Không, vì Việt Nam cấm hoàn toàn việc sử dụng Án lệ.",
+            "D": "Có, mọi bản án của Tòa án đều tự động là Án lệ."
+          },
+          "answer": "A",
+          "explanation": "Đây là câu hỏi thực tế hay gặp bẫy: không phải bản án nào cũng là Án lệ. Tại Việt Nam, chỉ những bản án/quyết định đã có hiệu lực được Hội đồng Thẩm phán TAND tối cao lựa chọn và Chánh án TAND tối cao công bố mới chính thức là Án lệ."
+        },
+        {
+          "num": 12,
+          "meta": "Chương 4 – Khó",
+          "question": "Ngược lại với tình huống trên: Anh H thực hiện hành vi đánh người gây thương tích 25% (đủ yếu tố cấu thành Tội cố ý gây thương tích). Công an đã xử phạt hành chính anh H 5 triệu đồng, sau đó VKS khởi tố vụ án hình sự để Tòa án xét xử anh H về đúng hành vi đó. Cơ quan chức năng phải xử lý quyết định phạt hành chính trước đó như thế nào?",
+          "options": {
+            "A": "Phải hủy bỏ quyết định xử phạt vi phạm hành chính (và hoàn trả tiền phạt nếu đã nộp) để truy cứu Trách nhiệm hình sự, vì một hành vi không thể vừa chịu Trách nhiệm hành chính vừa chịu Trách nhiệm hình sự.",
+            "B": "Chuyển tiền phạt hành chính sang làm tiền bồi thường dân sự.",
+            "C": "Chỉ phạt hành chính, không được truy cứu hình sự nữa.",
+            "D": "Giữ nguyên cả hai để tăng tính răn đe."
+          },
+          "answer": "A",
+          "explanation": "Một hành vi VPPL không thể đồng thời vừa là vi phạm hành chính vừa là tội phạm hình sự. Nếu đã ra quyết định xử phạt hành chính rồi mới phát hiện có dấu hiệu tội phạm thì phải hủy quyết định hành chính để chuyển hồ sơ truy cứu TNHS."
+        },
+        {
+          "num": 13,
+          "meta": "Chương 7 – Vừa",
+          "question": "Theo Điều 20 Hiến pháp 2013 về quyền bất khả xâm phạm về thân thể, việc bắt, giam giữ người chỉ được thực hiện khi nào?",
+          "options": {
+            "A": "Chủ tịch UBND phường có quyền ra lệnh bắt tạm giam hình sự.",
+            "B": "Công an xã có quyền bắt giam bất kỳ ai nghi ngờ trong 30 ngày không cần quyết định của ai.",
+            "C": "Không ai bị bắt nếu không có quyết định của Tòa án nhân dân, quyết định hoặc phê chuẩn của Viện kiểm sát nhân dân, trừ trường hợp phạm tội quả tang.",
+            "D": "Người dân có quyền tự bắt giam người nợ tiền mình cho đến khi họ trả nợ."
+          },
+          "answer": "C",
+          "explanation": "Khoản 2 Điều 20 Hiến pháp 2013 quy định rất chặt chẽ điều kiện bắt người: phải có quyết định của TAND, hoặc quyết định/phê chuẩn của VKSND (ngoại lệ duy nhất là bắt người phạm tội quả tang hoặc đang bị truy nã)."
+        },
+        {
+          "num": 14,
+          "meta": "Chương 5 – Vừa",
+          "question": "Trong Luật Hình sự, mức tối đa của hình phạt 'Tù có thời hạn' đối với một tội phạm đơn lẻ (không tổng hợp nhiều tội) là bao nhiêu năm?",
+          "options": {
+            "A": "50 năm.",
+            "B": "10 năm.",
+            "C": "99 năm.",
+            "D": "20 năm (tối thiểu 03 tháng, tối đa 20 năm; trường hợp tổng hợp hình phạt của nhiều tội thì mức chung không quá 30 năm)."
+          },
+          "answer": "D",
+          "explanation": "Điều 38 và Điều 55 BLHS 2015: Tù có thời hạn đối với người phạm một tội có mức tối thiểu 03 tháng và tối đa 20 năm (nếu tổng hợp nhiều tội thì tối đa không quá 30 năm)."
+        },
+        {
+          "num": 15,
+          "meta": "Chương 5 – Khó",
+          "question": "Chị H kinh doanh quán ăn không đảm bảo vệ sinh an toàn thực phẩm, bị UBND quận ra quyết định xử phạt 15 triệu đồng. Chị H cho rằng mức phạt không đúng quy định pháp luật. Theo Luật Hành chính và Tố tụng Hành chính, chị H có những quyền nào để bảo vệ lợi ích hợp pháp của mình?",
+          "options": {
+            "A": "Chị H có quyền tự ý xé bỏ quyết định xử phạt và không nộp tiền.",
+            "B": "Chị H có quyền khiếu nại lên chính người đã ra quyết định xử phạt (Chủ tịch UBND quận) HOẶC khởi kiện trực tiếp vụ án hành chính ra Tòa án nhân dân có thẩm quyền.",
+            "C": "Chị H chỉ có thể gửi đơn lên Viện kiểm sát nhân dân tối cao.",
+            "D": "Chị H buộc phải chấp nhận nộp phạt, không có quyền khiếu nại hay khởi kiện."
+          },
+          "answer": "B",
+          "explanation": "Công dân, tổ chức bị tác động bởi quyết định hành chính có quyền lựa chọn: khiếu nại hành chính (theo Luật Khiếu nại) hoặc khởi kiện vụ án hành chính tại Tòa án nhân dân (theo Luật Tố tụng hành chính)."
+        },
+        {
+          "num": 16,
+          "meta": "Chương 6 – Vừa",
+          "question": "Hậu quả NGHIÊM TRỌNG NHẤT về mặt CHÍNH TRỊ của tệ nạn tham nhũng đối với một quốc gia là gì?",
+          "options": {
+            "A": "Làm suy giảm nghiêm trọng niềm tin của nhân dân vào sự lãnh đạo của Đảng, hiệu lực quản lý của Nhà nước và tính nghiêm minh của pháp luật, đe dọa sự ổn định và tồn vong của chế độ.",
+            "B": "Làm tăng chi phí văn phòng phẩm của cơ quan nhà nước.",
+            "C": "Làm giảm số lượng khách du lịch trong mùa mưa.",
+            "D": "Làm chậm tốc độ internet quốc gia."
+          },
+          "answer": "A",
+          "explanation": "Tham nhũng được xác định là 'giặc nội xâm', hậu quả chính trị nguy hiểm nhất là làm xói mòn lòng tin của nhân dân đối với Đảng, Nhà nước và chế độ."
+        },
+        {
+          "num": 17,
+          "meta": "Chương 1 – Khó",
+          "question": "Điểm khác biệt CƠ BẢN NHẤT giữa chính thể 'Cộng hòa đại nghị' (như Đức, Ý, Singapore) và 'Cộng hòa tổng thống' (như Mỹ) nằm ở yếu tố nào?",
+          "options": {
+            "A": "Cộng hòa tổng thống không có Tòa án.",
+            "B": "Cộng hòa đại nghị không có Hiến pháp thành văn.",
+            "C": "Cộng hòa đại nghị có Vua, còn Cộng hòa tổng thống không có Vua.",
+            "D": "Trong Cộng hòa đại nghị, Tổng thống thường do Nghị viện bầu và chủ yếu mang tính nghi lễ, quyền hành pháp thực tế thuộc về Thủ tướng và Chính phủ (chịu trách nhiệm trước Nghị viện); còn trong Cộng hòa tổng thống, Tổng thống trực tiếp nắm quyền hành pháp."
+          },
+          "answer": "D",
+          "explanation": "Cả hai đều là chính thể Cộng hòa (không có Vua). Điểm khác biệt lớn nhất là vai trò của Tổng thống và mối quan hệ giữa Hành pháp với Lập pháp (Nghị viện)."
+        },
+        {
+          "num": 18,
+          "meta": "Chương 5 – Khó",
+          "question": "Tiêu chí 'Tính toàn diện' và 'Tính đồng bộ' khi đánh giá mức độ hoàn thiện của một Hệ thống pháp luật có nghĩa là gì?",
+          "options": {
+            "A": "Toàn diện và đồng bộ chỉ áp dụng cho văn bản của UBND cấp xã.",
+            "B": "Toàn diện: chỉ cần có Luật Hình sự và Luật Dân sự; Đồng bộ: cấm sửa đổi luật trong 20 năm.",
+            "C": "Toàn diện: có đủ các ngành luật, chế định điều chỉnh mọi lĩnh vực quan trọng của đời sống (không bỏ sót lỗ hổng lớn); Đồng bộ: các quy định giữa các ngành luật, văn bản ăn khớp, không mâu thuẫn, chồng chéo nhau.",
+            "D": "Toàn diện: mỗi điều luật phải dài ít nhất 5 trang; Đồng bộ: mọi ngành luật đều dùng chung một mức phạt tiền."
+          },
+          "answer": "C",
+          "explanation": "4 tiêu chí đánh giá độ hoàn thiện của hệ thống pháp luật: Tính toàn diện, Tính đồng bộ, Tính phù hợp (với thực tiễn kinh tế – xã hội) và Trình độ kỹ thuật pháp lý."
+        },
+        {
+          "num": 19,
+          "meta": "Chương 2 – Vừa",
+          "question": "Hình thức 'trưng cầu ý dân' (Nhân dân trực tiếp bỏ phiếu quyết định một vấn đề trọng đại của đất nước) do cơ quan nào có thẩm quyền quyết định tổ chức?",
+          "options": {
+            "A": "Chính phủ.",
+            "B": "Hội đồng nhân dân cấp tỉnh.",
+            "C": "Tòa án nhân dân tối cao.",
+            "D": "Quốc hội."
+          },
+          "answer": "D",
+          "explanation": "Theo Điều 70 Hiến pháp 2013, Quốc hội có thẩm quyền quyết định trưng cầu ý dân."
+        },
+        {
+          "num": 20,
+          "meta": "Chương 2 – Khó",
+          "question": "Trong phiên tòa xét xử sơ thẩm một vụ án hình sự hoặc dân sự, thành phần Hội đồng xét xử có sự tham gia của 'Hội thẩm nhân dân' (những công dân không phải thẩm phán chuyên nghiệp). Khi nghị án và biểu quyết ra bản án, lá phiếu của Hội thẩm nhân dân có giá trị như thế nào so với Thẩm phán?",
+          "options": {
+            "A": "Chỉ được biểu quyết về phần bồi thường dân sự, không được biểu quyết về mức án tù.",
+            "B": "Chỉ có giá trị tham khảo, quyết định cuối cùng thuộc về Thẩm phán.",
+            "C": "Có giá trị gấp đôi Thẩm phán.",
+            "D": "Ngang quyền hoàn toàn với Thẩm phán; Hội đồng xét xử quyết định theo đa số."
+          },
+          "answer": "D",
+          "explanation": "Điều 103 Hiến pháp 2013: Việc xét xử sơ thẩm của TAND có Hội thẩm tham gia (trừ trường hợp xét xử theo thủ tục rút gọn). Khi xét xử, Thẩm phán và Hội thẩm độc lập, chỉ tuân theo pháp luật và NGANG QUYỀN nhau khi biểu quyết."
+        },
+        {
+          "num": 21,
+          "meta": "Chương 6 – Khó",
+          "question": "Tại sao Luật PCTN 2018 khuyến khích các doanh nghiệp khu vực ngoài nhà nước (công ty đại chúng, tổ chức tín dụng...) xây dựng 'Văn hóa kinh doanh lành mạnh, không tham nhũng' và quy tắc ứng xử nội bộ?",
+          "options": {
+            "A": "Chỉ để làm đẹp hồ sơ quảng cáo của doanh nghiệp.",
+            "B": "Vì doanh nghiệp tư nhân không chịu sự điều chỉnh của Bộ luật Hình sự.",
+            "C": "Vì tham nhũng trong khu vực tư nhân không chỉ gây thiệt hại cho cổ đông, khách hàng mà còn thường móc nối với khu vực công (đưa hối lộ để giành lợi thế cạnh tranh bất chính), làm suy yếu cả nền kinh tế.",
+            "D": "Vì Nhà nước muốn quốc hữu hóa toàn bộ doanh nghiệp tư nhân."
+          },
+          "answer": "C",
+          "explanation": "Điều 78–80 Luật PCTN 2018 quy định rõ trách nhiệm xây dựng văn hóa kinh doanh lành mạnh, không tham nhũng và cơ chế kiểm soát nội bộ trong doanh nghiệp, tổ chức khu vực ngoài nhà nước."
+        },
+        {
+          "num": 22,
+          "meta": "Chương 6 – Vừa",
+          "question": "Hành vi nào sau đây KHÔNG phải là một trong 07 tội phạm về tham nhũng trong Bộ luật Hình sự 2015?",
+          "options": {
+            "A": "Tội tham ô tài sản.",
+            "B": "Tội lạm dụng chức vụ, quyền hạn chiếm đoạt tài sản.",
+            "C": "Tội buôn lậu.",
+            "D": "Tội nhận hối lộ."
+          },
+          "answer": "C",
+          "explanation": "Tội buôn lậu thuộc nhóm tội phạm xâm phạm trật tự quản lý kinh tế, không thuộc nhóm 7 tội phạm về tham nhũng."
+        },
+        {
+          "num": 23,
+          "meta": "Chương 3 – Khó",
+          "question": "Một sinh viên nhận định: \"Mọi quy phạm pháp luật bắt buộc phải có bộ phận Chế tài thì mới là quy phạm pháp luật\". Nhận định này đúng hay sai và vì sao?",
+          "options": {
+            "A": "Đúng, nếu thiếu Chế tài thì điều luật đó chỉ là lời khuyên đạo đức.",
+            "B": "Đúng, vì Hiến pháp quy định mọi điều luật đều phải ghi mức phạt tiền hoặc phạt tù.",
+            "C": "Sai, vì chỉ có bộ phận Chế tài mới là bắt buộc, còn Giả định có thể bỏ qua.",
+            "D": "Sai, vì nhiều quy phạm (như quy phạm định nghĩa, quy phạm nguyên tắc, quy phạm trao quyền trong Hiến pháp) không có bộ phận Chế tài đi kèm trực tiếp nhưng vẫn có hiệu lực pháp lý bắt buộc chung."
+          },
+          "answer": "D",
+          "explanation": "Các quy phạm nguyên tắc, định nghĩa hoặc trao quyền (như 'Công dân có quyền học tập') không có chế tài trực tiếp trong cùng điều luật, nhưng chúng vẫn là QPPL đầy đủ hiệu lực vì chế tài bảo vệ chúng nằm trong hệ thống các văn bản luật chuyên ngành khác."
+        },
+        {
+          "num": 24,
+          "meta": "Chương 7 – Vừa",
+          "question": "Việc xây dựng Nhà nước pháp quyền XHCN của Nhân dân, do Nhân dân, vì Nhân dân, mở rộng dân chủ ở cơ sở theo phương châm 'Dân biết, dân bàn, dân làm, dân kiểm tra, dân giám sát, dân thụ hưởng' thuộc phương diện bảo đảm nào?",
+          "options": {
+            "A": "Bảo đảm về Chính trị.",
+            "B": "Bảo đảm về Thương mại quốc tế.",
+            "C": "Bảo đảm về Kỹ thuật công nghệ.",
+            "D": "Bảo đảm về Kinh tế."
+          },
+          "answer": "A",
+          "explanation": "Thể chế chính trị dân chủ, bộ máy nhà nước trong sạch phục vụ nhân dân và cơ chế giám sát của nhân dân chính là Bảo đảm về chính trị."
+        },
+        {
+          "num": 25,
+          "meta": "Chương 2 – Khó",
+          "question": "Thủ tướng Chính phủ có thẩm quyền nào sau đây đối với các Bộ trưởng và Chủ tịch UBND cấp tỉnh?",
+          "options": {
+            "A": "Tuyên án phạt tù đối với Bộ trưởng nếu vi phạm pháp luật.",
+            "B": "Tự mình quyết định bổ nhiệm, miễn nhiệm Bộ trưởng mà không cần thông qua Quốc hội.",
+            "C": "Trình Quốc hội phê chuẩn đề nghị bổ nhiệm, miễn nhiệm, cách chức Bộ trưởng; phê chuẩn kết quả bầu, miễn nhiệm và quyết định điều động, cách chức Chủ tịch, Phó Chủ tịch UBND cấp tỉnh.",
+            "D": "Tự mình bầu ra Chủ tịch UBND cấp tỉnh mà không cần HĐND cấp tỉnh."
+          },
+          "answer": "C",
+          "explanation": "Theo Điều 98 Hiến pháp 2013, Thủ tướng KHÔNG tự bổ nhiệm Bộ trưởng mà trình Quốc hội phê chuẩn (sau đó Chủ tịch nước ra quyết định bổ nhiệm). Đối với Chủ tịch UBND cấp tỉnh (do HĐND tỉnh bầu), Thủ tướng phê chuẩn kết quả bầu và có quyền điều động, cách chức."
+        },
+        {
+          "num": 26,
+          "meta": "Chương 5 – Vừa",
+          "question": "Chị Mai chụp ảnh chân dung đăng lên Facebook cá nhân. Một thẩm mỹ viện tự ý lấy ảnh của chị Mai ghép vào bài quảng cáo dịch vụ làm đẹp mà không xin phép. Thẩm mỹ viện này đã xâm phạm trực tiếp nhóm quan hệ nào trong Luật Dân sự?",
+          "options": {
+            "A": "Quan hệ thừa kế theo di chúc.",
+            "B": "Quan hệ nghĩa vụ quân sự.",
+            "C": "Quan hệ quản lý hành chính nhà nước.",
+            "D": "Quan hệ nhân thân (cụ thể là quyền của cá nhân đối với hình ảnh tại Điều 32 Bộ luật Dân sự 2015)."
+          },
+          "answer": "D",
+          "explanation": "Điều 32 Bộ luật Dân sự 2015 quy định cá nhân có quyền đối với hình ảnh của mình; việc sử dụng hình ảnh của cá nhân vì mục đích thương mại bắt buộc phải được người đó đồng ý và trả thù lao (trừ thỏa thuận khác)."
+        },
+        {
+          "num": 27,
+          "meta": "Chương 7 – Vừa",
+          "question": "Một đứa trẻ sinh ra trên lãnh thổ Việt Nam, có cả cha và mẹ đều là công dân Việt Nam thì đương nhiên có quốc tịch Việt Nam. Nguyên tắc xác định quốc tịch này dựa trên yếu tố nào?",
+          "options": {
+            "A": "Nguyên tắc nơi sinh thuần túy (chỉ cần sinh ra trên lãnh thổ bất kể cha mẹ là ai).",
+            "B": "Nguyên tắc huyết thống (theo quốc tịch của cha, mẹ).",
+            "C": "Nguyên tắc cư trú trên 5 năm.",
+            "D": "Nguyên tắc xin nhập quốc tịch sau khi đủ 18 tuổi."
+          },
+          "answer": "B",
+          "explanation": "Luật Quốc tịch Việt Nam chủ yếu áp dụng nguyên tắc huyết thống (cha mẹ là công dân VN → con có quốc tịch VN), kết hợp bổ trợ nguyên tắc nơi sinh trong một số trường hợp đặc biệt (trẻ sơ sinh bị bỏ rơi trên lãnh thổ VN không rõ cha mẹ...)."
+        },
+        {
+          "num": 28,
+          "meta": "Chương 7 – Vừa",
+          "question": "Điều 15 Hiến pháp 2013 xác lập nguyên tắc về mối quan hệ giữa Quyền công dân và Nghĩa vụ công dân như thế nào?",
+          "options": {
+            "A": "Quyền công dân không tách rời nghĩa vụ công dân; mọi người có nghĩa vụ tôn trọng quyền của người khác; công dân có trách nhiệm thực hiện nghĩa vụ đối với Nhà nước và xã hội.",
+            "B": "Chỉ người đủ 30 tuổi mới phải thực hiện nghĩa vụ công dân.",
+            "C": "Công dân chỉ có quyền hưởng lợi mà không cần thực hiện bất kỳ nghĩa vụ nào.",
+            "D": "Quyền công dân và nghĩa vụ công dân hoàn toàn độc lập, tách rời nhau."
+          },
+          "answer": "A",
+          "explanation": "Nguyên tắc thống nhất giữa quyền và nghĩa vụ (Điều 15): Không có quyền nào tách rời nghĩa vụ, và không có nghĩa vụ nào không gắn với quyền lợi chính đáng."
+        },
+        {
+          "num": 29,
+          "meta": "Chương 4 – Khó",
+          "question": "Quá trình Áp dụng pháp luật của cơ quan nhà nước có thẩm quyền diễn ra theo trình tự 4 giai đoạn logic nào sau đây?",
+          "options": {
+            "A": "(1) Chọn điều luật trước → (2) Tìm người vi phạm → (3) Tổ chức thực hiện → (4) Ban hành quyết định.",
+            "B": "(1) Phân tích, đánh giá tình tiết thực tế của vụ việc → (2) Lựa chọn QPPL phù hợp và phân tích nội dung QPPL → (3) Ban hành văn bản áp dụng pháp luật → (4) Tổ chức thực hiện văn bản áp dụng pháp luật.",
+            "C": "(1) Ban hành văn bản áp dụng pháp luật → (2) Điều tra tình tiết vụ việc → (3) Chọn điều luật → (4) Lưu trữ hồ sơ.",
+            "D": "(1) Tổ chức cưỡng chế → (2) Phân tích vụ việc → (3) Chọn điều luật → (4) Ban hành quyết định."
+          },
+          "answer": "B",
+          "explanation": "4 bước chuẩn của quy trình Áp dụng pháp luật: Làm rõ sự thật khách quan (sự kiện) → Chọn đúng luật điều chỉnh → Ra quyết định (văn bản áp dụng PL) → Tổ chức thi hành quyết định đó."
+        },
+        {
+          "num": 30,
+          "meta": "Chương 7 – Vừa",
+          "question": "Theo Điều 25 Hiến pháp 2013, công dân có quyền tự do ngôn luận, tự do báo chí, tiếp cận thông tin, hội họp, lập hội, biểu tình. Việc thực hiện các quyền này được quy định như thế nào?",
+          "options": {
+            "A": "Công dân được thực hiện hoàn toàn tự phát, không cần tuân theo bất kỳ quy định pháp luật nào.",
+            "B": "Chỉ có nhà báo mới có quyền tự do ngôn luận và tiếp cận thông tin.",
+            "C": "Việc thực hiện các quyền này do PHÁP LUẬT QUY ĐỊNH (phải tuân theo trình tự, thủ tục và giới hạn hợp pháp của các đạo luật chuyên ngành như Luật Báo chí, Luật Tiếp cận thông tin...).",
+            "D": "Công dân hoàn toàn không có quyền lập hội."
+          },
+          "answer": "C",
+          "explanation": "Điều 25 Hiến pháp 2013: 'Công dân có quyền tự do ngôn luận, tự do báo chí, tiếp cận thông tin, hội họp, lập hội, biểu tình. Việc thực hiện các quyền này do pháp luật quy định.'"
+        },
+        {
+          "num": 31,
+          "meta": "Chương 1 – Khó",
+          "question": "Bộ luật Hammurabi (Lưỡng Hà cổ đại) quy định: \"Nếu một người làm mù mắt con của người quý tộc thì bị làm mù mắt; nhưng nếu làm mù mắt nô lệ của người khác thì chỉ phải bồi thường tiền\". Quy định này phản ánh đặc trưng nổi bật nào của kiểu Pháp luật chủ nô?",
+          "options": {
+            "A": "Bảo vệ quyền tự do hợp đồng tư sản.",
+            "B": "Phản ánh tính nhân đạo của pháp luật XHCN.",
+            "C": "Công khai thừa nhận và bảo vệ sự bất bình đẳng giai cấp, coi nô lệ là tài sản chứ không phải chủ thể bình đẳng, đồng thời áp dụng nguyên tắc trừng phạt tàn khốc (đồng thái phục thù).",
+            "D": "Tính bình đẳng tuyệt đối trước pháp luật."
+          },
+          "answer": "C",
+          "explanation": "Pháp luật chủ nô công khai hợp pháp hóa quyền sở hữu của chủ nô đối với nô lệ, quy định rõ đặc quyền của giai cấp thống trị và áp dụng các hình phạt dã man, mang dấu ấn 'mắt đền mắt, răng đền răng'."
+        },
+        {
+          "num": 32,
+          "meta": "Chương 3 – Khó",
+          "question": "Nhà nước có thể trở thành một bên CHỦ THỂ trực tiếp trong Quan hệ pháp luật hay không?",
+          "options": {
+            "A": "Chỉ có cơ quan hành chính mới là chủ thể, còn Nhà nước thì không.",
+            "B": "Có, Nhà nước là chủ thể ĐẶC BIỆT của QHPL (ví dụ: quan hệ pháp luật hình sự giữa Nhà nước và người phạm tội, quan hệ phát hành trái phiếu Chính phủ, quan hệ sở hữu tài sản công, quan hệ công pháp quốc tế).",
+            "C": "Không, Nhà nước chỉ là người đứng ngoài đặt ra luật chứ không bao giờ tham gia QHPL.",
+            "D": "Nhà nước chỉ tham gia QHPL với các quốc gia khác, không tham gia QHPL trong nước."
+          },
+          "answer": "B",
+          "explanation": "Chủ thể QHPL gồm 3 nhóm: Cá nhân (công dân, người nước ngoài, người không quốc tịch), Tổ chức (pháp nhân và tổ chức không có tư cách pháp nhân) và Chủ thể đặc biệt là NHÀ NƯỚC."
+        },
+        {
+          "num": 33,
+          "meta": "Chương 6 – Vừa",
+          "question": "Theo Luật Phòng, chống tham nhũng 2018, các cơ quan, tổ chức, đơn vị bắt buộc phải thực hiện thanh toán qua tài khoản (không dùng tiền mặt) đối với khoản chi nào sau đây?",
+          "options": {
+            "A": "Chỉ áp dụng đối với việc mua bán trà đá vỉa hè.",
+            "B": "Cấm cơ quan nhà nước mở tài khoản ngân hàng.",
+            "C": "Chỉ áp dụng đối với doanh nghiệp nước ngoài.",
+            "D": "Các khoản thu, chi có giá trị lớn tại địa bàn đáp ứng điều kiện về cơ sở hạ tầng thanh toán không dùng tiền mặt và các khoản chi lương, thưởng, chi khác có tính chất thường xuyên cho cán bộ, công chức."
+          },
+          "answer": "D",
+          "explanation": "Điều 29 Luật PCTN 2018 quy định bắt buộc thực hiện thanh toán không dùng tiền mặt đối với các khoản thu chi lớn và chi lương, thưởng thường xuyên trong cơ quan nhà nước nhằm minh bạch dòng tiền."
+        },
+        {
+          "num": 34,
+          "meta": "Chương 1 – Vừa",
+          "question": "Tại Vương quốc Anh hiện nay, Nhà vua (hoặc Nữ hoàng) là nguyên thủ quốc gia theo chế độ cha truyền con nối nhưng hầu như không nắm thực quyền điều hành; quyền lập pháp thuộc về Nghị viện và quyền hành pháp thuộc về Chính phủ do Thủ tướng đứng đầu. Hình thức chính thể của Vương quốc Anh là gì?",
+          "options": {
+            "A": "Quân chủ tuyệt đối (chuyên chế).",
+            "B": "Cộng hòa đại nghị.",
+            "C": "Cộng hòa tổng thống.",
+            "D": "Quân chủ hạn chế (quân chủ lập hiến / đại nghị)."
+          },
+          "answer": "D",
+          "explanation": "Quân chủ lập hiến (hạn chế) là hình thức chính thể trong đó nguyên thủ quốc gia là Vua/Nữ hoàng theo nguyên tắc thế tập nhưng quyền lực bị giới hạn bởi Hiến pháp và Nghị viện (Anh, Nhật Bản, Thái Lan, Thụy Điển...)."
+        },
+        {
+          "num": 35,
+          "meta": "Chương 6 – Vừa",
+          "question": "Bộ luật Hình sự năm 2015 (sửa đổi, bổ sung 2017) quy định bao nhiêu Tội phạm về tham nhũng?",
+          "options": {
+            "A": "07 tội phạm về tham nhũng.",
+            "B": "03 tội phạm về tham nhũng.",
+            "C": "12 tội phạm về tham nhũng.",
+            "D": "15 tội phạm về tham nhũng."
+          },
+          "answer": "A",
+          "explanation": "Mục 1 Chương XXIII Bộ luật Hình sự 2015 quy định đúng 07 tội phạm về tham nhũng (từ Điều 353 đến Điều 359): Tham ô tài sản; Nhận hối lộ; Lạm dụng chức vụ, quyền hạn chiếm đoạt tài sản; Lợi dụng chức vụ, quyền hạn trong khi thi hành công vụ; Lạm quyền trong khi thi hành công vụ; Lợi dụng chức vụ, quyền hạn gây ảnh hưởng đối với người khác để trục lợi; Giả mạo trong công tác."
+        },
+        {
+          "num": 36,
+          "meta": "Chương 2 – Khó",
+          "question": "Nếu một cơ quan hành chính từ chối tiếp nhận đơn yêu cầu của người dân tộc thiểu số chỉ vì họ nói tiếng phổ thông chưa sõi và không bố trí phiên dịch theo quy định, cơ quan này đã vi phạm trực tiếp nguyên tắc nào?",
+          "options": {
+            "A": "Nguyên tắc bầu cử phổ thông.",
+            "B": "Nguyên tắc bình đẳng, đoàn kết giữa các dân tộc (và quyền dùng tiếng nói, chữ viết của dân tộc mình theo Hiến pháp).",
+            "C": "Nguyên tắc tam quyền phân lập.",
+            "D": "Nguyên tắc độc lập kiểm toán."
+          },
+          "answer": "B",
+          "explanation": "Điều 5 Hiến pháp 2013 khẳng định các dân tộc có quyền dùng tiếng nói, chữ viết, giữ gìn bản sắc dân tộc và nghiêm cấm mọi hành vi kỳ thị, chia rẽ dân tộc."
+        },
+        {
+          "num": 37,
+          "meta": "Chương 1 – Khó",
+          "question": "Một doanh nghiệp bị xử phạt vi phạm hành chính về hành vi trốn thuế. Sau đó, doanh nghiệp này nộp đủ tiền phạt và tiền truy thu thuế, đồng thời vẫn tiếp tục hoạt động kinh doanh đúng pháp luật. Điều này cho thấy chức năng nào của Pháp luật đã phát huy tác dụng?",
+          "options": {
+            "A": "Chỉ có chức năng triệt tiêu doanh nghiệp.",
+            "B": "Chỉ có chức năng lập hiến.",
+            "C": "Không thể hiện chức năng nào của pháp luật.",
+            "D": "Chức năng bảo vệ (xử lý vi phạm) kết hợp chức năng giáo dục và điều chỉnh quan hệ xã hội."
+          },
+          "answer": "D",
+          "explanation": "Pháp luật có 3 chức năng cơ bản: (1) Chức năng điều chỉnh các quan hệ xã hội; (2) Chức năng bảo vệ các quan hệ xã hội (xử lý hành vi xâm hại); (3) Chức năng giáo dục (nâng cao ý thức tuân thủ pháp luật)."
+        },
+        {
+          "num": 38,
+          "meta": "Chương 3 – Khó",
+          "question": "Xác định loại Giả định trong quy phạm sau: \"Khi vợ hoặc chồng yêu cầu ly hôn mà hòa giải tại Tòa án không thành thì Tòa án giải quyết cho ly hôn nếu có căn cứ về việc vợ, chồng có hành vi bạo lực gia đình làm cho hôn nhân lâm vào tình trạng trầm trọng\".",
+          "options": {
+            "A": "Không có bộ phận Giả định.",
+            "B": "Giả định giản đơn (vì chỉ nêu một điều kiện duy nhất).",
+            "C": "Giả định tuyệt đối không có điều kiện.",
+            "D": "Giả định phức tạp (vì nêu nhiều điều kiện, hoàn cảnh có mối liên hệ chặt chẽ với nhau)."
+          },
+          "answer": "D",
+          "explanation": "Giả định phức tạp nêu nhiều điều kiện/hoàn cảnh cùng tồn tại mới làm phát sinh tác động của QPPL: (1) có yêu cầu ly hôn, (2) hòa giải không thành, (3) có căn cứ bạo lực gia đình làm hôn nhân trầm trọng."
+        },
+        {
+          "num": 39,
+          "meta": "Chương 3 – Vừa",
+          "question": "Tổng Kiểm toán nhà nước có thẩm quyền ban hành loại văn bản quy phạm pháp luật nào?",
+          "options": {
+            "A": "Thông tư.",
+            "B": "Quyết định.",
+            "C": "Nghị quyết.",
+            "D": "Nghị định."
+          },
+          "answer": "B",
+          "explanation": "Theo Luật Ban hành VBQPPL, Tổng Kiểm toán nhà nước ban hành Quyết định (quy định chuẩn mực kiểm toán nhà nước, quy trình kiểm toán...)."
+        },
+        {
+          "num": 40,
+          "meta": "Chương 3 – Vừa",
+          "question": "Theo Luật Ban hành VBQPPL, thời điểm có hiệu lực của một văn bản quy phạm pháp luật do cơ quan nhà nước ở TRUNG ƯƠNG ban hành (theo trình tự thông thường, không rút gọn) được quy định như thế nào?",
+          "options": {
+            "A": "Phải đợi đúng 01 năm mới được có hiệu lực.",
+            "B": "Không sớm hơn 07 ngày kể từ ngày ký ban hành.",
+            "C": "Có hiệu lực ngay lập tức trong ngày ký ban hành.",
+            "D": "Không sớm hơn 45 ngày kể từ ngày thông qua hoặc ký ban hành."
+          },
+          "answer": "D",
+          "explanation": "Mốc thời gian hay ra thi trắc nghiệm: Văn bản Trung ương không sớm hơn 45 ngày; cấp tỉnh không sớm hơn 10 ngày; cấp huyện và cấp xã không sớm hơn 07 ngày (trừ trường hợp ban hành theo trình tự, thủ tục rút gọn thì có thể có hiệu lực kể từ ngày thông qua/ký ban hành)."
+        },
+        {
+          "num": 41,
+          "meta": "Chương 4 – Vừa",
+          "question": "Một công dân đủ 18 tuổi đi bỏ phiếu bầu cử đại biểu Quốc hội. Trong khi đó, một nam công dân đủ 19 tuổi nhận lệnh gọi và lên đường thực hiện nghĩa vụ quân sự. Hai hành vi này lần lượt thuộc hình thức thực hiện pháp luật nào?",
+          "options": {
+            "A": "Cả hai đều là Áp dụng pháp luật.",
+            "B": "Cả hai đều là Sử dụng pháp luật.",
+            "C": "Đi bầu cử là Sử dụng pháp luật; Đi nghĩa vụ quân sự là Thi hành pháp luật.",
+            "D": "Đi bầu cử là Thi hành pháp luật; Đi nghĩa vụ quân sự là Tuân thủ pháp luật."
+          },
+          "answer": "C",
+          "explanation": "Bầu cử là QUYỀN của công dân (Sử dụng pháp luật); còn thực hiện nghĩa vụ quân sự khi có lệnh gọi là NGHĨA VỤ bắt buộc phải làm bằng hành động tích cực (Thi hành pháp luật)."
+        },
+        {
+          "num": 42,
+          "meta": "Chương 4 – Vừa",
+          "question": "Anh T trộm cắp chiếc xe máy trị giá 40 triệu đồng của chị H. Trong cấu thành vi phạm pháp luật của vụ việc này, 'Khách thể' bị xâm hại là gì?",
+          "options": {
+            "A": "Chiếc xe máy trị giá 40 triệu đồng.",
+            "B": "Hành vi lén lút dắt xe máy của anh T.",
+            "C": "Chị H.",
+            "D": "Quyền sở hữu tài sản của công dân (được pháp luật bảo vệ)."
+          },
+          "answer": "D",
+          "explanation": "Rất nhiều sinh viên nhầm 'Khách thể' với 'Đối tượng tác động'! Chiếc xe máy là đối tượng vật chất bị tác động; còn KHÁCH THỂ của VPPL luôn là 'Quan hệ xã hội được pháp luật bảo vệ bị xâm hại' (ở đây là quyền sở hữu tài sản)."
+        },
+        {
+          "num": 43,
+          "meta": "Chương 7 – Khó",
+          "question": "Vì sao nếu chỉ tập trung 'Bảo đảm về Pháp lý' (ban hành luật rất hay) mà xem nhẹ 'Bảo đảm về Tư tưởng – văn hóa' thì việc thực hiện quyền con người vẫn gặp nhiều trở ngại trong thực tế?",
+          "options": {
+            "A": "Không có trở ngại nào, chỉ cần có luật là đủ.",
+            "B": "Vì nếu người dân thiếu hiểu biết pháp luật (không biết mình có quyền gì để tự bảo vệ) và một bộ phận cán bộ thiếu văn hóa tôn trọng nhân dân (tâm lý cửa quyền) thì các quy định tiến bộ trong luật khó đi vào đời sống.",
+            "C": "Vì văn bản luật không có giá trị pháp lý nếu thiếu bài hát tuyên truyền.",
+            "D": "Vì pháp luật chỉ có hiệu lực ở các thành phố có bảo tàng văn hóa."
+          },
+          "answer": "B",
+          "explanation": "4 phương diện bảo đảm luôn tác động tương hỗ: thiếu hiểu biết và văn hóa tôn trọng quyền con người thì luật tốt đến đâu cũng dễ bị vi phạm hoặc bị bỏ quên trên giấy."
+        },
+        {
+          "num": 44,
+          "meta": "Chương 7 – Khó",
+          "question": "Câu hỏi bẫy kinh điển (Điều 14.2 Hiến pháp 2013): Trước tình hình tai nạn giao thông phức tạp, một Bộ ban hành Thông tư (hoặc Chính phủ ban hành Nghị định) quy định 'cấm công dân dưới 25 tuổi được phép đăng ký sở hữu xe mô tô trên 150cc' mà trong Luật do Quốc hội ban hành KHÔNG có quy định hạn chế này. Quy định hạn chế quyền sở hữu trong Thông tư/Nghị định đó có hợp hiến không?",
+          "options": {
+            "A": "Hợp hiến, vì Chính phủ và các Bộ có toàn quyền hạn chế quyền công dân để giữ trật tự.",
+            "B": "Không hợp hiến (trái Hiến pháp), vì theo khoản 2 Điều 14 Hiến pháp 2013, quyền con người, quyền công dân CHỈ CÓ THỂ BỊ HẠN CHẾ THEO QUY ĐỊNH CỦA LUẬT (do Quốc hội ban hành), không được hạn chế bằng văn bản dưới luật như Nghị định hay Thông tư.",
+            "C": "Hợp hiến, nếu có lý do an toàn giao thông là đủ không cần Luật quy định.",
+            "D": "Hợp hiến, nếu được UBND tỉnh đồng ý."
+          },
+          "answer": "B",
+          "explanation": "Khoản 2 Điều 14 Hiến pháp 2013 là nguyên tắc 'vàng' rất hay ra thi: Quyền con người, quyền công dân CHỈ có thể bị hạn chế theo quy định của LUẬT trong trường hợp cần thiết vì 5 lý do luật định."
+        },
+        {
+          "num": 45,
+          "meta": "Chương 3 – Khó",
+          "question": "Xét quy phạm: \"Phạt tiền từ 300.000 đồng đến 400.000 đồng đối với người điều khiển xe đạp, xe đạp máy đi vào đường cao tốc\". Nhận xét nào sau đây về trật tự cấu trúc của quy phạm này là CHÍNH XÁC?",
+          "options": {
+            "A": "Bộ phận Chế tài được đặt lên đầu câu, bộ phận Giả định đặt ở phía sau và bộ phận Quy định bị ẩn.",
+            "B": "Quy phạm này chỉ có bộ phận Quy định và Chế tài, không có Giả định.",
+            "C": "Quy phạm này bị sai kỹ thuật lập pháp nên không có hiệu lực.",
+            "D": "Bộ phận Giả định đặt lên đầu câu và bộ phận Chế tài đặt ở cuối câu."
+          },
+          "answer": "A",
+          "explanation": "\"Phạt tiền từ 300.000 đồng đến 400.000 đồng\" là Chế tài (đặt đầu câu); \"đối với người điều khiển xe đạp... đi vào đường cao tốc\" là Giả định (đặt sau); Quy định (cấm xe đạp đi vào cao tốc) bị ẩn."
+        },
+        {
+          "num": 46,
+          "meta": "Chương 4 – Khó",
+          "question": "Anh K (15 tuổi) thực hiện hành vi trộm cắp tài sản trị giá 3 triệu đồng (thuộc khoản 1 Điều 173 BLHS – tội phạm ít nghiêm trọng, mức phạt cao nhất 3 năm tù). Hỏi anh K có phải chịu Trách nhiệm hình sự không?",
+          "options": {
+            "A": "Không, vì người từ đủ 14 tuổi đến dưới 16 tuổi CHỈ chịu trách nhiệm hình sự về tội phạm rất nghiêm trọng và đặc biệt nghiêm trọng thuộc danh mục luật định (Điều 12 BLHS); hành vi của anh K chỉ bị xử lý hành chính/biện pháp giáo dục.",
+            "B": "Có, vì giá trị tài sản trên 2 triệu đồng.",
+            "C": "Không, và cũng không bị xử lý hành chính vì chưa đủ 18 tuổi.",
+            "D": "Có, vì từ đủ 14 tuổi phải chịu trách nhiệm hình sự về mọi tội phạm."
+          },
+          "answer": "A",
+          "explanation": "Điều 12 Bộ luật Hình sự 2015: Đủ 16 tuổi chịu TNHS về mọi tội phạm; Đủ 14 đến dưới 16 tuổi CHỈ chịu TNHS về tội rất nghiêm trọng, đặc biệt nghiêm trọng thuộc danh mục điều luật quy định. Trộm cắp 3 triệu là tội ít nghiêm trọng nên người 15 tuổi không chịu TNHS."
+        },
+        {
+          "num": 47,
+          "meta": "Chương 2 – Vừa",
+          "question": "Ai là người có thẩm quyền bầu, miễn nhiệm, bãi nhiệm Chánh án Tòa án nhân dân tối cao và Viện trưởng Viện kiểm sát nhân dân tối cao?",
+          "options": {
+            "A": "Chủ tịch nước.",
+            "B": "Thủ tướng Chính phủ.",
+            "C": "Ủy ban Thường vụ Quốc hội.",
+            "D": "Quốc hội (theo đề nghị của Chủ tịch nước)."
+          },
+          "answer": "D",
+          "explanation": "Theo Điều 70 Hiến pháp 2013, Quốc hội bầu, miễn nhiệm, bãi nhiệm Chánh án TAND tối cao và Viện trưởng VKSND tối cao theo đề nghị của Chủ tịch nước."
+        },
+        {
+          "num": 48,
+          "meta": "Chương 4 – Khó",
+          "question": "Trường hợp nào sau đây KHÔNG cần đến hoạt động 'Áp dụng pháp luật' của cơ quan nhà nước có thẩm quyền?",
+          "options": {
+            "A": "Các bên có tranh chấp về quyền và nghĩa vụ trong hợp đồng dân sự mà không tự giải quyết được, phải yêu cầu Tòa án phân xử.",
+            "B": "Quyền và nghĩa vụ của chủ thể không thể mặc nhiên phát sinh nếu thiếu sự can thiệp, công nhận của Nhà nước (như đăng ký kết hôn, cấp giấy phép lái xe).",
+            "C": "Cần truy cứu trách nhiệm pháp lý đối với người thực hiện hành vi vi phạm pháp luật.",
+            "D": "Anh A và chị B tự nguyện thỏa thuận mua bán một chiếc điện thoại cũ trị giá 5 triệu đồng và đã giao hàng, trả tiền xong xuôi không có tranh chấp."
+          },
+          "answer": "D",
+          "explanation": "Áp dụng pháp luật chỉ cần thiết trong 4 trường hợp: (1) Có VPPL cần xử lý; (2) Có tranh chấp không tự giải quyết được; (3) Cần sự can thiệp của Nhà nước để quyền/nghĩa vụ phát sinh, thay đổi, chấm dứt; (4) Nhà nước kiểm tra, giám sát, xác nhận sự kiện pháp lý. Giao dịch mua bán thông thường tự nguyện, không tranh chấp không cần Áp dụng pháp luật."
+        },
+        {
+          "num": 49,
+          "meta": "Chương 7 – Khó",
+          "question": "Chị Lan nghi ngờ chồng ngoại tình nên đã lén cài phần mềm gián điệp vào điện thoại của chồng để đọc trộm toàn bộ tin nhắn Zalo, email và nghe lén cuộc gọi của chồng rồi đăng tải công khai lên mạng xã hội. Hành vi này của chị Lan đã xâm phạm quyền con người nào tại Điều 21 Hiến pháp 2013?",
+          "options": {
+            "A": "Chỉ xâm phạm quyền tự do đi lại.",
+            "B": "Chỉ xâm phạm quyền sở hữu tài sản.",
+            "C": "Quyền bất khả xâm phạm về đời sống riêng tư, bí mật cá nhân và quyền bí mật thư tín, điện thoại, điện tín (Điều 21 Hiến pháp 2013).",
+            "D": "Không xâm phạm quyền gì vì hai người là vợ chồng hợp pháp."
+          },
+          "answer": "C",
+          "explanation": "Điều 21 Hiến pháp 2013 bảo vệ quyền bất khả xâm phạm về đời sống riêng tư, bí mật cá nhân và bí mật thư tín, điện thoại cho MỌI NGƯỜI (kể cả trong quan hệ vợ chồng, không ai được phép đọc trộm thư tín, nghe lén điện thoại trái pháp luật)."
+        },
+        {
+          "num": 50,
+          "meta": "Chương 5 – Vừa",
+          "question": "Một người đang ở trong tình trạng say rượu (do tự mình uống rượu bia) rồi dùng dao đâm người khác gây thương tích nặng. Theo Điều 13 Bộ luật Hình sự 2015, người này có được miễn trách nhiệm hình sự vì 'say rượu mất kiểm soát' không?",
+          "options": {
+            "A": "Không, người phạm tội trong tình trạng mất khả năng nhận thức hoặc điều khiển hành vi do dùng rượu, bia hoặc chất kích thích mạnh khác VẪN PHẢI chịu trách nhiệm hình sự bình thường.",
+            "B": "Có, được miễn hoàn toàn trách nhiệm hình sự như người bị bệnh tâm thần.",
+            "C": "Chỉ phải chịu trách nhiệm hành chính.",
+            "D": "Chỉ phải bồi thường tiền thuốc men chứ không bị đi tù."
+          },
+          "answer": "A",
+          "explanation": "Điều 13 BLHS 2015 quy định rõ: Phạm tội trong tình trạng say do dùng rượu, bia hoặc chất kích thích mạnh khác KHÔNG phải tình tiết loại trừ TNHS (người phạm tội vẫn chịu TNHS đầy đủ)."
+        },
+        {
+          "num": 51,
+          "meta": "Chương 1 – Vừa",
+          "question": "Bộ luật Hồng Đức (Quốc triều hình luật thời Lê Sơ) và Bộ luật Gia Long (Hoàng Việt luật lệ thời Nguyễn) thuộc kiểu pháp luật nào trong lịch sử?",
+          "options": {
+            "A": "Pháp luật xã hội chủ nghĩa.",
+            "B": "Pháp luật phong kiến.",
+            "C": "Pháp luật chủ nô.",
+            "D": "Pháp luật tư sản."
+          },
+          "answer": "B",
+          "explanation": "Bộ luật Hồng Đức (thế kỷ XV) và Bộ luật Gia Long (thế kỷ XIX) là hai bộ luật tiêu biểu của kiểu Pháp luật phong kiến tại Việt Nam."
+        },
+        {
+          "num": 52,
+          "meta": "Chương 1 – Vừa",
+          "question": "Khi một tàu nước ngoài xâm phạm trái phép vùng biển thuộc chủ quyền Việt Nam, lực lượng Cảnh sát biển Việt Nam có quyền kiểm tra, xua đuổi hoặc xử lý theo pháp luật Việt Nam. Hành động này thể hiện đặc trưng nào của Nhà nước?",
+          "options": {
+            "A": "Nhà nước thu thuế bắt buộc.",
+            "B": "Tính giai cấp của Nhà nước.",
+            "C": "Nhà nước có chủ quyền quốc gia.",
+            "D": "Nhà nước phân chia dân cư theo huyết thống."
+          },
+          "answer": "C",
+          "explanation": "Chủ quyền quốc gia thể hiện quyền tối cao của Nhà nước trong phạm vi lãnh thổ (đối nội) và quyền độc lập, tự quyết, không bị can thiệp từ bên ngoài (đối ngoại)."
+        },
+        {
+          "num": 53,
+          "meta": "Chương 5 – Khó",
+          "question": "Bài tập Thừa kế theo pháp luật: Ông An và bà Bình có 2 người con chung là C (25 tuổi) và D (22 tuổi). Cha mẹ đẻ của ông An đều đã mất từ lâu. Tài sản chung của vợ chồng ông An – bà Bình là 2,4 tỷ đồng. Ông An qua đời đột ngột KHÔNG để lại di chúc. Hỏi mỗi người thừa kế theo pháp luật được nhận bao nhiêu tiền từ di sản của ông An?",
+          "options": {
+            "A": "Chia 1,2 tỷ đồng cho 2 người con C và D → mỗi người 600 triệu đồng, bà Bình không được hưởng.",
+            "B": "Di sản của ông An là 1,2 tỷ đồng (một nửa tài sản chung); chia đều cho hàng thừa kế thứ nhất gồm 3 người (bà Bình, C, D) → mỗi người nhận 400 triệu đồng.",
+            "C": "Chia toàn bộ 2,4 tỷ đồng cho 3 người → mỗi người nhận 800 triệu đồng.",
+            "D": "Toàn bộ 1,2 tỷ đồng thuộc về bà Bình, hai con không được hưởng."
+          },
+          "answer": "B",
+          "explanation": "Cách tính chuẩn Luật Dân sự: (1) Tách tài sản chung vợ chồng: 2,4 tỷ / 2 = 1,2 tỷ là di sản của ông An; (2) Xác định Hàng thừa kế thứ nhất (Điều 651 BLDS): vợ (bà Bình), cha mẹ đẻ (đã mất), các con (C, D) = 3 suất; (3) Mỗi suất = 1,2 tỷ / 3 = 400 triệu đồng."
+        },
+        {
+          "num": 54,
+          "meta": "Chương 6 – Khó",
+          "question": "Một công chức tiếp nhận hồ sơ đất đai cố tình giữ hồ sơ hợp lệ của anh M lại suốt 2 tháng không giải quyết, viện đủ lý do vặn vẹo để gợi ý anh M phải 'bồi dưỡng' 5 triệu đồng mới trả kết quả đúng hạn. Đây là hành vi tham nhũng nào theo Luật PCTN 2018?",
+          "options": {
+            "A": "Tham ô tài sản.",
+            "B": "Nhũng nhiễu vì vụ lợi (điểm h khoản 1 Điều 2 Luật PCTN 2018).",
+            "C": "Sử dụng trái phép tài sản công.",
+            "D": "Giả mạo trong công tác."
+          },
+          "answer": "B",
+          "explanation": "Nhũng nhiễu là hành vi cửa quyền, hách dịch, đòi hỏi, gây khó khăn, phiền hà của người có chức vụ, quyền hạn trong khi thực hiện nhiệm vụ, công vụ nhằm mục đích vụ lợi."
+        },
+        {
+          "num": 55,
+          "meta": "Chương 3 – Vừa",
+          "question": "Trong câu: \"Khi giao dịch dân sự vô hiệu thì các bên khôi phục lại tình trạng ban đầu, hoàn trả cho nhau những gì đã nhận; nếu không thể hoàn trả được bằng hiện vật thì trị giá thành tiền để hoàn trả\". Bộ phận nào là GIẢ ĐỊNH?",
+          "options": {
+            "A": "Khi giao dịch dân sự vô hiệu (và 'nếu không thể hoàn trả được bằng hiện vật' cho vế sau).",
+            "B": "Các bên khôi phục lại tình trạng ban đầu.",
+            "C": "Trị giá thành tiền để hoàn trả.",
+            "D": "Hoàn trả cho nhau những gì đã nhận."
+          },
+          "answer": "A",
+          "explanation": "Các cụm từ 'Khi...', 'Nếu...' nêu lên điều kiện, hoàn cảnh phát sinh quy tắc xử sự chính là dấu hiệu điển hình của bộ phận Giả định."
+        },
+        {
+          "num": 56,
+          "meta": "Chương 1 – Vừa",
+          "question": "Điều 20 Hiến pháp 2013 quy định: \"Mọi người có quyền bất khả xâm phạm về thân thể, được pháp luật bảo hộ về sức khỏe, danh dự và nhân phẩm\". Quy định này không phân biệt giàu nghèo, địa vị xã hội, thể hiện rõ nhất thuộc tính nào trong bản chất của Pháp luật?",
+          "options": {
+            "A": "Tính cục bộ địa phương.",
+            "B": "Tính tôn giáo của Pháp luật.",
+            "C": "Tính giai cấp hẹp hòi.",
+            "D": "Tính xã hội của Pháp luật."
+          },
+          "answer": "D",
+          "explanation": "Pháp luật không chỉ là công cụ của giai cấp thống trị mà còn là thước đo giá trị chung, bảo vệ tính mạng, sức khỏe, quyền lợi chính đáng của mọi thành viên trong xã hội – đó là tính xã hội của pháp luật."
+        },
+        {
+          "num": 57,
+          "meta": "Chương 5 – Khó",
+          "question": "Vì sao quan hệ 'mua bán ô tô giữa hai cá nhân' thuộc Ngành Luật Dân sự, còn quan hệ 'nộp lệ phí trước bạ và đăng ký biển số cho chiếc ô tô đó tại cơ quan Công an' lại thuộc Ngành Luật Hành chính?",
+          "options": {
+            "A": "Vì tuy cùng liên quan đến chiếc ô tô nhưng đối tượng điều chỉnh và phương pháp điều chỉnh khác nhau: mua bán là quan hệ tài sản bình đẳng thỏa thuận (Dân sự), còn đăng ký biển số là quan hệ quản lý nhà nước theo phương pháp mệnh lệnh – phục tùng (Hành chính).",
+            "B": "Vì Luật Dân sự không quy định về tài sản là xe cộ.",
+            "C": "Vì chiếc ô tô có giá trị lớn nên bắt buộc chia làm hai ngành luật.",
+            "D": "Vì cơ quan Công an không bao giờ tham gia quan hệ pháp luật dân sự."
+          },
+          "answer": "A",
+          "explanation": "Cùng xoay quanh một tài sản nhưng bản chất quan hệ xã hội (đối tượng điều chỉnh) và cách thức điều chỉnh (bình đẳng thỏa thuận vs mệnh lệnh phục tùng) khác nhau sẽ thuộc về các ngành luật khác nhau."
+        },
+        {
+          "num": 58,
+          "meta": "Chương 2 – Vừa",
+          "question": "Nguyên tắc 'Tất cả quyền lực nhà nước thuộc về Nhân dân' được thể hiện rõ nhất ở việc Nhân dân thực hiện quyền dân chủ ĐẠI DIỆN thông qua các cơ quan nào sau đây?",
+          "options": {
+            "A": "Chính phủ và các Bộ.",
+            "B": "Quốc hội và Hội đồng nhân dân các cấp.",
+            "C": "Tòa án nhân dân và Viện kiểm sát nhân dân.",
+            "D": "Kiểm toán nhà nước và Ngân hàng Nhà nước."
+          },
+          "answer": "B",
+          "explanation": "Quốc hội và HĐND các cấp là hai thiết chế duy nhất trong Bộ máy Nhà nước Việt Nam do cử tri trực tiếp bầu ra, đại diện cho ý chí và nguyện vọng của Nhân dân."
+        },
+        {
+          "num": 59,
+          "meta": "Chương 6 – Khó",
+          "question": "Trong mối quan hệ giữa phòng, chống tham nhũng với mục tiêu 'xây dựng Nhà nước pháp quyền XHCN', nhận định nào sau đây là SÂU SẮC và CHÍNH XÁC nhất?",
+          "options": {
+            "A": "Tham nhũng giúp bộ máy hành chính vận hành nhanh hơn trong Nhà nước pháp quyền.",
+            "B": "Nhà nước pháp quyền đòi hỏi pháp luật giữ vị trí tối thượng và bộ máy nhà nước phục vụ nhân dân; nếu tham nhũng không bị đẩy lùi, quyền lực công sẽ bị tư nhân hóa thành công cụ trục lợi, làm biến dạng hoàn toàn bản chất Nhà nước pháp quyền.",
+            "C": "Nhà nước pháp quyền chỉ cần có nhiều luật là đủ, không cần chống tham nhũng.",
+            "D": "Chống tham nhũng chỉ là nhiệm vụ của riêng ngành Công an, không liên quan đến Nhà nước pháp quyền."
+          },
+          "answer": "B",
+          "explanation": "Tham nhũng là kẻ thù trực tiếp của Nhà nước pháp quyền vì nó thay thế nguyên tắc 'thượng tôn pháp luật' bằng quy tắc ngầm 'tiền tệ và quan hệ'."
+        },
+        {
+          "num": 60,
+          "meta": "Chương 5 – Vừa",
+          "question": "Hình phạt nào sau đây KHÔNG phải là 'Hình phạt chính' đối với cá nhân phạm tội theo Điều 32 Bộ luật Hình sự 2015?",
+          "options": {
+            "A": "Quản chế và Cấm cư trú (đây là các hình phạt bổ sung).",
+            "B": "Cảnh cáo và Phạt tiền.",
+            "C": "Tù có thời hạn và Tù chung thân.",
+            "D": "Cải tạo không giam giữ."
+          },
+          "answer": "A",
+          "explanation": "7 Hình phạt chính đối với cá nhân (Điều 32 BLHS): Cảnh cáo, Phạt tiền, Cải tạo không giam giữ, Trục xuất, Tù có thời hạn, Tù chung thân, Tử hình. Quản chế, cấm cư trú, tước một số quyền công dân, tịch thu tài sản chỉ là Hình phạt bổ sung. LI GETrường Đại học Kinh tế – Đại học Đà Nẵng | Trangok !1pUyMLwh1IwNWP7AYSb9n5bXHpM8jyJFc\"DEgwImc/A2AYQ6LuOsgMaITFwVXlNTHdoMUl3TldQN0FZU2I5bjViWEhwTThqeUpGYyAB\"r p\"l !1pUyMLwh1IwNWP7AYSb9n5bXHpM8jyJFcGapplication/vnd.openxmlformats-officedocument.wordprocessingml.document0"
+        }
+      ]
+    }
+  ]
+}
